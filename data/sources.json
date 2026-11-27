@@ -595,6 +595,26 @@
       "note": "A family tree made by another Ancestry member, with no sources attached. Read 27 November 2026. A lead, not a record.",
       "title_de": "Ancestry-Mitgliedsstammbaum \"Augsten-Familienstammbaum\": Johanne Sophie Helene Kohlmann",
       "note_de": "Ein Stammbaum, erstellt von einem anderen Ancestry-Mitglied, ohne beigefügte Quellen. Gelesen am 27. November 2026. Ein Anhaltspunkt, keine Urkunde."
+    },
+    {
+      "id": "slub-dresden-1903",
+      "title": "Adreßbuch für Dresden und seine Vororte 1903, residents",
+      "type": "directory",
+      "date": "1903",
+      "url": "https://digital.slub-dresden.de/id32253180Z/153",
+      "note": "SLUB Dresden, public domain. Part I, image 153: \"Becker, Richard Herm., Kfm., Inh. e. Kolonialw. u. Drogenhdlg., Ziegelstr. 2. pt.\"",
+      "title_de": "Adreßbuch für Dresden und seine Vororte 1903, Einwohner",
+      "note_de": "SLUB Dresden, gemeinfrei. Teil I, Bild 153: \"Becker, Richard Herm., Kfm., Inh. e. Kolonialw. u. Drogenhdlg., Ziegelstr. 2. pt.\""
+    },
+    {
+      "id": "slub-dresden-1905",
+      "title": "Adreßbuch für Dresden und seine Vororte 1905, residents",
+      "type": "directory",
+      "date": "1905",
+      "url": "https://digital.slub-dresden.de/id32253135Z/159",
+      "note": "SLUB Dresden, public domain. Part I, image 159, under Becker: \"Richard Herm., Kfm., Inh. e. Kolonialw. u. Drogenhdlg., Ziegelstr. 2. pt.\"",
+      "title_de": "Adreßbuch für Dresden und seine Vororte 1905, Einwohner",
+      "note_de": "SLUB Dresden, gemeinfrei. Teil I, Bild 159, unter Becker: \"Richard Herm., Kfm., Inh. e. Kolonialw. u. Drogenhdlg., Ziegelstr. 2. pt.\""
     }
   ]
 }
