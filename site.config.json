@@ -53,7 +53,14 @@
       "description_de": "Eine interaktive Karte der Orte, an denen die Familien Kohlmann, Eifler, Becker und Werner geboren wurden, lebten, heirateten, arbeiteten, starben und begraben wurden, mit einer Zeitachse zum Abspielen.",
       "heading_de": "Die Familienkarte"
     },
-    "ask": null
+    "ask": {
+      "file": "ask.html",
+      "title": "Ask Stuart | Kohlmann",
+      "title_de": "Stuart fragen | Kohlmann",
+      "description": "Stuart, the family archivist, answers questions about the Kohlmann family from the records on this site, with a link to each one.",
+      "description_de": "Stuart, der Familienarchivar, beantwortet Fragen zur Familie Kohlmann aus den Quellen auf dieser Site, jeweils mit einem Link.",
+      "stylesheets": ["styles.css"]
+    }
   },
   "nav": [
     {
@@ -90,6 +97,11 @@
       "href": "research.html",
       "label": "Research & Records",
       "label_de": "Forschung und Urkunden"
+    },
+    {
+      "href": "ask.html",
+      "label": "Ask Stuart",
+      "label_de": "Stuart fragen"
     }
   ],
   "head": {
@@ -291,8 +303,12 @@
     "noscript_de": "Die <a href=\"family-tree.html\">Listenansicht des Stammbaums</a> funktioniert auch ohne JavaScript.",
     "regionKicker_de": "Wirte von Kleindehsa (Zusammenhang nicht belegt)"
   },
+  "stuart": {
+    "pages": ["index.html", "escape-from-east-germany.html", "weickert-eifler.html", "research.html"],
+    "generalPages": ["index.html", "research.html"]
+  },
   "widget": {
-    "enabled": false
+    "enabled": true
   },
   "publish": {
     "exclude": [
