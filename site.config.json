@@ -5,7 +5,9 @@
   "engine": {
     "channel": "stable"
   },
-  "admin": {"enabled": true},
+  "admin": {
+    "enabled": true
+  },
   "timeline": {
     "enabled": true
   },
@@ -59,7 +61,9 @@
       "title_de": "Stuart fragen | Kohlmann",
       "description": "Stuart, the family archivist, answers questions about the Kohlmann family from the records on this site, with a link to each one.",
       "description_de": "Stuart, der Familienarchivar, beantwortet Fragen zur Familie Kohlmann aus den Quellen auf dieser Site, jeweils mit einem Link.",
-      "stylesheets": ["styles.css"]
+      "stylesheets": [
+        "styles.css"
+      ]
     }
   },
   "nav": [
@@ -176,29 +180,6 @@
     "directLineLabel": "Valeria's direct line",
     "generations": [
       {
-        "generation": 0,
-        "label": "1787",
-        "title": "Kötzschau",
-        "range": "1787",
-        "title_de": "Kötzschau"
-      },
-      {
-        "generation": 1,
-        "label": "1809",
-        "title": "Kleindehsa",
-        "range": "1787 to 1809",
-        "title_de": "Kleindehsa",
-        "range_de": "1787 bis 1809"
-      },
-      {
-        "generation": 2,
-        "label": "1860",
-        "title": "Kleindehsa",
-        "range": "1860 to 1888",
-        "title_de": "Kleindehsa",
-        "range_de": "1860 bis 1888"
-      },
-      {
         "generation": 3,
         "label": "I",
         "title": "Becker and Just",
@@ -247,11 +228,6 @@
       }
     ],
     "rootOrder": [
-      "kd-johann-kohlmann",
-      "kd-johann-traugott-kohlmann",
-      "kd-ernst-kohlmann",
-      "kd-reinhold-kohlmann",
-      "kd-gustav-kohlmann",
       "ernst-eifler-sr",
       "richard-becker",
       "rita-father"
@@ -282,30 +258,25 @@
       "associates"
     ],
     "suspectedRelatives": {
-      "alwin-kohlmann-butcher": "alvin",
-      "max-woltmann": "rita-mother",
-      "marie-ida-jurack": "alwin-kohlmann-butcher",
-      "ernestine-kissal": "alwin-kohlmann-butcher"
+      "max-woltmann": "rita-mother"
     },
-    "regions": [
-      {
-        "id": "kleindehsa",
-        "label": "The Kohlmann innkeepers of Kleindehsa, 1787 to 1959",
-        "sub": "From the village chronicle. No proven link to this family",
-        "label_de": "Die Kohlmann-Wirte von Kleindehsa, 1787 bis 1959",
-        "sub_de": "Aus der Dorfchronik. Kein belegter Zusammenhang mit dieser Familie"
-      }
-    ],
-    "regionKicker": "Kleindehsa innkeepers (link unproven)",
+    "regions": [],
     "familyLabel_de": "Familie Kohlmann",
     "directLineLabel_de": "Valerias direkte Linie",
     "legendNote_de": "Ritas Eltern sind als Paar gezeichnet. Die Seite verzeichnet keine Ehe zwischen ihnen.",
-    "noscript_de": "Die <a href=\"family-tree.html\">Listenansicht des Stammbaums</a> funktioniert auch ohne JavaScript.",
-    "regionKicker_de": "Wirte von Kleindehsa (Zusammenhang nicht belegt)"
+    "noscript_de": "Die <a href=\"family-tree.html\">Listenansicht des Stammbaums</a> funktioniert auch ohne JavaScript."
   },
   "stuart": {
-    "pages": ["index.html", "escape-from-east-germany.html", "weickert-eifler.html", "research.html"],
-    "generalPages": ["index.html", "research.html"]
+    "pages": [
+      "index.html",
+      "escape-from-east-germany.html",
+      "weickert-eifler.html",
+      "research.html"
+    ],
+    "generalPages": [
+      "index.html",
+      "research.html"
+    ]
   },
   "widget": {
     "enabled": true
@@ -366,9 +337,7 @@
           "felix-kohlmann",
           "sabine"
         ],
-        "regions": [
-          "kleindehsa"
-        ]
+        "regions": []
       },
       {
         "id": "werner",
