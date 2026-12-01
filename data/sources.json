@@ -551,6 +551,107 @@
       "date": "1914",
       "url": "https://des.genealogy.net/search/show/173237",
       "note": "Scan 01063: \"Sergeant Max Woltmann aus Mittweida, Amtshauptmannschaft Rochlitz, verwundet\" (Infanterie-Regiment 139)."
+    },
+    {
+      "id": "family-kohlmann-ahnentafel",
+      "title": "Ahnentafel of Herbert Walter Kohlmann, printed form 218 A (Ernst Mandisch, Freiberg), filled in by hand, undated",
+      "type": "family document",
+      "repository": "Family papers (Rita and Thomas Kohlmann's family), scanned 2026",
+      "file": "images/records/family/ahnentafel-kohlmann-herbert.jpg",
+      "note": "Four generations: Herbert (1), his parents (2, 3), grandparents (4 to 7) and great-grandparents (8 to 15). Written in old German handwriting; some entries were corrected on the form itself.",
+      "title_de": "Ahnentafel von Herbert Walter Kohlmann, Vordruck 218 A (Ernst Mandisch, Freiberg), handschriftlich ausgefüllt, undatiert",
+      "note_de": "Vier Generationen: Herbert (1), seine Eltern (2, 3), Großeltern (4 bis 7) und Urgroßeltern (8 bis 15). In deutscher Kurrentschrift; einige Einträge wurden auf dem Vordruck selbst verbessert."
+    },
+    {
+      "id": "family-kohlmann-descendants",
+      "title": "Kohlmann descendant chart from Wilhelm and Friederike Paul down to Valeria and Elisa's generation, typed, with handwritten notes",
+      "type": "family document",
+      "repository": "Family papers (Rita and Thomas Kohlmann's family), scanned 2026",
+      "file": "images/records/family/descendants-kohlmann-herbert-children.jpg",
+      "title_de": "Nachfahrentafel Kohlmann von Wilhelm und Friederike Paul bis zur Generation von Valeria und Elisa, maschinengeschrieben, mit handschriftlichen Notizen"
+    },
+    {
+      "id": "family-vorfahren-thomas",
+      "title": "\"Vorfahren von Thomas Kohlmann\", typed chart with a handwritten covering note referring to information sent on 17 January 2007",
+      "type": "family document",
+      "repository": "Family papers (Rita and Thomas Kohlmann's family), scanned 2026",
+      "file": "images/records/family/vorfahren-thomas-herbert.jpg",
+      "note": "The covering note says the chart was drawn up from the data known to the writer and may need additions or corrections.",
+      "title_de": "\"Vorfahren von Thomas Kohlmann\", maschinengeschriebene Tafel mit handschriftlichem Begleitvermerk zu Angaben vom 17. Januar 2007",
+      "note_de": "Der Begleitvermerk sagt, die Tafel sei aus den dem Schreiber bekannten Daten angelegt und eventuell ergänzungs- oder korrekturbedürftig."
+    },
+    {
+      "id": "ahnentafel-2007-p2",
+      "title": "2007 Eifler/Becker Ahnentafel, page 2 (Elise Becker née Just and her forebears)",
+      "type": "family document",
+      "date": "2007-01-18",
+      "repository": "Family papers (Rita and Thomas Kohlmann's family), scanned 2026",
+      "file": "images/records/family/ahnentafel-2007-p2-just-tschuschke.jpg",
+      "title_de": "Ahnentafel Eifler/Becker von 2007, Seite 2 (Elise Becker geb. Just und ihre Vorfahren)"
+    },
+    {
+      "id": "family-stammbuch-eifler",
+      "title": "Familienstammbuch of Alwin and Gertrud Eifler: marriage certificate 1926 (Standesamt Dresden V Nr. 352) and church wedding; birth certificates of Sigrid (Bautzen Nr. 344/1927) and Christa (Bautzen Nr. 534/1928) with their baptisms",
+      "type": "civil register extract",
+      "repository": "Family papers (Rita and Thomas Kohlmann's family), scanned 2026",
+      "file": "images/records/family/stammbuch-eifler-heiratsschein-1926.jpg",
+      "title_de": "Familienstammbuch von Alwin und Gertrud Eifler: Heiratsschein 1926 (Standesamt Dresden V Nr. 352) und kirchliche Trauung; Geburtsscheine von Sigrid (Bautzen Nr. 344/1927) und Christa (Bautzen Nr. 534/1928) mit ihren Taufen"
+    },
+    {
+      "id": "family-fragebogen-eifler",
+      "title": "\"Fragebogen 3. Eifler / Bautzen\", family questionnaire on Alwin and Gertrud Eifler, filled in by hand, undated",
+      "type": "family document",
+      "repository": "Family papers (Rita and Thomas Kohlmann's family), scanned 2026",
+      "file": "images/records/family/fragebogen-eifler-alwin.jpg",
+      "title_de": "\"Fragebogen 3. Eifler / Bautzen\", handschriftlich ausgefüllter Familienfragebogen zu Alwin und Gertrud Eifler, undatiert"
+    },
+    {
+      "id": "family-lebenslauf-1947",
+      "title": "\"Mein Lebenslauf\", typed curriculum vitae signed by Alwin Eifler, Bautzen, 2 September 1947, with his photograph",
+      "type": "family document",
+      "date": "1947-09-02",
+      "repository": "Family papers (Rita and Thomas Kohlmann's family), scanned 2026",
+      "file": "images/records/family/lebenslauf-alwin-eifler-1947.jpg",
+      "title_de": "\"Mein Lebenslauf\", maschinengeschriebener Lebenslauf, unterschrieben von Alwin Eifler, Bautzen, 2. September 1947, mit seinem Foto"
+    },
+    {
+      "id": "family-max-martha-eifler-2017",
+      "title": "\"Stammbaum von Max u Martha Eifler\", typed family list signed Ingrid, Sohland, 2 January 2017",
+      "type": "family document",
+      "date": "2017-01-02",
+      "repository": "Family papers (Rita and Thomas Kohlmann's family), scanned 2026",
+      "file": "images/records/family/stammbaum-max-martha-eifler.jpg",
+      "note": "Only the first block (Max, Martha and their four children) is shown on this site. The rest of the list is about living relatives.",
+      "title_de": "\"Stammbaum von Max u Martha Eifler\", maschinengeschriebene Familienliste, unterschrieben Ingrid, Sohland, 2. Januar 2017",
+      "note_de": "Auf dieser Website ist nur der erste Block gezeigt (Max, Martha und ihre vier Kinder). Der Rest der Liste betrifft lebende Verwandte."
+    },
+    {
+      "id": "family-lehmann-letter-2019",
+      "title": "E-mail \"Familienaufstellung\" from Gert and Karin Lehmann to Thomas Kohlmann, 3 March 2019 (printout)",
+      "type": "correspondence",
+      "date": "2019-03-03",
+      "repository": "Family papers (Rita and Thomas Kohlmann's family), scanned 2026",
+      "file": "images/records/family/lehmann-letter-2019-martha.jpg",
+      "note": "Only the lines about Martha Eifler, Paul Lehmann and their sons are shown; the e-mail addresses are not.",
+      "title_de": "E-Mail \"Familienaufstellung\" von Gert und Karin Lehmann an Thomas Kohlmann, 3. März 2019 (Ausdruck)",
+      "note_de": "Gezeigt sind nur die Zeilen zu Martha Eifler, Paul Lehmann und ihren Söhnen, nicht die E-Mail-Adressen."
+    },
+    {
+      "id": "family-brigitte-notes",
+      "title": "\"Daten von Brigitte\", two handwritten pages by Brigitte Werner née Woltmann on her parents, brothers and sisters and grandparents",
+      "type": "family document",
+      "repository": "Family papers (Rita and Thomas Kohlmann's family), scanned 2026",
+      "file": "images/records/family/brigitte-notes-parents.jpg",
+      "title_de": "\"Daten von Brigitte\", zwei handschriftliche Seiten von Brigitte Werner geb. Woltmann über ihre Eltern, Geschwister und Großeltern"
+    },
+    {
+      "id": "nominatim-2026-12-01",
+      "title": "OpenStreetMap, via Nominatim, 1 December 2026",
+      "type": "web",
+      "url": "https://nominatim.openstreetmap.org/",
+      "note": "Village and town centres for the places in the family documents. No API key. A town is drawn as a circle.",
+      "title_de": "OpenStreetMap, über Nominatim, 1. Dezember 2026",
+      "note_de": "Dorf- und Stadtmitten für die Orte in den Familienunterlagen. Kein API-Schlüssel. Eine Stadt wird als Kreis gezeichnet."
     }
   ]
 }
