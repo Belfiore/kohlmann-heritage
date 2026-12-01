@@ -180,32 +180,48 @@
     "directLineLabel": "Valeria's direct line",
     "generations": [
       {
-        "generation": 3,
+        "generation": 1,
         "label": "I",
-        "title": "Becker and Just",
-        "range": "1875 to 1880",
-        "title_de": "Becker und Just",
-        "range_de": "1875 bis 1880"
+        "title": "Just, Kemnitz, Tschuschke, Maschke",
+        "range": "1813 to 1819",
+        "title_de": "Just, Kemnitz, Tschuschke, Maschke",
+        "range_de": "1813 bis 1819"
+      },
+      {
+        "generation": 2,
+        "label": "II",
+        "title": "Taubenheim and Vogtland forebears",
+        "range": "1828 to 1852",
+        "title_de": "Vorfahren aus Taubenheim und dem Vogtland",
+        "range_de": "1828 bis 1852"
+      },
+      {
+        "generation": 3,
+        "label": "III",
+        "title": "Kohlmann, Adler, Becker, Just, Woltmann, Salzmann",
+        "range": "1857 to 1880",
+        "title_de": "Kohlmann, Adler, Becker, Just, Woltmann, Salzmann",
+        "range_de": "1857 bis 1880"
       },
       {
         "generation": 4,
-        "label": "II",
-        "title": "Alwin and Gertrud",
-        "range": "1892 to 1905",
-        "title_de": "Alwin und Gertrud",
-        "range_de": "1892 bis 1905"
+        "label": "IV",
+        "title": "Karl and Emma, Alwin and Gertrud, Max and Lina",
+        "range": "1888 to 1905",
+        "title_de": "Karl und Emma, Alwin und Gertrud, Max und Lina",
+        "range_de": "1888 bis 1905"
       },
       {
         "generation": 5,
-        "label": "III",
+        "label": "V",
         "title": "The grandparents",
-        "range": "from 1927",
+        "range": "from 1917",
         "title_de": "Die Großeltern",
-        "range_de": "ab 1927"
+        "range_de": "ab 1917"
       },
       {
         "generation": 6,
-        "label": "IV",
+        "label": "VI",
         "title": "Thomas and Rita",
         "range": "born 1956",
         "title_de": "Thomas und Rita",
@@ -213,7 +229,7 @@
       },
       {
         "generation": 7,
-        "label": "V",
+        "label": "VII",
         "title": "Valeria, Elisa, Sebastian",
         "range": "1990 to 1994",
         "title_de": "Valeria, Elisa, Sebastian",
@@ -221,15 +237,23 @@
       },
       {
         "generation": 8,
-        "label": "VI",
+        "label": "VIII",
         "title": "Enzo",
         "range": "2026",
         "title_de": "Enzo"
       }
     ],
     "rootOrder": [
+      "friedrich-august-kohlmann",
+      "wilhelm-paul",
+      "friedrich-wilhelm-adler",
+      "johann-gottlieb-lebelt",
       "ernst-eifler-sr",
       "richard-becker",
+      "gottlieb-just",
+      "moritz-tschuschke",
+      "august-woltmann",
+      "paul-salzmann",
       "rita-father"
     ],
     "sides": {
@@ -251,19 +275,17 @@
     },
     "cardPhotos": "set",
     "coupleBlocks": "auto",
-    "legendNote": "Rita's parents are drawn as partners. The site does not record a marriage between them.",
+    "legendNote": "Rita was born in 1956, before her parents married. Brigitte's own notes say she married Klaus Werner on 2 March 1957.",
     "noscript": "The <a href=\"family-tree.html\">list view of the family tree</a> works without it.",
     "hiddenRegions": [
       "leads",
       "associates"
     ],
-    "suspectedRelatives": {
-      "max-woltmann": "rita-mother"
-    },
+    "suspectedRelatives": {},
     "regions": [],
     "familyLabel_de": "Familie Kohlmann",
     "directLineLabel_de": "Valerias direkte Linie",
-    "legendNote_de": "Ritas Eltern sind als Paar gezeichnet. Die Seite verzeichnet keine Ehe zwischen ihnen.",
+    "legendNote_de": "Rita wurde 1956 geboren, bevor ihre Eltern heirateten. Brigittes eigene Notizen sagen, sie habe Klaus Werner am 2. März 1957 geheiratet.",
     "noscript_de": "Die <a href=\"family-tree.html\">Listenansicht des Stammbaums</a> funktioniert auch ohne JavaScript."
   },
   "stuart": {
@@ -322,7 +344,26 @@
           "max-eifler",
           "alfred-eifler",
           "martha-eifler",
-          "marie-becker"
+          "marie-becker",
+          "martha-koenig",
+          "manfred-eifler",
+          "ruth-eifler",
+          "siegfried-eifler",
+          "erika-eifler",
+          "fritz-schulze",
+          "gottfried-herrmann",
+          "paul-lehmann",
+          "fritz-lehmann",
+          "gretel-lehmann",
+          "hans-lehmann",
+          "ilse-keller",
+          "martha-lehmann-1920",
+          "heinrich-just",
+          "minna-tschuschke",
+          "gottlieb-just",
+          "rosina-kemnitz",
+          "moritz-tschuschke",
+          "ottilie-maschke"
         ],
         "default": true
       },
@@ -335,7 +376,38 @@
           "thomas",
           "matthias",
           "felix-kohlmann",
-          "sabine"
+          "sabine",
+          "karl-paul-kohlmann",
+          "emma-adler",
+          "ernst-hermann-kohlmann",
+          "auguste-paul",
+          "hermann-emil-adler",
+          "pauline-lebelt",
+          "friedrich-august-kohlmann",
+          "amalie-paul",
+          "wilhelm-paul",
+          "friederike-paul",
+          "friedrich-wilhelm-adler",
+          "christiane-eisold",
+          "johann-gottlieb-lebelt",
+          "wilhelmine-hermann",
+          "richard-kohlmann",
+          "emil-kohlmann",
+          "hermann-kohlmann",
+          "ernst-kohlmann-jr",
+          "anna-wagner",
+          "pauline-forster",
+          "erich-kohlmann",
+          "kaethe-kohlmann",
+          "konrad-kohlmann",
+          "gutrun-kohlmann",
+          "thomas-kohlmann-1973",
+          "jens-kohlmann",
+          "andrea-kohlmann",
+          "valentin-kohlmann",
+          "andreas-schwabe",
+          "maximilian-schwabe",
+          "jonathan-schwabe"
         ],
         "regions": []
       },
@@ -348,7 +420,16 @@
           "rita-mother",
           "rita",
           "heide",
-          "annette"
+          "annette",
+          "lina-salzmann",
+          "susanne-woltmann",
+          "ruth-woltmann",
+          "johannes-woltmann",
+          "paul-salzmann",
+          "auguste-karig",
+          "august-woltmann",
+          "friederike-remmler",
+          "max-woltmann"
         ]
       },
       {

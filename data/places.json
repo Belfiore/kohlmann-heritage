@@ -46,6 +46,75 @@
           "familyStatement": false,
           "summary_de": "Ernst Alwin Eifler und Gertrud Elise Eifler: Heirat, 1926",
           "note_de": "Standesamt Dresden V, 1926 Nr. 352."
+        },
+        {
+          "id": "pe-dresden-lived-august-woltmann-1",
+          "type": "lived",
+          "personIds": [
+            "august-woltmann"
+          ],
+          "date": null,
+          "dateStart": null,
+          "dateEnd": null,
+          "datePrecision": "unknown",
+          "approximate": false,
+          "summary": "August Ernst Woltmann: lived here",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-brigitte-notes"
+          ],
+          "factRef": "august-woltmann.residences[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "August Ernst Woltmann: wohnte hier"
+        },
+        {
+          "id": "pe-dresden-worked-august-woltmann-2",
+          "type": "worked",
+          "personIds": [
+            "august-woltmann"
+          ],
+          "date": null,
+          "dateStart": null,
+          "dateEnd": null,
+          "datePrecision": "unknown",
+          "approximate": false,
+          "summary": "August Ernst Woltmann: work",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-brigitte-notes"
+          ],
+          "factRef": "august-woltmann.occupations[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "August Ernst Woltmann: Arbeit"
+        },
+        {
+          "id": "pe-dresden-married-ernst-alwin-3",
+          "type": "married",
+          "personIds": [
+            "ernst-alwin",
+            "gertrud-becker"
+          ],
+          "date": "1926-10-02",
+          "dateStart": "1926-10-02",
+          "dateEnd": "1926-10-02",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Ernst Alwin Eifler and Gertrud Elise Eifler: marriage, 1926",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-stammbuch-eifler"
+          ],
+          "factRef": "ernst-alwin.facts[7]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Ernst Alwin Eifler and Gertrud Elise Eifler: Heirat, 1926",
+          "note": "Church wedding at the Christuskirche, Dresden-Strehlen.",
+          "note_de": "Kirchliche Trauung in der Christuskirche, Dresden-Strehlen."
         }
       ],
       "coordinateMethod": "OpenStreetMap Nominatim town centre, 26 November 2026.",
@@ -184,6 +253,165 @@
           "familyStatement": false,
           "summary_de": "Bruno Weickert, Sattler und Kanonier der Reserve an der Front, heiratet Marie Martha Kuschel, Bautzen, 7. September 1918",
           "note_de": "Standesamt Bautzen Nr. 135/1918."
+        },
+        {
+          "id": "pe-bautzen-buried-ernst-alwin-4",
+          "type": "buried",
+          "personIds": [
+            "ernst-alwin"
+          ],
+          "date": null,
+          "dateStart": null,
+          "dateEnd": null,
+          "datePrecision": "unknown",
+          "approximate": false,
+          "summary": "Ernst Alwin Eifler: burial",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-fragebogen-eifler"
+          ],
+          "factRef": "ernst-alwin.burial",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Ernst Alwin Eifler: Begräbnis"
+        },
+        {
+          "id": "pe-bautzen-buried-gertrud-becker-5",
+          "type": "buried",
+          "personIds": [
+            "gertrud-becker"
+          ],
+          "date": null,
+          "dateStart": null,
+          "dateEnd": null,
+          "datePrecision": "unknown",
+          "approximate": false,
+          "summary": "Gertrud Elise Eifler: burial",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-fragebogen-eifler"
+          ],
+          "factRef": "gertrud-becker.burial",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Gertrud Elise Eifler: Begräbnis"
+        },
+        {
+          "id": "pe-bautzen-born-sigrid-6",
+          "type": "born",
+          "personIds": [
+            "sigrid"
+          ],
+          "date": "1927-07-20",
+          "dateStart": "1927-07-20",
+          "dateEnd": "1927-07-20",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Gertrud Sigrid Michaelis: birth, 1927",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "ahnentafel-2007",
+            "family-stammbuch-eifler"
+          ],
+          "factRef": "sigrid.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Gertrud Sigrid Michaelis: Geburt, 1927"
+        },
+        {
+          "id": "pe-bautzen-died-karl-paul-kohlmann-7",
+          "type": "died",
+          "personIds": [
+            "karl-paul-kohlmann"
+          ],
+          "date": "1969-04-05",
+          "dateStart": "1969-04-05",
+          "dateEnd": "1969-04-05",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Karl Paul Kohlmann: death, 1969",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-vorfahren-thomas"
+          ],
+          "factRef": "karl-paul-kohlmann.death",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Karl Paul Kohlmann: Tod, 1969"
+        },
+        {
+          "id": "pe-bautzen-died-emma-adler-8",
+          "type": "died",
+          "personIds": [
+            "emma-adler"
+          ],
+          "date": "1974",
+          "dateStart": "1974-01-01",
+          "dateEnd": "1974-12-31",
+          "datePrecision": "year",
+          "approximate": false,
+          "summary": "Emma Martha Kohlmann: death, 1974",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-vorfahren-thomas"
+          ],
+          "factRef": "emma-adler.death",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Emma Martha Kohlmann: Tod, 1974"
+        },
+        {
+          "id": "pe-bautzen-baptised-sigrid-9",
+          "type": "baptised",
+          "personIds": [
+            "sigrid"
+          ],
+          "date": "1927-10-09",
+          "dateStart": "1927-10-09",
+          "dateEnd": "1927-10-09",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Gertrud Sigrid Michaelis: baptism, 1927",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-stammbuch-eifler"
+          ],
+          "factRef": "sigrid.facts[2]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Gertrud Sigrid Michaelis: Taufe, 1927",
+          "note": "Baptised at St. Petri, Bautzen (Familienstammbuch).",
+          "note_de": "Getauft in St. Petri, Bautzen (Familienstammbuch)."
+        },
+        {
+          "id": "pe-bautzen-baptised-christa-10",
+          "type": "baptised",
+          "personIds": [
+            "christa"
+          ],
+          "date": "1929-02-10",
+          "dateStart": "1929-02-10",
+          "dateEnd": "1929-02-10",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Elise Christa Kohlmann: baptism, 1929",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-stammbuch-eifler"
+          ],
+          "factRef": "christa.facts[1]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Elise Christa Kohlmann: Taufe, 1929",
+          "note": "Baptised at St. Petri, Bautzen (Familienstammbuch).",
+          "note_de": "Getauft in St. Petri, Bautzen (Familienstammbuch)."
         }
       ],
       "coordinateMethod": "OpenStreetMap Nominatim town centre, 26 November 2026.",
@@ -591,6 +819,28 @@
           "familyStatement": false,
           "summary_de": "Gertrud Elise Eifler: Tod, 1973",
           "note_de": "Sterberegister Bautzen 1973 Nr. 1052. Gestorben am 11. Dezember 1973 um 3:00 Uhr, verwitwet."
+        },
+        {
+          "id": "pe-wilthener-19-lived-elise-just-6",
+          "type": "lived",
+          "personIds": [
+            "elise-just"
+          ],
+          "date": null,
+          "dateStart": null,
+          "dateEnd": null,
+          "datePrecision": "unknown",
+          "approximate": false,
+          "summary": "Clara Elise Becker: lived here",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "findbuch-death-1954"
+          ],
+          "factRef": "elise-just.residences[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Clara Elise Becker: wohnte hier"
         }
       ],
       "coordinateMethod": "OpenStreetMap Nominatim building for Wilthener Straße 19, 26 November 2026. Drawn as a small circle, not a door.",
@@ -924,6 +1174,28 @@
           ],
           "familyStatement": false,
           "summary_de": "Richard Hermann Becker: Kolonialwaren- und Drogenhandlung und Wohnung, 1903 bis 1905"
+        },
+        {
+          "id": "pe-dresden-ziegelstrasse-2-lived-gertrud-becker-2",
+          "type": "lived",
+          "personIds": [
+            "gertrud-becker"
+          ],
+          "date": null,
+          "dateStart": null,
+          "dateEnd": null,
+          "datePrecision": "unknown",
+          "approximate": false,
+          "summary": "Gertrud Elise Eifler: lived here",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "anc-birth-1905"
+          ],
+          "factRef": "gertrud-becker.residences[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Gertrud Elise Eifler: wohnte hier"
         }
       ],
       "coordinateMethod": "OpenStreetMap Nominatim, today's Ziegelstraße, 26 November 2026. The pre-war street is not the same street, so the circle is wide.",
@@ -1410,8 +1682,8 @@
       ],
       "coordinatePrecision": "street",
       "status": "published",
-      "noProvenLink": true,
-      "blurb": "Lead only. Max Woltmann, tax official, lived here in 1925 and 1939. The street was called Kleinbauchlitzer Straße until the 1930s; the 1939 address book heads it \"Grimmaische Straße, vorher Kleinbauchlitzer Straße\". He may be Brigitte Woltmann's father or grandfather. Not proven, so it is shown as no proven link.",
+      "noProvenLink": false,
+      "blurb": "Home of Max Woltmann, tax official and Brigitte's father, in 1925 and 1939. The street was called Kleinbauchlitzer Straße until the 1930s; the 1939 address book heads it \"Grimmaische Straße, vorher Kleinbauchlitzer Straße\". Brigitte's own notes name Ernst Max Woltmann of Döbeln as her father.",
       "blurbSourceIds": [
         "slub-doebeln-1925",
         "slub-doebeln-1939"
@@ -1443,10 +1715,10 @@
           "sourceIds": [
             "slub-doebeln-1925"
           ],
-          "confidence": "unverified",
+          "confidence": "probable",
           "familyStatement": false,
-          "summary": "Max Woltmann, tax assistant, at Kleinbauchlitzer Straße 20 (address book 1925). A lead for Brigitte's family, not proven.",
-          "summary_de": "Max Woltmann, Steuerassistent, in der Kleinbauchlitzer Straße 20 (Adressbuch 1925). Ein Anhaltspunkt für Brigittes Familie, nicht nachgewiesen."
+          "summary": "Max Woltmann, tax assistant, at Kleinbauchlitzer Straße 20 (address book 1925). Brigitte's father.",
+          "summary_de": "Max Woltmann, Steuerassistent, in der Kleinbauchlitzer Straße 20 (Adressbuch 1925). Brigittes Vater."
         },
         {
           "id": "pe-doebeln-woltmann-1939",
@@ -1470,13 +1742,13 @@
           "sourceIds": [
             "slub-doebeln-1939"
           ],
-          "confidence": "unverified",
+          "confidence": "probable",
           "familyStatement": false,
-          "summary": "Max Woltmann, tax secretary, at Grimmaische Straße 20, the same house under its new street name (address book 1939). A lead, not proven.",
-          "summary_de": "Max Woltmann, Steuersekretär, in der Grimmaischen Straße 20, dasselbe Haus unter dem neuen Straßennamen (Adressbuch 1939). Ein Anhaltspunkt, nicht nachgewiesen."
+          "summary": "Max Woltmann, tax secretary, at Grimmaische Straße 20, the same house under its new street name (address book 1939). Brigitte's father.",
+          "summary_de": "Max Woltmann, Steuersekretär, in der Grimmaischen Straße 20, dasselbe Haus unter dem neuen Straßennamen (Adressbuch 1939). Brigittes Vater."
         }
       ],
-      "blurb_de": "Nur ein Anhaltspunkt. Max Woltmann, Steuerbeamter, wohnte hier 1925 und 1939. Die Straße hieß bis in die 1930er Jahre Kleinbauchlitzer Straße; das Adressbuch von 1939 setzt als Überschrift \"Grimmaische Straße, vorher Kleinbauchlitzer Straße\". Er ist möglicherweise Brigitte Woltmanns Vater oder Großvater. Nicht nachgewiesen, daher wird der Ort als ohne nachgewiesene Verbindung gezeigt.",
+      "blurb_de": "Wohnung von Max Woltmann, Steuerbeamter und Brigittes Vater, 1925 und 1939. Die Straße hieß bis in die 1930er Jahre Kleinbauchlitzer Straße; das Adressbuch von 1939 setzt als Überschrift \"Grimmaische Straße, vorher Kleinbauchlitzer Straße\". Brigittes eigene Notizen nennen Ernst Max Woltmann aus Döbeln als ihren Vater.",
       "coordinateMethod_de": "OpenStreetMap Nominatim, 26. November 2026, Abfrage \"Grimmaische Straße 20, Döbeln\" (einem Gebäude zugeordnet). Als Kreis gezeichnet: die Hausnummer kann sich seit 1939 geändert haben."
     },
     {
@@ -1584,7 +1856,31 @@
       "country": "Germany",
       "status": "published",
       "blurb": "Thomas Kohlmann was born here in 1956, in the GDR. Only the town is known, so the circle marks Radebeul rather than a street.",
-      "events": [],
+      "events": [
+        {
+          "id": "pe-radebeul-born-thomas-0",
+          "type": "born",
+          "personIds": [
+            "thomas"
+          ],
+          "date": "1956-01-14",
+          "dateStart": "1956-01-14",
+          "dateEnd": "1956-01-14",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Thomas Kohlmann: birth, 1956",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-testimony",
+            "family-kohlmann-descendants"
+          ],
+          "factRef": "thomas.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Thomas Kohlmann: Geburt, 1956"
+        }
+      ],
       "coordinateMethod": "OpenStreetMap Nominatim town centre, 26 November 2026.",
       "coordinateSourceIds": [
         "nominatim-2026-11-26"
@@ -1615,8 +1911,186 @@
       "inHomeRegion": true,
       "country": "Germany",
       "status": "published",
-      "blurb": "Rita Kohlmann was born here in 1956, in the GDR. Only the town is known, so the circle marks Döbeln rather than a street.",
-      "events": [],
+      "blurb": "Rita Kohlmann was born here in 1956, in the GDR. It was her mother Brigitte's home town: Brigitte, her father Max Woltmann, her mother Lina née Salzmann and her brother and sisters were born, married or died here. Kleinbauchlitz, where Lina and her eldest daughter were born, is now part of the town. The circle marks the town.",
+      "events": [
+        {
+          "id": "pe-doebeln-born-rita-mother-0",
+          "type": "born",
+          "personIds": [
+            "rita-mother"
+          ],
+          "date": "1933-03-05",
+          "dateStart": "1933-03-05",
+          "dateEnd": "1933-03-05",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Brigitte Werner: birth, 1933",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-brigitte-notes"
+          ],
+          "factRef": "rita-mother.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Brigitte Werner: Geburt, 1933"
+        },
+        {
+          "id": "pe-doebeln-died-max-woltmann-1",
+          "type": "died",
+          "personIds": [
+            "max-woltmann"
+          ],
+          "date": "1960-12-03",
+          "dateStart": "1960-12-03",
+          "dateEnd": "1960-12-03",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Ernst Max Woltmann: death, 1960",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-brigitte-notes"
+          ],
+          "factRef": "max-woltmann.death",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Ernst Max Woltmann: Tod, 1960"
+        },
+        {
+          "id": "pe-doebeln-married-max-woltmann-2",
+          "type": "married",
+          "personIds": [
+            "max-woltmann",
+            "lina-salzmann"
+          ],
+          "date": "1919-08-09",
+          "dateStart": "1919-08-09",
+          "dateEnd": "1919-08-09",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Ernst Max Woltmann and Lina Liddy Woltmann: marriage, 1919",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-brigitte-notes"
+          ],
+          "factRef": "max-woltmann.spouses[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Ernst Max Woltmann and Lina Liddy Woltmann: Heirat, 1919"
+        },
+        {
+          "id": "pe-doebeln-born-lina-salzmann-3",
+          "type": "born",
+          "personIds": [
+            "lina-salzmann"
+          ],
+          "date": "1896-06-06",
+          "dateStart": "1896-06-06",
+          "dateEnd": "1896-06-06",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Lina Liddy Woltmann: birth, 1896",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-brigitte-notes"
+          ],
+          "factRef": "lina-salzmann.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Lina Liddy Woltmann: Geburt, 1896"
+        },
+        {
+          "id": "pe-doebeln-died-lina-salzmann-4",
+          "type": "died",
+          "personIds": [
+            "lina-salzmann"
+          ],
+          "date": "1983-09-28",
+          "dateStart": "1983-09-28",
+          "dateEnd": "1983-09-28",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Lina Liddy Woltmann: death, 1983",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-brigitte-notes"
+          ],
+          "factRef": "lina-salzmann.death",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Lina Liddy Woltmann: Tod, 1983"
+        },
+        {
+          "id": "pe-doebeln-born-susanne-woltmann-5",
+          "type": "born",
+          "personIds": [
+            "susanne-woltmann"
+          ],
+          "date": "1917-12-13",
+          "dateStart": "1917-12-13",
+          "dateEnd": "1917-12-13",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Susanne Charlotte Woltmann: birth, 1917",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-brigitte-notes"
+          ],
+          "factRef": "susanne-woltmann.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Susanne Charlotte Woltmann: Geburt, 1917"
+        },
+        {
+          "id": "pe-doebeln-born-ruth-woltmann-6",
+          "type": "born",
+          "personIds": [
+            "ruth-woltmann"
+          ],
+          "date": "1921-01-21",
+          "dateStart": "1921-01-21",
+          "dateEnd": "1921-01-21",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Ruth Weber: birth, 1921",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-brigitte-notes"
+          ],
+          "factRef": "ruth-woltmann.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Ruth Weber: Geburt, 1921"
+        },
+        {
+          "id": "pe-doebeln-born-johannes-woltmann-7",
+          "type": "born",
+          "personIds": [
+            "johannes-woltmann"
+          ],
+          "date": "1928-02-14",
+          "dateStart": "1928-02-14",
+          "dateEnd": "1928-02-14",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Johannes Max Woltmann: birth, 1928",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-brigitte-notes"
+          ],
+          "factRef": "johannes-woltmann.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Johannes Max Woltmann: Geburt, 1928"
+        }
+      ],
       "coordinateMethod": "OpenStreetMap Nominatim town centre, 26 November 2026.",
       "coordinateSourceIds": [
         "nominatim-2026-11-26"
@@ -1632,7 +2106,7 @@
       "address": "Döbeln",
       "coordinatePrecision": "town",
       "standsToday": "unknown",
-      "blurb_de": "Rita Kohlmann wurde hier 1956 geboren, in der DDR. Nur die Stadt ist bekannt, daher markiert der Kreis Döbeln statt einer Straße.",
+      "blurb_de": "Rita Kohlmann wurde hier 1956 geboren, in der DDR. Es war die Heimatstadt ihrer Mutter Brigitte: Brigitte, ihr Vater Max Woltmann, ihre Mutter Lina geb. Salzmann und ihre Geschwister wurden hier geboren, heirateten oder starben hier. Kleinbauchlitz, wo Lina und ihre älteste Tochter geboren wurden, gehört heute zur Stadt. Der Kreis markiert die Stadt.",
       "coordinateMethod_de": "OpenStreetMap Nominatim, Stadtmitte, 26. November 2026."
     },
     {
@@ -1648,7 +2122,211 @@
       "country": "Germany",
       "status": "published",
       "blurb": "Thomas and Rita married here in 1980, after both had left the GDR. Valeria and Elisa were born here, and Valeria married Sebastian here in 2022. Only the city is known.",
-      "events": [],
+      "events": [
+        {
+          "id": "pe-munich-worked-thomas-0",
+          "type": "worked",
+          "personIds": [
+            "thomas"
+          ],
+          "date": null,
+          "dateStart": null,
+          "dateEnd": null,
+          "datePrecision": "unknown",
+          "approximate": false,
+          "summary": "Thomas Kohlmann: work",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-vorfahren-thomas"
+          ],
+          "factRef": "thomas.occupations[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Thomas Kohlmann: Arbeit"
+        },
+        {
+          "id": "pe-munich-married-thomas-1",
+          "type": "married",
+          "personIds": [
+            "thomas",
+            "rita"
+          ],
+          "date": "1980",
+          "dateStart": "1980-01-01",
+          "dateEnd": "1980-12-31",
+          "datePrecision": "year",
+          "approximate": false,
+          "summary": "Thomas Kohlmann and Rita Kohlmann: marriage, 1980",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-testimony"
+          ],
+          "factRef": "thomas.spouses[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Thomas Kohlmann and Rita Kohlmann: Heirat, 1980"
+        },
+        {
+          "id": "pe-munich-born-felix-kohlmann-2",
+          "type": "born",
+          "personIds": [
+            "felix-kohlmann"
+          ],
+          "date": "1987-06-21",
+          "dateStart": "1987-06-21",
+          "dateEnd": "1987-06-21",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Felix Kohlmann: birth, 1987",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-kohlmann-descendants"
+          ],
+          "factRef": "felix-kohlmann.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Felix Kohlmann: Geburt, 1987"
+        },
+        {
+          "id": "pe-munich-born-valeria-3",
+          "type": "born",
+          "personIds": [
+            "valeria"
+          ],
+          "date": "1990-06-27",
+          "dateStart": "1990-06-27",
+          "dateEnd": "1990-06-27",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Valeria Kohlmann: birth, 1990",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-knowledge",
+            "family-kohlmann-descendants"
+          ],
+          "factRef": "valeria.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Valeria Kohlmann: Geburt, 1990"
+        },
+        {
+          "id": "pe-munich-married-valeria-4",
+          "type": "married",
+          "personIds": [
+            "valeria",
+            "sebastian"
+          ],
+          "date": "2022-09",
+          "dateStart": "2022-09-01",
+          "dateEnd": "2022-09-28",
+          "datePrecision": "month",
+          "approximate": false,
+          "summary": "Valeria Kohlmann and Sebastian Belfiore: marriage, 2022",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-knowledge",
+            "self"
+          ],
+          "factRef": "valeria.spouses[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Valeria Kohlmann and Sebastian Belfiore: Heirat, 2022"
+        },
+        {
+          "id": "pe-munich-born-elisa-5",
+          "type": "born",
+          "personIds": [
+            "elisa"
+          ],
+          "date": "1994-03-25",
+          "dateStart": "1994-03-25",
+          "dateEnd": "1994-03-25",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Elisa Kohlmann: birth, 1994",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-knowledge",
+            "family-kohlmann-descendants"
+          ],
+          "factRef": "elisa.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Elisa Kohlmann: Geburt, 1994"
+        },
+        {
+          "id": "pe-munich-born-valentin-kohlmann-6",
+          "type": "born",
+          "personIds": [
+            "valentin-kohlmann"
+          ],
+          "date": "1989-04-10",
+          "dateStart": "1989-04-10",
+          "dateEnd": "1989-04-10",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Valentin Kohlmann: birth, 1989",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-kohlmann-descendants"
+          ],
+          "factRef": "valentin-kohlmann.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Valentin Kohlmann: Geburt, 1989"
+        },
+        {
+          "id": "pe-munich-born-maximilian-schwabe-7",
+          "type": "born",
+          "personIds": [
+            "maximilian-schwabe"
+          ],
+          "date": "1986-12-28",
+          "dateStart": "1986-12-28",
+          "dateEnd": "1986-12-28",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Maximilian Schwabe: birth, 1986",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-kohlmann-descendants"
+          ],
+          "factRef": "maximilian-schwabe.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Maximilian Schwabe: Geburt, 1986"
+        },
+        {
+          "id": "pe-munich-born-jonathan-schwabe-8",
+          "type": "born",
+          "personIds": [
+            "jonathan-schwabe"
+          ],
+          "date": "1989-03-03",
+          "dateStart": "1989-03-03",
+          "dateEnd": "1989-03-03",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Jonathan Schwabe: birth, 1989",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-kohlmann-descendants"
+          ],
+          "factRef": "jonathan-schwabe.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Jonathan Schwabe: Geburt, 1989"
+        }
+      ],
       "coordinateMethod": "OpenStreetMap Nominatim town centre, 26 November 2026.",
       "coordinateSourceIds": [
         "nominatim-2026-11-26"
@@ -1680,7 +2358,30 @@
       "country": "United States",
       "status": "published",
       "blurb": "Valeria and Sebastian's home. Their son Enzo was born here in January 2026. Only the city is known.",
-      "events": [],
+      "events": [
+        {
+          "id": "pe-tampa-lived-valeria-0",
+          "type": "lived",
+          "personIds": [
+            "valeria"
+          ],
+          "date": null,
+          "dateStart": null,
+          "dateEnd": null,
+          "datePrecision": "unknown",
+          "approximate": false,
+          "summary": "Valeria Kohlmann: lived here",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-knowledge"
+          ],
+          "factRef": "valeria.residences[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Valeria Kohlmann: wohnte hier"
+        }
+      ],
       "coordinateMethod": "OpenStreetMap Nominatim town centre, 26 November 2026.",
       "coordinateSourceIds": [
         "nominatim-2026-11-26"
@@ -1891,6 +2592,1639 @@
       ],
       "blurb_de": "Alwin Eiflers Tod am 18. Dezember 1968 wurde hier eingetragen, beim Standesamt Zittau, laut einem Vermerk auf seinem Heiratseintrag von 1926. Der Kreis markiert die Stadt, nicht den Ort, an dem er starb.",
       "coordinateMethod_de": "OpenStreetMap Nominatim, Stadtmitte, 27. November 2026."
+    },
+    {
+      "id": "taubenheim",
+      "name": "Taubenheim (Spree)",
+      "kind": "town",
+      "precision": "town",
+      "lat": 51.0436335,
+      "lng": 14.4805027,
+      "uncertaintyMetres": 1000,
+      "drawAs": "area",
+      "inHomeRegion": true,
+      "country": "Germany",
+      "status": "published",
+      "blurb": "The Kohlmann home village, a weaving and stone-polishing village on the upper Spree. Herbert Kohlmann, his father Karl and his grandparents on both sides were born here.",
+      "coordinateMethod": "OpenStreetMap Nominatim town or village centre, 1 December 2026.",
+      "coordinateSourceIds": [
+        "nominatim-2026-12-01"
+      ],
+      "historicName": "Taubenheim (Spree)",
+      "noProvenLink": false,
+      "variants": [],
+      "images": [],
+      "historicMap": null,
+      "streetView": null,
+      "streetViewReason": "Not checked yet.",
+      "blurbSourceIds": [],
+      "address": "Taubenheim (Spree)",
+      "coordinatePrecision": "town",
+      "standsToday": "unknown",
+      "blurb_de": "Das Heimatdorf der Kohlmanns, ein Weber- und Steinschleiferdorf an der oberen Spree. Herbert Kohlmann, sein Vater Karl und seine Großeltern auf beiden Seiten wurden hier geboren.",
+      "coordinateMethod_de": "OpenStreetMap Nominatim, Orts- oder Stadtmitte, 1. Dezember 2026.",
+      "events": [
+        {
+          "id": "pe-taubenheim-born-alvin-0",
+          "type": "born",
+          "personIds": [
+            "alvin"
+          ],
+          "date": "1924-10-25",
+          "dateStart": "1924-10-25",
+          "dateEnd": "1924-10-25",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Herbert Kohlmann: birth, 1924",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel",
+            "family-vorfahren-thomas",
+            "family-kohlmann-descendants"
+          ],
+          "factRef": "alvin.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Herbert Kohlmann: Geburt, 1924"
+        },
+        {
+          "id": "pe-taubenheim-born-karl-paul-kohlmann-1",
+          "type": "born",
+          "personIds": [
+            "karl-paul-kohlmann"
+          ],
+          "date": "1893-12-11",
+          "dateStart": "1893-12-11",
+          "dateEnd": "1893-12-11",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Karl Paul Kohlmann: birth, 1893",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel",
+            "family-vorfahren-thomas",
+            "family-kohlmann-descendants"
+          ],
+          "factRef": "karl-paul-kohlmann.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Karl Paul Kohlmann: Geburt, 1893"
+        },
+        {
+          "id": "pe-taubenheim-worked-karl-paul-kohlmann-2",
+          "type": "worked",
+          "personIds": [
+            "karl-paul-kohlmann"
+          ],
+          "date": null,
+          "dateStart": null,
+          "dateEnd": null,
+          "datePrecision": "unknown",
+          "approximate": false,
+          "summary": "Karl Paul Kohlmann: work",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel",
+            "family-vorfahren-thomas"
+          ],
+          "factRef": "karl-paul-kohlmann.occupations[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Karl Paul Kohlmann: Arbeit"
+        },
+        {
+          "id": "pe-taubenheim-married-karl-paul-kohlmann-3",
+          "type": "married",
+          "personIds": [
+            "karl-paul-kohlmann",
+            "emma-adler"
+          ],
+          "date": "1917-06-10",
+          "dateStart": "1917-06-10",
+          "dateEnd": "1917-06-10",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Karl Paul Kohlmann and Emma Martha Kohlmann: marriage, 1917",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel",
+            "family-vorfahren-thomas"
+          ],
+          "factRef": "karl-paul-kohlmann.spouses[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Karl Paul Kohlmann and Emma Martha Kohlmann: Heirat, 1917"
+        },
+        {
+          "id": "pe-taubenheim-born-emma-adler-4",
+          "type": "born",
+          "personIds": [
+            "emma-adler"
+          ],
+          "date": "1896-10-31",
+          "dateStart": "1896-10-31",
+          "dateEnd": "1896-10-31",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Emma Martha Kohlmann: birth, 1896",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel",
+            "family-vorfahren-thomas"
+          ],
+          "factRef": "emma-adler.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Emma Martha Kohlmann: Geburt, 1896"
+        },
+        {
+          "id": "pe-taubenheim-married-ernst-hermann-kohlmann-5",
+          "type": "married",
+          "personIds": [
+            "ernst-hermann-kohlmann",
+            "auguste-paul"
+          ],
+          "date": "1880-11-08",
+          "dateStart": "1880-11-08",
+          "dateEnd": "1880-11-08",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Ernst Hermann Kohlmann and Auguste Kohlmann: marriage, 1880",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel"
+          ],
+          "factRef": "ernst-hermann-kohlmann.spouses[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Ernst Hermann Kohlmann and Auguste Kohlmann: Heirat, 1880"
+        },
+        {
+          "id": "pe-taubenheim-born-auguste-paul-6",
+          "type": "born",
+          "personIds": [
+            "auguste-paul"
+          ],
+          "date": "1857-03-06",
+          "dateStart": "1857-03-06",
+          "dateEnd": "1857-03-06",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Auguste Kohlmann: birth, 1857",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel"
+          ],
+          "factRef": "auguste-paul.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Auguste Kohlmann: Geburt, 1857"
+        },
+        {
+          "id": "pe-taubenheim-born-hermann-emil-adler-7",
+          "type": "born",
+          "personIds": [
+            "hermann-emil-adler"
+          ],
+          "date": "1873-01-21",
+          "dateStart": "1873-01-21",
+          "dateEnd": "1873-01-21",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Hermann Emil Adler: birth, 1873",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel"
+          ],
+          "factRef": "hermann-emil-adler.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Hermann Emil Adler: Geburt, 1873"
+        },
+        {
+          "id": "pe-taubenheim-died-hermann-emil-adler-8",
+          "type": "died",
+          "personIds": [
+            "hermann-emil-adler"
+          ],
+          "date": "1931-03-27",
+          "dateStart": "1931-03-27",
+          "dateEnd": "1931-03-27",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Hermann Emil Adler: death, 1931",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel"
+          ],
+          "factRef": "hermann-emil-adler.death",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Hermann Emil Adler: Tod, 1931"
+        },
+        {
+          "id": "pe-taubenheim-worked-hermann-emil-adler-9",
+          "type": "worked",
+          "personIds": [
+            "hermann-emil-adler"
+          ],
+          "date": null,
+          "dateStart": null,
+          "dateEnd": null,
+          "datePrecision": "unknown",
+          "approximate": false,
+          "summary": "Hermann Emil Adler: work",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel",
+            "family-vorfahren-thomas"
+          ],
+          "factRef": "hermann-emil-adler.occupations[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Hermann Emil Adler: Arbeit"
+        },
+        {
+          "id": "pe-taubenheim-married-hermann-emil-adler-10",
+          "type": "married",
+          "personIds": [
+            "hermann-emil-adler",
+            "pauline-lebelt"
+          ],
+          "date": "1896-04-13",
+          "dateStart": "1896-04-13",
+          "dateEnd": "1896-04-13",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Hermann Emil Adler and Pauline Auguste Adler: marriage, 1896",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel"
+          ],
+          "factRef": "hermann-emil-adler.spouses[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Hermann Emil Adler and Pauline Auguste Adler: Heirat, 1896"
+        },
+        {
+          "id": "pe-taubenheim-born-pauline-lebelt-11",
+          "type": "born",
+          "personIds": [
+            "pauline-lebelt"
+          ],
+          "date": "1872-08-21",
+          "dateStart": "1872-08-21",
+          "dateEnd": "1872-08-21",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Pauline Auguste Adler: birth, 1872",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel"
+          ],
+          "factRef": "pauline-lebelt.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Pauline Auguste Adler: Geburt, 1872"
+        },
+        {
+          "id": "pe-taubenheim-born-wilhelm-paul-12",
+          "type": "born",
+          "personIds": [
+            "wilhelm-paul"
+          ],
+          "date": "1831-10-13",
+          "dateStart": "1831-10-13",
+          "dateEnd": "1831-10-13",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Johann Wilhelm Paul: birth, 1831",
+          "confidence": "unverified",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel"
+          ],
+          "factRef": "wilhelm-paul.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Johann Wilhelm Paul: Geburt, 1831"
+        },
+        {
+          "id": "pe-taubenheim-died-wilhelm-paul-13",
+          "type": "died",
+          "personIds": [
+            "wilhelm-paul"
+          ],
+          "date": "1896-01-20",
+          "dateStart": "1896-01-20",
+          "dateEnd": "1896-01-20",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Johann Wilhelm Paul: death, 1896",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel"
+          ],
+          "factRef": "wilhelm-paul.death",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Johann Wilhelm Paul: Tod, 1896"
+        },
+        {
+          "id": "pe-taubenheim-worked-wilhelm-paul-14",
+          "type": "worked",
+          "personIds": [
+            "wilhelm-paul"
+          ],
+          "date": null,
+          "dateStart": null,
+          "dateEnd": null,
+          "datePrecision": "unknown",
+          "approximate": false,
+          "summary": "Johann Wilhelm Paul: work",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel"
+          ],
+          "factRef": "wilhelm-paul.occupations[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Johann Wilhelm Paul: Arbeit"
+        },
+        {
+          "id": "pe-taubenheim-worked-wilhelm-paul-15",
+          "type": "worked",
+          "personIds": [
+            "wilhelm-paul"
+          ],
+          "date": null,
+          "dateStart": null,
+          "dateEnd": null,
+          "datePrecision": "unknown",
+          "approximate": false,
+          "summary": "Johann Wilhelm Paul: work",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-kohlmann-descendants"
+          ],
+          "factRef": "wilhelm-paul.occupations[1]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Johann Wilhelm Paul: Arbeit"
+        },
+        {
+          "id": "pe-taubenheim-married-wilhelm-paul-16",
+          "type": "married",
+          "personIds": [
+            "wilhelm-paul",
+            "friederike-paul"
+          ],
+          "date": null,
+          "dateStart": null,
+          "dateEnd": null,
+          "datePrecision": "unknown",
+          "approximate": false,
+          "summary": "Johann Wilhelm Paul and Friederike Paul: marriage",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel",
+            "family-kohlmann-descendants"
+          ],
+          "factRef": "wilhelm-paul.spouses[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Johann Wilhelm Paul and Friederike Paul: Heirat"
+        },
+        {
+          "id": "pe-taubenheim-born-friederike-paul-17",
+          "type": "born",
+          "personIds": [
+            "friederike-paul"
+          ],
+          "date": "1828-08-13",
+          "dateStart": "1828-08-13",
+          "dateEnd": "1828-08-13",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Friederike Paul: birth, 1828",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel"
+          ],
+          "factRef": "friederike-paul.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Friederike Paul: Geburt, 1828"
+        },
+        {
+          "id": "pe-taubenheim-died-friederike-paul-18",
+          "type": "died",
+          "personIds": [
+            "friederike-paul"
+          ],
+          "date": "1906-11-06",
+          "dateStart": "1906-11-06",
+          "dateEnd": "1906-11-06",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Friederike Paul: death, 1906",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel"
+          ],
+          "factRef": "friederike-paul.death",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Friederike Paul: Tod, 1906"
+        },
+        {
+          "id": "pe-taubenheim-born-friedrich-wilhelm-adler-19",
+          "type": "born",
+          "personIds": [
+            "friedrich-wilhelm-adler"
+          ],
+          "date": "1848-05-21",
+          "dateStart": "1848-05-21",
+          "dateEnd": "1848-05-21",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Friedrich Wilhelm Adler: birth, 1848",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel"
+          ],
+          "factRef": "friedrich-wilhelm-adler.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Friedrich Wilhelm Adler: Geburt, 1848"
+        },
+        {
+          "id": "pe-taubenheim-worked-friedrich-wilhelm-adler-20",
+          "type": "worked",
+          "personIds": [
+            "friedrich-wilhelm-adler"
+          ],
+          "date": null,
+          "dateStart": null,
+          "dateEnd": null,
+          "datePrecision": "unknown",
+          "approximate": false,
+          "summary": "Friedrich Wilhelm Adler: work",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel",
+            "family-vorfahren-thomas"
+          ],
+          "factRef": "friedrich-wilhelm-adler.occupations[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Friedrich Wilhelm Adler: Arbeit"
+        },
+        {
+          "id": "pe-taubenheim-died-johann-gottlieb-lebelt-21",
+          "type": "died",
+          "personIds": [
+            "johann-gottlieb-lebelt"
+          ],
+          "date": "1913-11-01",
+          "dateStart": "1913-11-01",
+          "dateEnd": "1913-11-01",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Johann Gottlieb Lebelt: death, 1913",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel"
+          ],
+          "factRef": "johann-gottlieb-lebelt.death",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Johann Gottlieb Lebelt: Tod, 1913"
+        },
+        {
+          "id": "pe-taubenheim-born-wilhelmine-hermann-22",
+          "type": "born",
+          "personIds": [
+            "wilhelmine-hermann"
+          ],
+          "date": "1846-01-02",
+          "dateStart": "1846-01-02",
+          "dateEnd": "1846-01-02",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Wilhelmine Lebelt: birth, 1846",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel"
+          ],
+          "factRef": "wilhelmine-hermann.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Wilhelmine Lebelt: Geburt, 1846"
+        },
+        {
+          "id": "pe-taubenheim-died-wilhelmine-hermann-23",
+          "type": "died",
+          "personIds": [
+            "wilhelmine-hermann"
+          ],
+          "date": "1913",
+          "dateStart": "1913-01-01",
+          "dateEnd": "1913-12-31",
+          "datePrecision": "year",
+          "approximate": false,
+          "summary": "Wilhelmine Lebelt: death, 1913",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel"
+          ],
+          "factRef": "wilhelmine-hermann.death",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Wilhelmine Lebelt: Tod, 1913"
+        },
+        {
+          "id": "pe-taubenheim-born-erich-kohlmann-24",
+          "type": "born",
+          "personIds": [
+            "erich-kohlmann"
+          ],
+          "date": "1920-04-02",
+          "dateStart": "1920-04-02",
+          "dateEnd": "1920-04-02",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Erich Kohlmann: birth, 1920",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-kohlmann-descendants"
+          ],
+          "factRef": "erich-kohlmann.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Erich Kohlmann: Geburt, 1920"
+        }
+      ]
+    },
+    {
+      "id": "kirschau",
+      "name": "Kirschau",
+      "kind": "town",
+      "precision": "town",
+      "lat": 51.0921642,
+      "lng": 14.4251966,
+      "uncertaintyMetres": 1000,
+      "drawAs": "area",
+      "inHomeRegion": true,
+      "country": "Germany",
+      "status": "published",
+      "blurb": "Birthplace of Ernst Hermann Kohlmann, Herbert's grandfather, in 1857.",
+      "coordinateMethod": "OpenStreetMap Nominatim town or village centre, 1 December 2026.",
+      "coordinateSourceIds": [
+        "nominatim-2026-12-01"
+      ],
+      "historicName": "Kirschau",
+      "noProvenLink": false,
+      "variants": [],
+      "images": [],
+      "historicMap": null,
+      "streetView": null,
+      "streetViewReason": "Not checked yet.",
+      "blurbSourceIds": [],
+      "address": "Kirschau",
+      "coordinatePrecision": "town",
+      "standsToday": "unknown",
+      "blurb_de": "Geburtsort von Ernst Hermann Kohlmann, Herberts Großvater, 1857.",
+      "coordinateMethod_de": "OpenStreetMap Nominatim, Orts- oder Stadtmitte, 1. Dezember 2026.",
+      "events": [
+        {
+          "id": "pe-kirschau-born-ernst-hermann-kohlmann-0",
+          "type": "born",
+          "personIds": [
+            "ernst-hermann-kohlmann"
+          ],
+          "date": "1857-08-06",
+          "dateStart": "1857-08-06",
+          "dateEnd": "1857-08-06",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Ernst Hermann Kohlmann: birth, 1857",
+          "confidence": "probable",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel"
+          ],
+          "factRef": "ernst-hermann-kohlmann.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Ernst Hermann Kohlmann: Geburt, 1857"
+        }
+      ]
+    },
+    {
+      "id": "friedersdorf-spree",
+      "name": "Friedersdorf (Neusalza-Spremberg)",
+      "kind": "town",
+      "precision": "town",
+      "lat": 51.0242089,
+      "lng": 14.5602553,
+      "uncertaintyMetres": 1200,
+      "drawAs": "area",
+      "inHomeRegion": true,
+      "country": "Germany",
+      "status": "published",
+      "blurb": "Friedrich August Kohlmann's village, as best the corrected entry on Herbert's Ahnentafel can be read. The reading is not certain.",
+      "coordinateMethod": "OpenStreetMap Nominatim town or village centre, 1 December 2026.",
+      "coordinateSourceIds": [
+        "nominatim-2026-12-01"
+      ],
+      "historicName": "Friedersdorf (Neusalza-Spremberg)",
+      "noProvenLink": false,
+      "variants": [],
+      "images": [],
+      "historicMap": null,
+      "streetView": null,
+      "streetViewReason": "Not checked yet.",
+      "blurbSourceIds": [],
+      "address": "Friedersdorf (Neusalza-Spremberg)",
+      "coordinatePrecision": "town",
+      "standsToday": "unknown",
+      "blurb_de": "Das Dorf von Friedrich August Kohlmann, soweit sich der verbesserte Eintrag auf Herberts Ahnentafel lesen lässt. Die Lesung ist nicht sicher.",
+      "coordinateMethod_de": "OpenStreetMap Nominatim, Orts- oder Stadtmitte, 1. Dezember 2026.",
+      "events": [
+        {
+          "id": "pe-friedersdorf-spree-born-friedrich-august-kohlmann-0",
+          "type": "born",
+          "personIds": [
+            "friedrich-august-kohlmann"
+          ],
+          "date": "1832-02-18",
+          "dateStart": "1832-02-18",
+          "dateEnd": "1832-02-18",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Friedrich August Kohlmann: birth, 1832",
+          "confidence": "unverified",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel"
+          ],
+          "factRef": "friedrich-august-kohlmann.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Friedrich August Kohlmann: Geburt, 1832"
+        },
+        {
+          "id": "pe-friedersdorf-spree-died-friedrich-august-kohlmann-1",
+          "type": "died",
+          "personIds": [
+            "friedrich-august-kohlmann"
+          ],
+          "date": "1892-06-17",
+          "dateStart": "1892-06-17",
+          "dateEnd": "1892-06-17",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Friedrich August Kohlmann: death, 1892",
+          "confidence": "unverified",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel"
+          ],
+          "factRef": "friedrich-august-kohlmann.death",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Friedrich August Kohlmann: Tod, 1892"
+        }
+      ]
+    },
+    {
+      "id": "oppach",
+      "name": "Oppach",
+      "kind": "town",
+      "precision": "town",
+      "lat": 51.0611516,
+      "lng": 14.5067579,
+      "uncertaintyMetres": 1200,
+      "drawAs": "area",
+      "inHomeRegion": true,
+      "country": "Germany",
+      "status": "published",
+      "blurb": "Birthplace of Luise Amalie Paul, Herbert's great-grandmother, as best the Ahnentafel can be read.",
+      "coordinateMethod": "OpenStreetMap Nominatim town or village centre, 1 December 2026.",
+      "coordinateSourceIds": [
+        "nominatim-2026-12-01"
+      ],
+      "historicName": "Oppach",
+      "noProvenLink": false,
+      "variants": [],
+      "images": [],
+      "historicMap": null,
+      "streetView": null,
+      "streetViewReason": "Not checked yet.",
+      "blurbSourceIds": [],
+      "address": "Oppach",
+      "coordinatePrecision": "town",
+      "standsToday": "unknown",
+      "blurb_de": "Geburtsort von Luise Amalie Paul, Herberts Urgroßmutter, soweit die Ahnentafel lesbar ist.",
+      "coordinateMethod_de": "OpenStreetMap Nominatim, Orts- oder Stadtmitte, 1. Dezember 2026.",
+      "events": [
+        {
+          "id": "pe-oppach-born-amalie-paul-0",
+          "type": "born",
+          "personIds": [
+            "amalie-paul"
+          ],
+          "date": "1834-07-17",
+          "dateStart": "1834-07-17",
+          "dateEnd": "1834-07-17",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Luise Amalie Kohlmann: birth, 1834",
+          "confidence": "unverified",
+          "sourceIds": [
+            "family-kohlmann-ahnentafel"
+          ],
+          "factRef": "amalie-paul.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": false,
+          "summary_de": "Luise Amalie Kohlmann: Geburt, 1834"
+        }
+      ]
+    },
+    {
+      "id": "mittweida",
+      "name": "Mittweida",
+      "kind": "town",
+      "precision": "town",
+      "lat": 50.9854597,
+      "lng": 12.9810458,
+      "uncertaintyMetres": 1500,
+      "drawAs": "area",
+      "inHomeRegion": true,
+      "country": "Germany",
+      "status": "published",
+      "blurb": "Birthplace of Ernst Max Woltmann, Brigitte's father, in 1888.",
+      "coordinateMethod": "OpenStreetMap Nominatim town or village centre, 1 December 2026.",
+      "coordinateSourceIds": [
+        "nominatim-2026-12-01"
+      ],
+      "historicName": "Mittweida",
+      "noProvenLink": false,
+      "variants": [],
+      "images": [],
+      "historicMap": null,
+      "streetView": null,
+      "streetViewReason": "Not checked yet.",
+      "blurbSourceIds": [],
+      "address": "Mittweida",
+      "coordinatePrecision": "town",
+      "standsToday": "unknown",
+      "blurb_de": "Geburtsort von Ernst Max Woltmann, Brigittes Vater, 1888.",
+      "coordinateMethod_de": "OpenStreetMap Nominatim, Orts- oder Stadtmitte, 1. Dezember 2026.",
+      "events": [
+        {
+          "id": "pe-mittweida-born-max-woltmann-0",
+          "type": "born",
+          "personIds": [
+            "max-woltmann"
+          ],
+          "date": "1888-09-28",
+          "dateStart": "1888-09-28",
+          "dateEnd": "1888-09-28",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Ernst Max Woltmann: birth, 1888",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-brigitte-notes"
+          ],
+          "factRef": "max-woltmann.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Ernst Max Woltmann: Geburt, 1888"
+        }
+      ]
+    },
+    {
+      "id": "steinigtwolmsdorf",
+      "name": "Steinigtwolmsdorf",
+      "kind": "town",
+      "precision": "town",
+      "lat": 51.0665752,
+      "lng": 14.3469061,
+      "uncertaintyMetres": 1200,
+      "drawAs": "area",
+      "inHomeRegion": true,
+      "country": "Germany",
+      "status": "published",
+      "blurb": "Max Eifler married Martha König here in 1927. It is the next village to Sohland.",
+      "coordinateMethod": "OpenStreetMap Nominatim town or village centre, 1 December 2026.",
+      "coordinateSourceIds": [
+        "nominatim-2026-12-01"
+      ],
+      "historicName": "Steinigtwolmsdorf",
+      "noProvenLink": false,
+      "variants": [],
+      "images": [],
+      "historicMap": null,
+      "streetView": null,
+      "streetViewReason": "Not checked yet.",
+      "blurbSourceIds": [],
+      "address": "Steinigtwolmsdorf",
+      "coordinatePrecision": "town",
+      "standsToday": "unknown",
+      "blurb_de": "Hier heiratete Max Eifler 1927 Martha König. Es ist das Nachbardorf von Sohland.",
+      "coordinateMethod_de": "OpenStreetMap Nominatim, Orts- oder Stadtmitte, 1. Dezember 2026.",
+      "events": [
+        {
+          "id": "pe-steinigtwolmsdorf-married-max-eifler-0",
+          "type": "married",
+          "personIds": [
+            "max-eifler",
+            "martha-koenig"
+          ],
+          "date": "1927-11-06",
+          "dateStart": "1927-11-06",
+          "dateEnd": "1927-11-06",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Max Eifler and Martha Eifler: marriage, 1927",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-max-martha-eifler-2017"
+          ],
+          "factRef": "max-eifler.spouses[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Max Eifler and Martha Eifler: Heirat, 1927"
+        }
+      ]
+    },
+    {
+      "id": "thierbach-vogtland",
+      "name": "Thierbach (Pausa-Mühltroff)",
+      "kind": "town",
+      "precision": "town",
+      "lat": 50.5794928,
+      "lng": 11.9454242,
+      "uncertaintyMetres": 1000,
+      "drawAs": "area",
+      "inHomeRegion": true,
+      "country": "Germany",
+      "status": "published",
+      "blurb": "Home of the Just family: Elise Becker's father and grandfather were born here. There are several Thierbachs; the chart says Thierbach in the Vogtland, near Ranspach and Wiesau, so this is the one by Pausa.",
+      "coordinateMethod": "OpenStreetMap Nominatim town or village centre, 1 December 2026.",
+      "coordinateSourceIds": [
+        "nominatim-2026-12-01"
+      ],
+      "historicName": "Thierbach (Pausa-Mühltroff)",
+      "noProvenLink": false,
+      "variants": [],
+      "images": [],
+      "historicMap": null,
+      "streetView": null,
+      "streetViewReason": "Not checked yet.",
+      "blurbSourceIds": [],
+      "address": "Thierbach (Pausa-Mühltroff)",
+      "coordinatePrecision": "town",
+      "standsToday": "unknown",
+      "blurb_de": "Heimat der Familie Just: Elise Beckers Vater und Großvater wurden hier geboren. Es gibt mehrere Orte namens Thierbach; die Tafel sagt Thierbach im Vogtland, nahe Ranspach und Wiesau, also dieses bei Pausa.",
+      "coordinateMethod_de": "OpenStreetMap Nominatim, Orts- oder Stadtmitte, 1. Dezember 2026.",
+      "events": [
+        {
+          "id": "pe-thierbach-vogtland-born-heinrich-just-0",
+          "type": "born",
+          "personIds": [
+            "heinrich-just"
+          ],
+          "date": "1850-07-01",
+          "dateStart": "1850-07-01",
+          "dateEnd": "1850-07-01",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Gottlieb Heinrich Just: birth, 1850",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "ahnentafel-2007-p2"
+          ],
+          "factRef": "heinrich-just.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Gottlieb Heinrich Just: Geburt, 1850"
+        },
+        {
+          "id": "pe-thierbach-vogtland-born-gottlieb-just-1",
+          "type": "born",
+          "personIds": [
+            "gottlieb-just"
+          ],
+          "date": "1814-11-02",
+          "dateStart": "1814-11-02",
+          "dateEnd": "1814-11-02",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Gottlieb Heinrich Just: birth, 1814",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "ahnentafel-2007-p2"
+          ],
+          "factRef": "gottlieb-just.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Gottlieb Heinrich Just: Geburt, 1814"
+        },
+        {
+          "id": "pe-thierbach-vogtland-died-gottlieb-just-2",
+          "type": "died",
+          "personIds": [
+            "gottlieb-just"
+          ],
+          "date": "1874-09-16",
+          "dateStart": "1874-09-16",
+          "dateEnd": "1874-09-16",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Gottlieb Heinrich Just: death, 1874",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "ahnentafel-2007-p2"
+          ],
+          "factRef": "gottlieb-just.death",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Gottlieb Heinrich Just: Tod, 1874"
+        },
+        {
+          "id": "pe-thierbach-vogtland-worked-gottlieb-just-3",
+          "type": "worked",
+          "personIds": [
+            "gottlieb-just"
+          ],
+          "date": null,
+          "dateStart": null,
+          "dateEnd": null,
+          "datePrecision": "unknown",
+          "approximate": false,
+          "summary": "Gottlieb Heinrich Just: work",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "ahnentafel-2007-p2"
+          ],
+          "factRef": "gottlieb-just.occupations[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Gottlieb Heinrich Just: Arbeit"
+        },
+        {
+          "id": "pe-thierbach-vogtland-died-rosina-kemnitz-4",
+          "type": "died",
+          "personIds": [
+            "rosina-kemnitz"
+          ],
+          "date": "1888-01-02",
+          "dateStart": "1888-01-02",
+          "dateEnd": "1888-01-02",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Eva Rosina Just: death, 1888",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "ahnentafel-2007-p2"
+          ],
+          "factRef": "rosina-kemnitz.death",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Eva Rosina Just: Tod, 1888"
+        }
+      ]
+    },
+    {
+      "id": "ransbach-pausa",
+      "name": "Ranspach (Pausa-Mühltroff)",
+      "kind": "town",
+      "precision": "town",
+      "lat": 50.5631319,
+      "lng": 11.9749081,
+      "uncertaintyMetres": 1000,
+      "drawAs": "area",
+      "inHomeRegion": true,
+      "country": "Germany",
+      "status": "published",
+      "blurb": "Birthplace of Eva Rosina Kemnitz, Elise Becker's grandmother, in 1819.",
+      "coordinateMethod": "OpenStreetMap Nominatim town or village centre, 1 December 2026.",
+      "coordinateSourceIds": [
+        "nominatim-2026-12-01"
+      ],
+      "historicName": "Ranspach (Pausa-Mühltroff)",
+      "noProvenLink": false,
+      "variants": [],
+      "images": [],
+      "historicMap": null,
+      "streetView": null,
+      "streetViewReason": "Not checked yet.",
+      "blurbSourceIds": [],
+      "address": "Ranspach (Pausa-Mühltroff)",
+      "coordinatePrecision": "town",
+      "standsToday": "unknown",
+      "blurb_de": "Geburtsort von Eva Rosina Kemnitz, Elise Beckers Großmutter, 1819.",
+      "coordinateMethod_de": "OpenStreetMap Nominatim, Orts- oder Stadtmitte, 1. Dezember 2026.",
+      "events": [
+        {
+          "id": "pe-ransbach-pausa-born-rosina-kemnitz-0",
+          "type": "born",
+          "personIds": [
+            "rosina-kemnitz"
+          ],
+          "date": "1819-01-21",
+          "dateStart": "1819-01-21",
+          "dateEnd": "1819-01-21",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Eva Rosina Just: birth, 1819",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "ahnentafel-2007-p2"
+          ],
+          "factRef": "rosina-kemnitz.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Eva Rosina Just: Geburt, 1819"
+        }
+      ]
+    },
+    {
+      "id": "tschernitz",
+      "name": "Tschernitz",
+      "kind": "town",
+      "precision": "town",
+      "lat": 51.5843395,
+      "lng": 14.6119141,
+      "uncertaintyMetres": 1500,
+      "drawAs": "area",
+      "inHomeRegion": false,
+      "country": "Germany",
+      "status": "published",
+      "blurb": "Minna Tschuschke, Elise Becker's mother, was born here in 1852 and her mother died here. The chart says Oberlausitz; this Tschernitz lies in Lower Lusatia, the only place of the name, so the pin is probable rather than certain.",
+      "coordinateMethod": "OpenStreetMap Nominatim town or village centre, 1 December 2026.",
+      "coordinateSourceIds": [
+        "nominatim-2026-12-01"
+      ],
+      "historicName": "Tschernitz",
+      "noProvenLink": false,
+      "variants": [],
+      "images": [],
+      "historicMap": null,
+      "streetView": null,
+      "streetViewReason": "Not checked yet.",
+      "blurbSourceIds": [],
+      "address": "Tschernitz",
+      "coordinatePrecision": "town",
+      "standsToday": "unknown",
+      "blurb_de": "Minna Tschuschke, Elise Beckers Mutter, wurde hier 1852 geboren, und ihre Mutter starb hier. Die Tafel sagt Oberlausitz; dieses Tschernitz liegt in der Niederlausitz, der einzige Ort des Namens, daher ist die Markierung wahrscheinlich, nicht sicher.",
+      "coordinateMethod_de": "OpenStreetMap Nominatim, Orts- oder Stadtmitte, 1. Dezember 2026.",
+      "events": [
+        {
+          "id": "pe-tschernitz-born-minna-tschuschke-0",
+          "type": "born",
+          "personIds": [
+            "minna-tschuschke"
+          ],
+          "date": "1852-01-08",
+          "dateStart": "1852-01-08",
+          "dateEnd": "1852-01-08",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Amalie Emilie Minna Just: birth, 1852",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "ahnentafel-2007-p2"
+          ],
+          "factRef": "minna-tschuschke.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Amalie Emilie Minna Just: Geburt, 1852"
+        },
+        {
+          "id": "pe-tschernitz-died-ottilie-maschke-1",
+          "type": "died",
+          "personIds": [
+            "ottilie-maschke"
+          ],
+          "date": "1871-12-23",
+          "dateStart": "1871-12-23",
+          "dateEnd": "1871-12-23",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Amalie Ottilie Tschuschke: death, 1871",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "ahnentafel-2007-p2"
+          ],
+          "factRef": "ottilie-maschke.death",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Amalie Ottilie Tschuschke: Tod, 1871"
+        }
+      ]
+    },
+    {
+      "id": "auerbach-vogtland",
+      "name": "Auerbach/Vogtland",
+      "kind": "town",
+      "precision": "town",
+      "lat": 50.4924517,
+      "lng": 12.4266725,
+      "uncertaintyMetres": 2000,
+      "drawAs": "area",
+      "inHomeRegion": true,
+      "country": "Germany",
+      "status": "published",
+      "blurb": "Heinrich Just married Minna Tschuschke here in 1876; her father, the brewery owner Moritz Tschuschke, died here in 1880.",
+      "coordinateMethod": "OpenStreetMap Nominatim town or village centre, 1 December 2026.",
+      "coordinateSourceIds": [
+        "nominatim-2026-12-01"
+      ],
+      "historicName": "Auerbach/Vogtland",
+      "noProvenLink": false,
+      "variants": [],
+      "images": [],
+      "historicMap": null,
+      "streetView": null,
+      "streetViewReason": "Not checked yet.",
+      "blurbSourceIds": [],
+      "address": "Auerbach/Vogtland",
+      "coordinatePrecision": "town",
+      "standsToday": "unknown",
+      "blurb_de": "Hier heiratete Heinrich Just 1876 Minna Tschuschke; ihr Vater, der Brauereibesitzer Moritz Tschuschke, starb hier 1880.",
+      "coordinateMethod_de": "OpenStreetMap Nominatim, Orts- oder Stadtmitte, 1. Dezember 2026.",
+      "events": [
+        {
+          "id": "pe-auerbach-vogtland-married-heinrich-just-0",
+          "type": "married",
+          "personIds": [
+            "heinrich-just",
+            "minna-tschuschke"
+          ],
+          "date": "1876-04-29",
+          "dateStart": "1876-04-29",
+          "dateEnd": "1876-04-29",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Gottlieb Heinrich Just and Amalie Emilie Minna Just: marriage, 1876",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "ahnentafel-2007-p2"
+          ],
+          "factRef": "heinrich-just.spouses[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Gottlieb Heinrich Just and Amalie Emilie Minna Just: Heirat, 1876"
+        },
+        {
+          "id": "pe-auerbach-vogtland-died-moritz-tschuschke-1",
+          "type": "died",
+          "personIds": [
+            "moritz-tschuschke"
+          ],
+          "date": "1880-07-23",
+          "dateStart": "1880-07-23",
+          "dateEnd": "1880-07-23",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Adolf Huldreich Moritz Tschuschke: death, 1880",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "ahnentafel-2007-p2"
+          ],
+          "factRef": "moritz-tschuschke.death",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Adolf Huldreich Moritz Tschuschke: Tod, 1880"
+        }
+      ]
+    },
+    {
+      "id": "koblenz",
+      "name": "Koblenz",
+      "kind": "town",
+      "precision": "town",
+      "lat": 50.3533278,
+      "lng": 7.5943951,
+      "uncertaintyMetres": 3000,
+      "drawAs": "area",
+      "inHomeRegion": false,
+      "country": "Germany",
+      "status": "published",
+      "blurb": "Johannes Max (Wolfgang) Woltmann, Brigitte's brother, died here in 1989.",
+      "coordinateMethod": "OpenStreetMap Nominatim town or village centre, 1 December 2026.",
+      "coordinateSourceIds": [
+        "nominatim-2026-12-01"
+      ],
+      "historicName": "Koblenz",
+      "noProvenLink": false,
+      "variants": [],
+      "images": [],
+      "historicMap": null,
+      "streetView": null,
+      "streetViewReason": "Not checked yet.",
+      "blurbSourceIds": [],
+      "address": "Koblenz",
+      "coordinatePrecision": "town",
+      "standsToday": "unknown",
+      "blurb_de": "Johannes Max (Wolfgang) Woltmann, Brigittes Bruder, starb hier 1989.",
+      "coordinateMethod_de": "OpenStreetMap Nominatim, Orts- oder Stadtmitte, 1. Dezember 2026.",
+      "events": [
+        {
+          "id": "pe-koblenz-died-johannes-woltmann-0",
+          "type": "died",
+          "personIds": [
+            "johannes-woltmann"
+          ],
+          "date": "1989-05",
+          "dateStart": "1989-05-01",
+          "dateEnd": "1989-05-28",
+          "datePrecision": "month",
+          "approximate": false,
+          "summary": "Johannes Max Woltmann: death, 1989",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-brigitte-notes"
+          ],
+          "factRef": "johannes-woltmann.death",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Johannes Max Woltmann: Tod, 1989"
+        }
+      ]
+    },
+    {
+      "id": "berlin",
+      "name": "Berlin",
+      "kind": "town",
+      "precision": "town",
+      "lat": 52.5173885,
+      "lng": 13.3951309,
+      "uncertaintyMetres": 8000,
+      "drawAs": "area",
+      "inHomeRegion": false,
+      "country": "Germany",
+      "status": "published",
+      "blurb": "Ruth Weber née Woltmann, Brigitte's sister, died here in 1961, after the Wall was built.",
+      "coordinateMethod": "OpenStreetMap Nominatim town or village centre, 1 December 2026.",
+      "coordinateSourceIds": [
+        "nominatim-2026-12-01"
+      ],
+      "historicName": "Berlin",
+      "noProvenLink": false,
+      "variants": [],
+      "images": [],
+      "historicMap": null,
+      "streetView": null,
+      "streetViewReason": "Not checked yet.",
+      "blurbSourceIds": [],
+      "address": "Berlin",
+      "coordinatePrecision": "town",
+      "standsToday": "unknown",
+      "blurb_de": "Ruth Weber geb. Woltmann, Brigittes Schwester, starb hier 1961, nach dem Bau der Mauer.",
+      "coordinateMethod_de": "OpenStreetMap Nominatim, Orts- oder Stadtmitte, 1. Dezember 2026.",
+      "events": [
+        {
+          "id": "pe-berlin-died-ruth-woltmann-0",
+          "type": "died",
+          "personIds": [
+            "ruth-woltmann"
+          ],
+          "date": "1961",
+          "dateStart": "1961-01-01",
+          "dateEnd": "1961-12-31",
+          "datePrecision": "year",
+          "approximate": false,
+          "summary": "Ruth Weber: death, 1961",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-brigitte-notes"
+          ],
+          "factRef": "ruth-woltmann.death",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Ruth Weber: Tod, 1961"
+        }
+      ]
+    },
+    {
+      "id": "eisenach",
+      "name": "Eisenach",
+      "kind": "town",
+      "precision": "town",
+      "lat": 50.9747134,
+      "lng": 10.3193565,
+      "uncertaintyMetres": 3000,
+      "drawAs": "area",
+      "inHomeRegion": false,
+      "country": "Germany",
+      "status": "published",
+      "blurb": "Brigitte's grandmother Friederike Remmler was a factory worker from Eisenach.",
+      "coordinateMethod": "OpenStreetMap Nominatim town or village centre, 1 December 2026.",
+      "coordinateSourceIds": [
+        "nominatim-2026-12-01"
+      ],
+      "historicName": "Eisenach",
+      "noProvenLink": false,
+      "variants": [],
+      "images": [],
+      "historicMap": null,
+      "streetView": null,
+      "streetViewReason": "Not checked yet.",
+      "blurbSourceIds": [],
+      "address": "Eisenach",
+      "coordinatePrecision": "town",
+      "standsToday": "unknown",
+      "blurb_de": "Brigittes Großmutter Friederike Remmler war Fabrikarbeiterin aus Eisenach.",
+      "coordinateMethod_de": "OpenStreetMap Nominatim, Orts- oder Stadtmitte, 1. Dezember 2026.",
+      "events": [
+        {
+          "id": "pe-eisenach-born-friederike-remmler-0",
+          "type": "born",
+          "personIds": [
+            "friederike-remmler"
+          ],
+          "date": "1863-01-08",
+          "dateStart": "1863-01-08",
+          "dateEnd": "1863-01-08",
+          "datePrecision": "exact",
+          "approximate": false,
+          "summary": "Friederike Woltmann: birth, 1863",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-brigitte-notes"
+          ],
+          "factRef": "friederike-remmler.birth",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Friederike Woltmann: Geburt, 1863"
+        }
+      ]
+    },
+    {
+      "id": "binnewitz",
+      "name": "Binnewitz",
+      "kind": "town",
+      "precision": "town",
+      "lat": 51.143356,
+      "lng": 14.4608461,
+      "uncertaintyMetres": 800,
+      "drawAs": "area",
+      "inHomeRegion": true,
+      "country": "Germany",
+      "status": "published",
+      "blurb": "Hans Lehmann, son of Alwin Eifler's sister Martha, lived here.",
+      "coordinateMethod": "OpenStreetMap Nominatim town or village centre, 1 December 2026.",
+      "coordinateSourceIds": [
+        "nominatim-2026-12-01"
+      ],
+      "historicName": "Binnewitz",
+      "noProvenLink": false,
+      "variants": [],
+      "images": [],
+      "historicMap": null,
+      "streetView": null,
+      "streetViewReason": "Not checked yet.",
+      "blurbSourceIds": [],
+      "address": "Binnewitz",
+      "coordinatePrecision": "town",
+      "standsToday": "unknown",
+      "blurb_de": "Hans Lehmann, Sohn von Alwin Eiflers Schwester Martha, lebte hier.",
+      "coordinateMethod_de": "OpenStreetMap Nominatim, Orts- oder Stadtmitte, 1. Dezember 2026.",
+      "events": [
+        {
+          "id": "pe-binnewitz-lived-hans-lehmann-0",
+          "type": "lived",
+          "personIds": [
+            "hans-lehmann"
+          ],
+          "date": null,
+          "dateStart": null,
+          "dateEnd": null,
+          "datePrecision": "unknown",
+          "approximate": false,
+          "summary": "Hans Lehmann: lived here",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-lehmann-letter-2019"
+          ],
+          "factRef": "hans-lehmann.residences[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Hans Lehmann: wohnte hier"
+        }
+      ]
+    },
+    {
+      "id": "milwaukee",
+      "name": "Milwaukee, Wisconsin",
+      "kind": "town",
+      "precision": "town",
+      "lat": 43.0386475,
+      "lng": -87.9090751,
+      "uncertaintyMetres": 8000,
+      "drawAs": "area",
+      "inHomeRegion": false,
+      "country": "United States",
+      "status": "published",
+      "blurb": "A family note says Pauline née Paul, married Forster, lived here in the USA.",
+      "coordinateMethod": "OpenStreetMap Nominatim town or village centre, 1 December 2026.",
+      "coordinateSourceIds": [
+        "nominatim-2026-12-01"
+      ],
+      "historicName": "Milwaukee, Wisconsin",
+      "noProvenLink": false,
+      "variants": [],
+      "images": [],
+      "historicMap": null,
+      "streetView": null,
+      "streetViewReason": "Not checked yet.",
+      "blurbSourceIds": [],
+      "address": "Milwaukee, Wisconsin",
+      "coordinatePrecision": "town",
+      "standsToday": "unknown",
+      "blurb_de": "Eine Familiennotiz sagt, Pauline geb. Paul, verh. Forster, habe hier in den USA gelebt.",
+      "coordinateMethod_de": "OpenStreetMap Nominatim, Orts- oder Stadtmitte, 1. Dezember 2026.",
+      "events": [
+        {
+          "id": "pe-milwaukee-lived-pauline-forster-0",
+          "type": "lived",
+          "personIds": [
+            "pauline-forster"
+          ],
+          "date": null,
+          "dateStart": null,
+          "dateEnd": null,
+          "datePrecision": "unknown",
+          "approximate": false,
+          "summary": "Pauline Forster: lived here",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-kohlmann-descendants"
+          ],
+          "factRef": "pauline-forster.residences[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Pauline Forster: wohnte hier"
+        }
+      ]
+    },
+    {
+      "id": "vienna",
+      "name": "Vienna (Wien)",
+      "kind": "town",
+      "precision": "town",
+      "lat": 48.2083537,
+      "lng": 16.3725042,
+      "uncertaintyMetres": 8000,
+      "drawAs": "area",
+      "inHomeRegion": false,
+      "country": "Austria",
+      "status": "published",
+      "blurb": "Gretel Lehmann, daughter of Alwin Eifler's sister Martha, lived here.",
+      "coordinateMethod": "OpenStreetMap Nominatim town or village centre, 1 December 2026.",
+      "coordinateSourceIds": [
+        "nominatim-2026-12-01"
+      ],
+      "historicName": "Vienna (Wien)",
+      "noProvenLink": false,
+      "variants": [],
+      "images": [],
+      "historicMap": null,
+      "streetView": null,
+      "streetViewReason": "Not checked yet.",
+      "blurbSourceIds": [],
+      "address": "Vienna (Wien)",
+      "coordinatePrecision": "town",
+      "standsToday": "unknown",
+      "blurb_de": "Gretel Lehmann, Tochter von Alwin Eiflers Schwester Martha, lebte hier.",
+      "coordinateMethod_de": "OpenStreetMap Nominatim, Orts- oder Stadtmitte, 1. Dezember 2026.",
+      "events": [
+        {
+          "id": "pe-vienna-lived-gretel-lehmann-0",
+          "type": "lived",
+          "personIds": [
+            "gretel-lehmann"
+          ],
+          "date": null,
+          "dateStart": null,
+          "dateEnd": null,
+          "datePrecision": "unknown",
+          "approximate": false,
+          "summary": "Gretel Lehmann: lived here",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-lehmann-letter-2019"
+          ],
+          "factRef": "gretel-lehmann.residences[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Gretel Lehmann: wohnte hier"
+        }
+      ]
+    },
+    {
+      "id": "gruenstadt",
+      "name": "Grünstadt",
+      "kind": "town",
+      "precision": "town",
+      "lat": 49.5653661,
+      "lng": 8.1634571,
+      "uncertaintyMetres": 2000,
+      "drawAs": "area",
+      "inHomeRegion": false,
+      "country": "Germany",
+      "status": "published",
+      "blurb": "Susanne Woltmann, Brigitte's eldest sister, lived in an old people's home here.",
+      "coordinateMethod": "OpenStreetMap Nominatim town or village centre, 1 December 2026.",
+      "coordinateSourceIds": [
+        "nominatim-2026-12-01"
+      ],
+      "historicName": "Grünstadt",
+      "noProvenLink": false,
+      "variants": [],
+      "images": [],
+      "historicMap": null,
+      "streetView": null,
+      "streetViewReason": "Not checked yet.",
+      "blurbSourceIds": [],
+      "address": "Grünstadt",
+      "coordinatePrecision": "town",
+      "standsToday": "unknown",
+      "blurb_de": "Susanne Woltmann, Brigittes älteste Schwester, lebte hier in einem Altersheim.",
+      "coordinateMethod_de": "OpenStreetMap Nominatim, Orts- oder Stadtmitte, 1. Dezember 2026.",
+      "events": [
+        {
+          "id": "pe-gruenstadt-lived-susanne-woltmann-0",
+          "type": "lived",
+          "personIds": [
+            "susanne-woltmann"
+          ],
+          "date": null,
+          "dateStart": null,
+          "dateEnd": null,
+          "datePrecision": "unknown",
+          "approximate": false,
+          "summary": "Susanne Charlotte Woltmann: lived here",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-brigitte-notes"
+          ],
+          "factRef": "susanne-woltmann.residences[0]",
+          "pages": [],
+          "recordCrops": [],
+          "familyStatement": true,
+          "summary_de": "Susanne Charlotte Woltmann: wohnte hier"
+        }
+      ]
     }
   ]
 }

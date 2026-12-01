@@ -375,6 +375,945 @@
         "text_de": "Verlustliste Sachsen Nr. 25, 9 October 1914 (des.genealogy.net)"
       },
       "headline_de": "Ein Max Woltmann aus Mittweida wird 1914 als verwundet gemeldet; ein möglicher Anhaltspunkt für Brigittes Familie."
+    },
+    {
+      "id": "herbert-ahnentafel",
+      "found": "2026-12-01",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "personIds": [
+        "alvin"
+      ],
+      "covers": [
+        "birth:alvin",
+        "birth:amalie-paul",
+        "birth:auguste-paul",
+        "birth:emma-adler",
+        "birth:ernst-hermann-kohlmann",
+        "birth:friederike-paul",
+        "birth:friedrich-august-kohlmann",
+        "birth:friedrich-wilhelm-adler",
+        "birth:hermann-emil-adler",
+        "birth:johann-gottlieb-lebelt",
+        "birth:karl-paul-kohlmann",
+        "birth:pauline-lebelt",
+        "birth:wilhelm-paul",
+        "birth:wilhelmine-hermann",
+        "death:friederike-paul",
+        "death:friedrich-august-kohlmann",
+        "death:hermann-emil-adler",
+        "death:johann-gottlieb-lebelt",
+        "death:wilhelm-paul",
+        "death:wilhelmine-hermann",
+        "document:alvin:b485b3fb08",
+        "document:emma-adler:975477ed6f",
+        "document:ernst-hermann-kohlmann:41aae1387e",
+        "document:friedrich-august-kohlmann:026270be04",
+        "document:friedrich-wilhelm-adler:2ff71b6b70",
+        "document:hermann-emil-adler:66b6c01f1b",
+        "document:johann-gottlieb-lebelt:4b499cd015",
+        "document:karl-paul-kohlmann:bbb693da09",
+        "document:wilhelm-paul:201374de6a",
+        "fact:alvin:religion",
+        "fact:friederike-paul:maiden-name",
+        "fact:karl-paul-kohlmann:name",
+        "fact:karl-paul-kohlmann:religion",
+        "occupation:friedrich-august-kohlmann:zeugarbeiter-cloth-worker:",
+        "occupation:friedrich-wilhelm-adler:steinschleifer-stone-polisher:",
+        "occupation:hermann-emil-adler:steinschleifer-stone-polisher:",
+        "occupation:johann-gottlieb-lebelt:steinschleifer-stone-polisher:",
+        "occupation:karl-paul-kohlmann:weber-weaver:",
+        "occupation:wilhelm-paul:zimmermann-carpenter-and-a-second-trade:",
+        "parent:alvin:emma-adler",
+        "parent:alvin:karl-paul-kohlmann",
+        "parent:anna-wagner:auguste-paul",
+        "parent:anna-wagner:ernst-hermann-kohlmann",
+        "parent:auguste-paul:friederike-paul",
+        "parent:auguste-paul:wilhelm-paul",
+        "parent:emil-kohlmann:auguste-paul",
+        "parent:emil-kohlmann:ernst-hermann-kohlmann",
+        "parent:emma-adler:hermann-emil-adler",
+        "parent:emma-adler:pauline-lebelt",
+        "parent:erich-kohlmann:emma-adler",
+        "parent:erich-kohlmann:karl-paul-kohlmann",
+        "parent:ernst-hermann-kohlmann:amalie-paul",
+        "parent:ernst-hermann-kohlmann:friedrich-august-kohlmann",
+        "parent:ernst-kohlmann-jr:auguste-paul",
+        "parent:ernst-kohlmann-jr:ernst-hermann-kohlmann",
+        "parent:hermann-emil-adler:christiane-eisold",
+        "parent:hermann-emil-adler:friedrich-wilhelm-adler",
+        "parent:hermann-kohlmann:auguste-paul",
+        "parent:hermann-kohlmann:ernst-hermann-kohlmann",
+        "parent:karl-paul-kohlmann:auguste-paul",
+        "parent:karl-paul-kohlmann:ernst-hermann-kohlmann",
+        "parent:pauline-forster:friederike-paul",
+        "parent:pauline-forster:wilhelm-paul",
+        "parent:pauline-lebelt:johann-gottlieb-lebelt",
+        "parent:pauline-lebelt:wilhelmine-hermann",
+        "parent:richard-kohlmann:auguste-paul",
+        "parent:richard-kohlmann:ernst-hermann-kohlmann",
+        "person:amalie-paul",
+        "person:anna-wagner",
+        "person:auguste-paul",
+        "person:christiane-eisold",
+        "person:emil-kohlmann",
+        "person:emma-adler",
+        "person:erich-kohlmann",
+        "person:ernst-hermann-kohlmann",
+        "person:ernst-kohlmann-jr",
+        "person:friederike-paul",
+        "person:friedrich-august-kohlmann",
+        "person:friedrich-wilhelm-adler",
+        "person:hermann-emil-adler",
+        "person:hermann-kohlmann",
+        "person:johann-gottlieb-lebelt",
+        "person:karl-paul-kohlmann",
+        "person:pauline-forster",
+        "person:pauline-lebelt",
+        "person:richard-kohlmann",
+        "person:wilhelm-paul",
+        "person:wilhelmine-hermann",
+        "spouse:amalie-paul:friedrich-august-kohlmann",
+        "spouse:auguste-paul:ernst-hermann-kohlmann",
+        "spouse:christiane-eisold:friedrich-wilhelm-adler",
+        "spouse:emma-adler:karl-paul-kohlmann",
+        "spouse:friederike-paul:wilhelm-paul",
+        "spouse:hermann-emil-adler:pauline-lebelt",
+        "spouse:johann-gottlieb-lebelt:wilhelmine-hermann"
+      ],
+      "confidence": "probable",
+      "headline": "Herbert Kohlmann's own Ahnentafel gives his full name, Herbert Walter, and his birth in Taubenheim on the Spree on 25 October 1924.",
+      "headline_de": "Herbert Kohlmanns eigene Ahnentafel nennt seinen vollen Namen, Herbert Walter, und seine Geburt am 25. Oktober 1924 in Taubenheim an der Spree.",
+      "source": {
+        "text": "Ahnentafel of Herbert Walter Kohlmann, form 218 A (family papers)",
+        "url": "images/records/family/ahnentafel-kohlmann-herbert.jpg",
+        "text_de": "Ahnentafel von Herbert Walter Kohlmann, Formular 218 A (Familienpapiere)"
+      },
+      "image": "images/records/family/ahnentafel-kohlmann-herbert.jpg",
+      "imageAlt": "Herbert's own box on his Ahnentafel, highlighted."
+    },
+    {
+      "id": "karl-emma-deaths",
+      "found": "2026-12-01",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "personIds": [
+        "karl-paul-kohlmann",
+        "emma-adler"
+      ],
+      "covers": [],
+      "confidence": "family tradition",
+      "headline": "Herbert's parents, Karl and Emma Kohlmann, both died in Bautzen: Karl on 5 April 1969, Emma in 1974.",
+      "headline_de": "Herberts Eltern, Karl und Emma Kohlmann, starben beide in Bautzen: Karl am 5. April 1969, Emma 1974.",
+      "source": {
+        "text": "Typed chart of Thomas's forebears, about 2007 (family papers)",
+        "url": "images/records/family/vorfahren-thomas-karl-emma.jpg",
+        "text_de": "Maschinengeschriebene Tafel der Vorfahren von Thomas, um 2007 (Familienpapiere)"
+      },
+      "image": "images/records/family/vorfahren-thomas-karl-emma.jpg",
+      "imageAlt": "Karl and Emma's boxes on the typed chart, highlighted."
+    },
+    {
+      "id": "karl-emma",
+      "found": "2026-12-01",
+      "findType": "person",
+      "foundBy": "Stuart",
+      "personIds": [
+        "karl-paul-kohlmann",
+        "emma-adler"
+      ],
+      "covers": [],
+      "confidence": "probable",
+      "headline": "Herbert's parents were the weaver Karl Paul Kohlmann and Emma Martha Adler, who married in Taubenheim on 10 June 1917.",
+      "headline_de": "Herberts Eltern waren der Weber Karl Paul Kohlmann und Emma Martha Adler, die am 10. Juni 1917 in Taubenheim heirateten.",
+      "source": {
+        "text": "Ahnentafel of Herbert Walter Kohlmann, form 218 A (family papers)",
+        "url": "images/records/family/ahnentafel-kohlmann-karl-paul.jpg",
+        "text_de": "Ahnentafel von Herbert Walter Kohlmann, Formular 218 A (Familienpapiere)"
+      },
+      "image": "images/records/family/ahnentafel-kohlmann-karl-paul.jpg",
+      "imageAlt": "The father's box on Herbert's Ahnentafel, highlighted."
+    },
+    {
+      "id": "kohlmann-grandparents",
+      "found": "2026-12-01",
+      "findType": "person",
+      "foundBy": "Stuart",
+      "personIds": [
+        "ernst-hermann-kohlmann",
+        "auguste-paul"
+      ],
+      "covers": [],
+      "confidence": "probable",
+      "headline": "Herbert's Kohlmann grandparents were Ernst Hermann Kohlmann of Kirschau and Auguste Paul of Taubenheim, both born in 1857 and married in 1880.",
+      "headline_de": "Herberts Großeltern Kohlmann waren Ernst Hermann Kohlmann aus Kirschau und Auguste Paul aus Taubenheim, beide 1857 geboren und 1880 verheiratet.",
+      "source": {
+        "text": "Ahnentafel of Herbert Walter Kohlmann, form 218 A (family papers)",
+        "url": "images/records/family/ahnentafel-kohlmann-ernst-hermann-auguste.jpg",
+        "text_de": "Ahnentafel von Herbert Walter Kohlmann, Formular 218 A (Familienpapiere)"
+      },
+      "image": "images/records/family/ahnentafel-kohlmann-ernst-hermann-auguste.jpg",
+      "imageAlt": "Boxes 4 and 5 on Herbert's Ahnentafel, highlighted."
+    },
+    {
+      "id": "adler-grandparents",
+      "found": "2026-12-01",
+      "findType": "person",
+      "foundBy": "Stuart",
+      "personIds": [
+        "hermann-emil-adler",
+        "pauline-lebelt"
+      ],
+      "covers": [],
+      "confidence": "probable",
+      "headline": "Herbert's mother's parents were the stone polisher Hermann Emil Adler and Pauline Auguste Lebelt, married in Taubenheim in 1896.",
+      "headline_de": "Die Eltern von Herberts Mutter waren der Steinschleifer Hermann Emil Adler und Pauline Auguste Lebelt, 1896 in Taubenheim verheiratet.",
+      "source": {
+        "text": "Ahnentafel of Herbert Walter Kohlmann, form 218 A (family papers)",
+        "url": "images/records/family/ahnentafel-kohlmann-hermann-emil-pauline.jpg",
+        "text_de": "Ahnentafel von Herbert Walter Kohlmann, Formular 218 A (Familienpapiere)"
+      },
+      "image": "images/records/family/ahnentafel-kohlmann-hermann-emil-pauline.jpg",
+      "imageAlt": "Boxes 6 and 7 on Herbert's Ahnentafel, highlighted."
+    },
+    {
+      "id": "kohlmann-great-grandparents",
+      "found": "2026-12-01",
+      "findType": "person",
+      "foundBy": "Stuart",
+      "personIds": [
+        "friedrich-august-kohlmann",
+        "amalie-paul"
+      ],
+      "covers": [],
+      "confidence": "probable",
+      "headline": "The Kohlmann line goes back to Friedrich August Kohlmann, born in 1832, and Luise Amalie Paul, born in 1834.",
+      "headline_de": "Die Linie Kohlmann reicht zurück bis Friedrich August Kohlmann, geboren 1832, und Luise Amalie Paul, geboren 1834.",
+      "source": {
+        "text": "Ahnentafel of Herbert Walter Kohlmann, form 218 A (family papers)",
+        "url": "images/records/family/ahnentafel-kohlmann-friedrich-august-amalie.jpg",
+        "text_de": "Ahnentafel von Herbert Walter Kohlmann, Formular 218 A (Familienpapiere)"
+      },
+      "image": "images/records/family/ahnentafel-kohlmann-friedrich-august-amalie.jpg",
+      "imageAlt": "Boxes 8 and 9 on Herbert's Ahnentafel, highlighted."
+    },
+    {
+      "id": "paul-great-grandparents",
+      "found": "2026-12-01",
+      "findType": "person",
+      "foundBy": "Stuart",
+      "personIds": [
+        "wilhelm-paul",
+        "friederike-paul"
+      ],
+      "covers": [],
+      "confidence": "probable",
+      "headline": "Johann Wilhelm Paul, a carpenter of Taubenheim, and his wife Friederike were Herbert's great-grandparents; he died in 1896 and she in 1906.",
+      "headline_de": "Johann Wilhelm Paul, Zimmermann in Taubenheim, und seine Frau Friederike waren Herberts Urgroßeltern; er starb 1896, sie 1906.",
+      "source": {
+        "text": "Ahnentafel of Herbert Walter Kohlmann, form 218 A (family papers)",
+        "url": "images/records/family/ahnentafel-kohlmann-wilhelm-friederike-paul.jpg",
+        "text_de": "Ahnentafel von Herbert Walter Kohlmann, Formular 218 A (Familienpapiere)"
+      },
+      "image": "images/records/family/ahnentafel-kohlmann-wilhelm-friederike-paul.jpg",
+      "imageAlt": "Boxes 10 and 11 on Herbert's Ahnentafel, highlighted."
+    },
+    {
+      "id": "adler-eisold",
+      "found": "2026-12-01",
+      "findType": "person",
+      "foundBy": "Stuart",
+      "personIds": [
+        "friedrich-wilhelm-adler",
+        "christiane-eisold"
+      ],
+      "covers": [],
+      "confidence": "probable",
+      "headline": "Friedrich Wilhelm Adler, a stone polisher born in Taubenheim in 1848, and Christiane Wilhelmine Eisold were Emma Adler's grandparents.",
+      "headline_de": "Friedrich Wilhelm Adler, Steinschleifer, 1848 in Taubenheim geboren, und Christiane Wilhelmine Eisold waren Emma Adlers Großeltern.",
+      "source": {
+        "text": "Ahnentafel of Herbert Walter Kohlmann, form 218 A (family papers)",
+        "url": "images/records/family/ahnentafel-kohlmann-friedrich-wilhelm-adler-eisold.jpg",
+        "text_de": "Ahnentafel von Herbert Walter Kohlmann, Formular 218 A (Familienpapiere)"
+      },
+      "image": "images/records/family/ahnentafel-kohlmann-friedrich-wilhelm-adler-eisold.jpg",
+      "imageAlt": "Boxes 12 and 13 on Herbert's Ahnentafel, highlighted."
+    },
+    {
+      "id": "lebelt-hermann",
+      "found": "2026-12-01",
+      "findType": "person",
+      "foundBy": "Stuart",
+      "personIds": [
+        "johann-gottlieb-lebelt",
+        "wilhelmine-hermann"
+      ],
+      "covers": [],
+      "confidence": "probable",
+      "headline": "Johann Gottlieb Lebelt and Wilhelmine Hermann, both of Taubenheim, complete the fourth generation of Herbert's Ahnentafel; both died in 1913.",
+      "headline_de": "Johann Gottlieb Lebelt und Wilhelmine Hermann, beide aus Taubenheim, vervollständigen die vierte Generation von Herberts Ahnentafel; beide starben 1913.",
+      "source": {
+        "text": "Ahnentafel of Herbert Walter Kohlmann, form 218 A (family papers)",
+        "url": "images/records/family/ahnentafel-kohlmann-lebelt-hermann.jpg",
+        "text_de": "Ahnentafel von Herbert Walter Kohlmann, Formular 218 A (Familienpapiere)"
+      },
+      "image": "images/records/family/ahnentafel-kohlmann-lebelt-hermann.jpg",
+      "imageAlt": "Boxes 14 and 15 on Herbert's Ahnentafel, highlighted."
+    },
+    {
+      "id": "karl-siblings",
+      "found": "2026-12-01",
+      "findType": "person",
+      "foundBy": "Stuart",
+      "personIds": [
+        "karl-paul-kohlmann",
+        "richard-kohlmann",
+        "emil-kohlmann",
+        "hermann-kohlmann",
+        "ernst-kohlmann-jr",
+        "anna-wagner"
+      ],
+      "covers": [],
+      "confidence": "family tradition",
+      "headline": "A handwritten family note names Karl Kohlmann's brothers and sister: Richard, Emil, Hermann, Ernst and Anna, who married a Wagner.",
+      "headline_de": "Eine handschriftliche Familiennotiz nennt Karl Kohlmanns Geschwister: Richard, Emil, Hermann, Ernst und Anna, verheiratete Wagner.",
+      "source": {
+        "text": "Kohlmann descendant chart with handwritten notes (family papers)",
+        "url": "images/records/family/descendants-kohlmann-karl-siblings.jpg",
+        "text_de": "Nachfahrentafel Kohlmann mit handschriftlichen Notizen (Familienpapiere)"
+      },
+      "image": "images/records/family/descendants-kohlmann-karl-siblings.jpg",
+      "imageAlt": "Handwritten note naming Karl's brothers and sister, highlighted."
+    },
+    {
+      "id": "pauline-milwaukee",
+      "found": "2026-12-01",
+      "findType": "person",
+      "foundBy": "Stuart",
+      "personIds": [
+        "pauline-forster"
+      ],
+      "covers": [],
+      "confidence": "family tradition",
+      "headline": "A Paul daughter, Pauline, married a Forster and emigrated to Milwaukee in the United States.",
+      "headline_de": "Eine Tochter der Familie Paul, Pauline, heiratete einen Forster und wanderte nach Milwaukee in die USA aus.",
+      "source": {
+        "text": "Kohlmann descendant chart with handwritten notes (family papers)",
+        "url": "images/records/family/descendants-kohlmann-wilhelm-paul-notes.jpg",
+        "text_de": "Nachfahrentafel Kohlmann mit handschriftlichen Notizen (Familienpapiere)"
+      },
+      "image": "images/records/family/descendants-kohlmann-wilhelm-paul-notes.jpg",
+      "imageAlt": "Handwritten notes on the Paul family, highlighted."
+    },
+    {
+      "id": "paul-roofing",
+      "found": "2026-12-01",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "personIds": [
+        "wilhelm-paul"
+      ],
+      "covers": [],
+      "confidence": "family tradition",
+      "headline": "The family remembered that Wilhelm Paul ran a roofing felt business (Dachpappengeschäft) in Taubenheim.",
+      "headline_de": "Die Familie erinnerte sich, dass Wilhelm Paul in Taubenheim ein Dachpappengeschäft betrieb.",
+      "source": {
+        "text": "Kohlmann descendant chart with handwritten notes (family papers)",
+        "url": "images/records/family/descendants-kohlmann-wilhelm-paul-notes.jpg",
+        "text_de": "Nachfahrentafel Kohlmann mit handschriftlichen Notizen (Familienpapiere)"
+      },
+      "image": "images/records/family/descendants-kohlmann-wilhelm-paul-notes.jpg",
+      "imageAlt": "Handwritten notes on the Paul family, highlighted."
+    },
+    {
+      "id": "erich-kohlmann",
+      "found": "2026-12-01",
+      "findType": "person",
+      "foundBy": "Stuart",
+      "personIds": [
+        "erich-kohlmann",
+        "karl-paul-kohlmann"
+      ],
+      "covers": [
+        "birth:erich-kohlmann",
+        "death:erich-kohlmann",
+        "document:alvin:47c14affcb",
+        "document:erich-kohlmann:892d5fae85",
+        "document:wilhelm-paul:e9e258dc97",
+        "occupation:wilhelm-paul:roofing-felt-business-dachpappengeschaft:",
+        "residence:pauline-forster:milwaukee:"
+      ],
+      "confidence": "family tradition",
+      "headline": "Herbert had an elder brother, Erich Kohlmann, born in Taubenheim in 1920, who died in 1992.",
+      "headline_de": "Herbert hatte einen älteren Bruder, Erich Kohlmann, 1920 in Taubenheim geboren, gestorben 1992.",
+      "source": {
+        "text": "Kohlmann descendant chart with handwritten notes (family papers)",
+        "url": "images/records/family/descendants-kohlmann-erich.jpg",
+        "text_de": "Nachfahrentafel Kohlmann mit handschriftlichen Notizen (Familienpapiere)"
+      },
+      "image": "images/records/family/descendants-kohlmann-erich.jpg",
+      "imageAlt": "Erich Kohlmann's line on the descendant chart, highlighted."
+    },
+    {
+      "id": "herbert-descendants",
+      "found": "2026-12-01",
+      "findType": "person",
+      "foundBy": "Stuart",
+      "personIds": [
+        "alvin",
+        "christa"
+      ],
+      "covers": [],
+      "confidence": "family tradition",
+      "headline": "The family's descendant chart gives the birth dates of Herbert and Christa's three children and their grandchildren.",
+      "headline_de": "Die Nachfahrentafel der Familie nennt die Geburtsdaten der drei Kinder und der Enkel von Herbert und Christa.",
+      "source": {
+        "text": "Kohlmann descendant chart with handwritten notes (family papers)",
+        "url": "images/records/family/descendants-kohlmann-herbert-children.jpg",
+        "text_de": "Nachfahrentafel Kohlmann mit handschriftlichen Notizen (Familienpapiere)"
+      },
+      "image": "images/records/family/descendants-kohlmann-herbert-children.jpg",
+      "imageAlt": "Herbert and Christa's branch of the descendant chart, highlighted."
+    },
+    {
+      "id": "herbert-schlossermeister",
+      "found": "2026-12-01",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "personIds": [
+        "alvin",
+        "christa"
+      ],
+      "covers": [],
+      "confidence": "family tradition",
+      "headline": "A typed family chart calls Herbert a master locksmith (Schlossermeister) and Christa an upholsterer, and places their 1952 wedding at Oybin.",
+      "headline_de": "Eine maschinengeschriebene Familientafel nennt Herbert Schlossermeister und Christa Polsterin und verlegt ihre Hochzeit 1952 nach Oybin.",
+      "source": {
+        "text": "Typed chart of Thomas's forebears, about 2007 (family papers)",
+        "url": "images/records/family/vorfahren-thomas-herbert.jpg",
+        "text_de": "Maschinengeschriebene Tafel der Vorfahren von Thomas, um 2007 (Familienpapiere)"
+      },
+      "image": "images/records/family/vorfahren-thomas-herbert.jpg",
+      "imageAlt": "Herbert's box on the typed chart, highlighted."
+    },
+    {
+      "id": "just-parents",
+      "found": "2026-12-01",
+      "findType": "person",
+      "foundBy": "Stuart",
+      "personIds": [
+        "heinrich-just",
+        "minna-tschuschke",
+        "elise-just"
+      ],
+      "covers": [
+        "birth:gottlieb-just",
+        "birth:heinrich-just",
+        "birth:minna-tschuschke",
+        "birth:moritz-tschuschke",
+        "birth:ottilie-maschke",
+        "birth:rosina-kemnitz",
+        "death:gottlieb-just",
+        "death:heinrich-just",
+        "death:minna-tschuschke",
+        "death:moritz-tschuschke",
+        "death:ottilie-maschke",
+        "death:rosina-kemnitz",
+        "document:elise-just:8b60990232",
+        "document:gottlieb-just:96457272b8",
+        "document:heinrich-just:8b60990232",
+        "document:minna-tschuschke:8b60990232",
+        "document:moritz-tschuschke:c3e451094d",
+        "document:ottilie-maschke:c3e451094d",
+        "document:rosina-kemnitz:96457272b8",
+        "fact:heinrich-just:cause-of-death",
+        "fact:heinrich-just:siblings",
+        "fact:minna-tschuschke:cause-of-death",
+        "fact:minna-tschuschke:siblings",
+        "occupation:gottlieb-just:hausler-und-maurer-cottager-and-mason:",
+        "occupation:heinrich-just:lehrer-und-kantor-teacher-and-cantor:",
+        "occupation:moritz-tschuschke:brauereibesitzer-brewery-owner:",
+        "parent:elise-just:heinrich-just",
+        "parent:elise-just:minna-tschuschke",
+        "parent:heinrich-just:gottlieb-just",
+        "parent:heinrich-just:rosina-kemnitz",
+        "parent:minna-tschuschke:moritz-tschuschke",
+        "parent:minna-tschuschke:ottilie-maschke",
+        "person:gottlieb-just",
+        "person:heinrich-just",
+        "person:minna-tschuschke",
+        "person:moritz-tschuschke",
+        "person:ottilie-maschke",
+        "person:rosina-kemnitz",
+        "spouse:gottlieb-just:rosina-kemnitz",
+        "spouse:heinrich-just:minna-tschuschke",
+        "spouse:moritz-tschuschke:ottilie-maschke"
+      ],
+      "confidence": "family tradition",
+      "headline": "Elise Becker's parents were the village teacher and cantor Heinrich Just of Thierbach and Minna Tschuschke of Tschernitz, married in Auerbach in 1876.",
+      "headline_de": "Elise Beckers Eltern waren der Lehrer und Kantor Heinrich Just aus Thierbach und Minna Tschuschke aus Tschernitz, 1876 in Auerbach verheiratet.",
+      "source": {
+        "text": "Ahnentafel of Elise Becker née Just, 18 January 2007, page 2 (family papers)",
+        "url": "images/records/family/ahnentafel-2007-p2-just-tschuschke.jpg",
+        "text_de": "Ahnentafel von Elise Becker geb. Just, 18. Januar 2007, Seite 2 (Familienpapiere)"
+      },
+      "image": "images/records/family/ahnentafel-2007-p2-just-tschuschke.jpg",
+      "imageAlt": "Elise's parents on page 2 of the 2007 Ahnentafel, highlighted."
+    },
+    {
+      "id": "just-kemnitz",
+      "found": "2026-12-01",
+      "findType": "person",
+      "foundBy": "Stuart",
+      "personIds": [
+        "gottlieb-just",
+        "rosina-kemnitz"
+      ],
+      "covers": [],
+      "confidence": "family tradition",
+      "headline": "Elise's Just grandparents were Gottlieb Heinrich Just, a cottager and mason of Thierbach born in 1814, and Eva Rosina Kemnitz of Ranspach.",
+      "headline_de": "Elises Großeltern Just waren Gottlieb Heinrich Just, Häusler und Maurer in Thierbach, geboren 1814, und Eva Rosina Kemnitz aus Ranspach.",
+      "source": {
+        "text": "Ahnentafel of Elise Becker née Just, 18 January 2007, page 2 (family papers)",
+        "url": "images/records/family/ahnentafel-2007-p2-just-kemnitz.jpg",
+        "text_de": "Ahnentafel von Elise Becker geb. Just, 18. Januar 2007, Seite 2 (Familienpapiere)"
+      },
+      "image": "images/records/family/ahnentafel-2007-p2-just-kemnitz.jpg",
+      "imageAlt": "The Just grandparents on page 2 of the 2007 Ahnentafel, highlighted."
+    },
+    {
+      "id": "tschuschke-maschke",
+      "found": "2026-12-01",
+      "findType": "person",
+      "foundBy": "Stuart",
+      "personIds": [
+        "moritz-tschuschke",
+        "ottilie-maschke"
+      ],
+      "covers": [],
+      "confidence": "family tradition",
+      "headline": "Elise's mother was the daughter of a brewery owner, Moritz Tschuschke (1813 to 1880), and Ottilie Maschke of Wiesau.",
+      "headline_de": "Elises Mutter war die Tochter eines Brauereibesitzers, Moritz Tschuschke (1813 bis 1880), und der Ottilie Maschke aus Wiesau.",
+      "source": {
+        "text": "Ahnentafel of Elise Becker née Just, 18 January 2007, page 2 (family papers)",
+        "url": "images/records/family/ahnentafel-2007-p2-tschuschke-maschke.jpg",
+        "text_de": "Ahnentafel von Elise Becker geb. Just, 18. Januar 2007, Seite 2 (Familienpapiere)"
+      },
+      "image": "images/records/family/ahnentafel-2007-p2-tschuschke-maschke.jpg",
+      "imageAlt": "The Tschuschke grandparents on page 2 of the 2007 Ahnentafel, highlighted."
+    },
+    {
+      "id": "baptisms-st-petri",
+      "found": "2026-12-01",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "personIds": [
+        "sigrid",
+        "christa"
+      ],
+      "covers": [
+        "birth:christa",
+        "birth:sigrid",
+        "document:christa:d8b0e4acbf",
+        "document:ernst-alwin:91e74667a4",
+        "document:sigrid:88d7acc55c",
+        "fact:christa:baptism",
+        "fact:christa:birth-register",
+        "fact:ernst-alwin:church-wedding",
+        "fact:gertrud-becker:church-wedding",
+        "fact:sigrid:baptism",
+        "fact:sigrid:birth-register"
+      ],
+      "confidence": "confirmed",
+      "headline": "The Eifler Familienstammbuch shows Sigrid and Christa were baptised at St. Petri in Bautzen, in 1927 and 1929.",
+      "headline_de": "Das Familienstammbuch der Eiflers zeigt, dass Sigrid und Christa 1927 und 1929 in St. Petri in Bautzen getauft wurden.",
+      "source": {
+        "text": "Familienstammbuch of Alwin and Gertrud Eifler (family papers)",
+        "url": "images/records/family/stammbuch-eifler-christa-1928.jpg",
+        "text_de": "Familienstammbuch von Alwin und Gertrud Eifler (Familienpapiere)"
+      },
+      "image": "images/records/family/stammbuch-eifler-christa-1928.jpg",
+      "imageAlt": "Christa's birth certificate in the Familienstammbuch, highlighted."
+    },
+    {
+      "id": "church-wedding-1926",
+      "found": "2026-12-01",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "personIds": [
+        "ernst-alwin",
+        "gertrud-becker"
+      ],
+      "covers": [],
+      "confidence": "confirmed",
+      "headline": "Alwin and Gertrud Eifler also married in church, at the Christuskirche in Dresden, on their wedding day, 2 October 1926.",
+      "headline_de": "Alwin und Gertrud Eifler heirateten am Tag ihrer Hochzeit, dem 2. Oktober 1926, auch kirchlich, in der Christuskirche in Dresden.",
+      "source": {
+        "text": "Familienstammbuch of Alwin and Gertrud Eifler (family papers)",
+        "url": "images/records/family/stammbuch-eifler-heiratsschein-1926.jpg",
+        "text_de": "Familienstammbuch von Alwin und Gertrud Eifler (Familienpapiere)"
+      },
+      "image": "images/records/family/stammbuch-eifler-heiratsschein-1926.jpg",
+      "imageAlt": "Marriage certificate and church wedding entry in the Familienstammbuch, highlighted."
+    },
+    {
+      "id": "eifler-photo-1944",
+      "found": "2026-12-01",
+      "findType": "photo",
+      "foundBy": "Stuart",
+      "personIds": [
+        "ernst-alwin"
+      ],
+      "covers": [],
+      "confidence": "probable",
+      "headline": "A small photograph of Alwin Eifler, on a card stamped at Bautzen in 1944, is pasted on his own signed life story.",
+      "headline_de": "Ein kleines Foto von Alwin Eifler auf einer Karte mit Bautzener Stempel von 1944 klebt auf seinem eigenen unterschriebenen Lebenslauf.",
+      "source": {
+        "text": "Alwin Eifler, \"Mein Lebenslauf\", Bautzen, 2 September 1947 (family papers)",
+        "url": "images/photos/alwin-eifler-photo-1944.jpg",
+        "text_de": "Alwin Eifler, \"Mein Lebenslauf\", Bautzen, 2. September 1947 (Familienpapiere)"
+      },
+      "image": "images/photos/alwin-eifler-photo-1944.jpg",
+      "imageAlt": "Photograph of Alwin Eifler on a card stamped Bautzen 1944."
+    },
+    {
+      "id": "eifler-lebenslauf-1947",
+      "found": "2026-12-01",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "personIds": [
+        "ernst-alwin"
+      ],
+      "covers": [
+        "document:ernst-alwin:f105309ce4",
+        "fact:ernst-alwin:apprenticeship",
+        "fact:ernst-alwin:education",
+        "fact:ernst-alwin:military-service",
+        "fact:ernst-alwin:politics",
+        "fact:ernst-alwin:second-world-war",
+        "fact:ernst-alwin:travels",
+        "photo:ernst-alwin:09c7024afd"
+      ],
+      "confidence": "confirmed",
+      "headline": "Alwin Eifler's own 1947 life story tells of his schooling in Bohemia, his travels to Morocco and the Levant, and the closing of his firm in 1942.",
+      "headline_de": "Alwin Eiflers eigener Lebenslauf von 1947 erzählt von seiner Schulzeit in Böhmen, seinen Reisen nach Marokko und in die Levante und der Stilllegung seiner Firma 1942.",
+      "source": {
+        "text": "Alwin Eifler, \"Mein Lebenslauf\", Bautzen, 2 September 1947 (family papers)",
+        "url": "images/records/family/lebenslauf-alwin-eifler-1947.jpg",
+        "text_de": "Alwin Eifler, \"Mein Lebenslauf\", Bautzen, 2. September 1947 (Familienpapiere)"
+      },
+      "image": "images/records/family/lebenslauf-alwin-eifler-1947.jpg",
+      "imageAlt": "Alwin Eifler's typed Lebenslauf, highlighted."
+    },
+    {
+      "id": "eifler-fragebogen",
+      "found": "2026-12-01",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "personIds": [
+        "ernst-alwin",
+        "gertrud-becker"
+      ],
+      "covers": [
+        "burial:ernst-alwin",
+        "burial:gertrud-becker",
+        "document:ernst-alwin:1586b385b8",
+        "document:gertrud-becker:f14b0ac4ea",
+        "fact:ernst-alwin:religion",
+        "fact:gertrud-becker:religion"
+      ],
+      "confidence": "family tradition",
+      "headline": "A family questionnaire says Alwin and Gertrud Eifler were both buried in Bautzen; he died after a car accident.",
+      "headline_de": "Ein Familienfragebogen sagt, Alwin und Gertrud Eifler seien beide in Bautzen begraben; er starb nach einem Autounfall.",
+      "source": {
+        "text": "\"Fragebogen 3. Eifler / Bautzen\" (family papers)",
+        "url": "images/records/family/fragebogen-eifler-alwin.jpg",
+        "text_de": "\"Fragebogen 3. Eifler / Bautzen\" (Familienpapiere)"
+      },
+      "image": "images/records/family/fragebogen-eifler-alwin.jpg",
+      "imageAlt": "Alwin's section of the family questionnaire, highlighted."
+    },
+    {
+      "id": "max-eifler-family",
+      "found": "2026-12-01",
+      "findType": "person",
+      "foundBy": "Stuart",
+      "personIds": [
+        "max-eifler",
+        "martha-koenig",
+        "manfred-eifler",
+        "ruth-eifler",
+        "siegfried-eifler",
+        "erika-eifler",
+        "fritz-schulze"
+      ],
+      "covers": [
+        "birth:fritz-schulze",
+        "birth:manfred-eifler",
+        "birth:martha-koenig",
+        "birth:max-eifler",
+        "birth:ruth-eifler",
+        "birth:siegfried-eifler",
+        "death:erika-eifler",
+        "death:fritz-schulze",
+        "death:manfred-eifler",
+        "death:martha-koenig",
+        "death:max-eifler",
+        "death:ruth-eifler",
+        "death:siegfried-eifler",
+        "document:max-eifler:e3c9f69edf",
+        "parent:erika-eifler:martha-koenig",
+        "parent:erika-eifler:max-eifler",
+        "parent:manfred-eifler:martha-koenig",
+        "parent:manfred-eifler:max-eifler",
+        "parent:ruth-eifler:martha-koenig",
+        "parent:ruth-eifler:max-eifler",
+        "parent:siegfried-eifler:martha-koenig",
+        "parent:siegfried-eifler:max-eifler",
+        "person:erika-eifler",
+        "person:fritz-schulze",
+        "person:manfred-eifler",
+        "person:martha-koenig",
+        "person:ruth-eifler",
+        "person:siegfried-eifler",
+        "spouse:fritz-schulze:ruth-eifler",
+        "spouse:martha-koenig:max-eifler"
+      ],
+      "confidence": "family tradition",
+      "headline": "A 2017 family list from Sohland gives Max Eifler's dates (1896 to 1979), his wife Martha König and their four children.",
+      "headline_de": "Eine Familienliste aus Sohland von 2017 nennt Max Eiflers Daten (1896 bis 1979), seine Frau Martha König und ihre vier Kinder.",
+      "source": {
+        "text": "\"Stammbaum von Max u Martha Eifler\", Sohland, 2017 (family papers)",
+        "url": "images/records/family/stammbaum-max-martha-eifler.jpg",
+        "text_de": "\"Stammbaum von Max u Martha Eifler\", Sohland, 2017 (Familienpapiere)"
+      },
+      "image": "images/records/family/stammbaum-max-martha-eifler.jpg",
+      "imageAlt": "Top of the Max and Martha Eifler family list, highlighted."
+    },
+    {
+      "id": "lehmann-children",
+      "found": "2026-12-01",
+      "findType": "person",
+      "foundBy": "Stuart",
+      "personIds": [
+        "martha-eifler",
+        "paul-lehmann",
+        "fritz-lehmann",
+        "gretel-lehmann",
+        "hans-lehmann",
+        "ilse-keller",
+        "martha-lehmann-1920"
+      ],
+      "covers": [],
+      "confidence": "family tradition",
+      "headline": "Alwin's sister Martha Eifler had three children with Paul Lehmann: Fritz, Gretel, who lived in Vienna, and Hans, of Binnewitz.",
+      "headline_de": "Alwins Schwester Martha Eifler hatte mit Paul Lehmann drei Kinder: Fritz, Gretel, die in Wien lebte, und Hans aus Binnewitz.",
+      "source": {
+        "text": "E-mail from Gert Lehmann, 3 March 2019 (family papers)",
+        "url": "images/records/family/lehmann-letter-2019-martha.jpg",
+        "text_de": "E-Mail von Gert Lehmann, 3. März 2019 (Familienpapiere)"
+      },
+      "image": "images/records/family/lehmann-letter-2019-martha.jpg",
+      "imageAlt": "The lines about Martha Eifler's children in the 2019 e-mail, highlighted."
+    },
+    {
+      "id": "brigitte-klaus",
+      "found": "2026-12-01",
+      "findType": "correction",
+      "foundBy": "Stuart",
+      "personIds": [
+        "rita-mother",
+        "rita-father"
+      ],
+      "covers": [
+        "birth:august-woltmann",
+        "birth:auguste-karig",
+        "birth:friederike-remmler",
+        "birth:johannes-woltmann",
+        "birth:lina-salzmann",
+        "birth:paul-salzmann",
+        "birth:rita-mother",
+        "birth:ruth-woltmann",
+        "birth:susanne-woltmann",
+        "death:auguste-karig",
+        "death:johannes-woltmann",
+        "death:lina-salzmann",
+        "death:paul-salzmann",
+        "death:ruth-woltmann",
+        "document:august-woltmann:b0494e99f9",
+        "document:auguste-karig:965faef932",
+        "document:friederike-remmler:b0494e99f9",
+        "document:johannes-woltmann:35651dcdeb",
+        "document:lina-salzmann:99a0f479ec",
+        "document:paul-salzmann:965faef932",
+        "document:rita-father:dbaab1bcb1",
+        "document:rita-mother:35651dcdeb",
+        "document:rita-mother:99a0f479ec",
+        "document:rita-mother:dbaab1bcb1",
+        "document:ruth-woltmann:35651dcdeb",
+        "document:susanne-woltmann:35651dcdeb",
+        "occupation:august-woltmann:brauereivertreter-brewery-agent:",
+        "occupation:friederike-remmler:fabrikarbeiterin-factory-worker:",
+        "occupation:paul-salzmann:bauarbeiter-building-labourer:",
+        "parent:johannes-woltmann:lina-salzmann",
+        "parent:lina-salzmann:auguste-karig",
+        "parent:lina-salzmann:paul-salzmann",
+        "parent:rita-mother:lina-salzmann",
+        "parent:ruth-woltmann:lina-salzmann",
+        "parent:susanne-woltmann:lina-salzmann",
+        "person:august-woltmann",
+        "person:auguste-karig",
+        "person:friederike-remmler",
+        "person:johannes-woltmann",
+        "person:lina-salzmann",
+        "person:paul-salzmann",
+        "person:ruth-woltmann",
+        "person:susanne-woltmann",
+        "residence:august-woltmann:dresden:",
+        "residence:susanne-woltmann:gruenstadt:",
+        "spouse:august-woltmann:friederike-remmler",
+        "spouse:auguste-karig:paul-salzmann",
+        "spouse:rita-father:rita-mother"
+      ],
+      "confidence": "family tradition",
+      "headline": "Brigitte's own notes give her full name, Renate Brigitte Woltmann, born in Döbeln in 1933, and name Rita's father: Klaus Werner, whom she married on 2 March 1957.",
+      "headline_de": "Brigittes eigene Notizen nennen ihren vollen Namen, Renate Brigitte Woltmann, 1933 in Döbeln geboren, und Ritas Vater: Klaus Werner, den sie am 2. März 1957 heiratete.",
+      "source": {
+        "text": "\"Daten von Brigitte\", Brigitte's handwritten notes (family papers)",
+        "url": "images/records/family/brigitte-notes-brigitte.jpg",
+        "text_de": "\"Daten von Brigitte\", Brigittes handschriftliche Notizen (Familienpapiere)"
+      },
+      "image": "images/records/family/brigitte-notes-brigitte.jpg",
+      "imageAlt": "Brigitte's own lines in her notes, highlighted."
+    },
+    {
+      "id": "woltmann-parents",
+      "found": "2026-12-01",
+      "findType": "connection",
+      "foundBy": "Stuart",
+      "personIds": [
+        "max-woltmann",
+        "lina-salzmann"
+      ],
+      "covers": [],
+      "confidence": "family tradition",
+      "headline": "Brigitte's parents were Ernst Max Woltmann of Mittweida, the Döbeln tax official, and Lina Liddy Salzmann, married in Döbeln's Nikolaikirche in 1919.",
+      "headline_de": "Brigittes Eltern waren Ernst Max Woltmann aus Mittweida, der Döbelner Steuerbeamte, und Lina Liddy Salzmann, 1919 in der Nikolaikirche zu Döbeln verheiratet.",
+      "source": {
+        "text": "\"Daten von Brigitte\", Brigitte's handwritten notes (family papers)",
+        "url": "images/records/family/brigitte-notes-parents.jpg",
+        "text_de": "\"Daten von Brigitte\", Brigittes handschriftliche Notizen (Familienpapiere)"
+      },
+      "image": "images/records/family/brigitte-notes-parents.jpg",
+      "imageAlt": "Brigitte's parents in her notes, highlighted."
+    },
+    {
+      "id": "woltmann-siblings",
+      "found": "2026-12-01",
+      "findType": "person",
+      "foundBy": "Stuart",
+      "personIds": [
+        "susanne-woltmann",
+        "ruth-woltmann",
+        "johannes-woltmann"
+      ],
+      "covers": [],
+      "confidence": "family tradition",
+      "headline": "Brigitte had two sisters and a brother: Susanne (born 1917), Ruth (1921 to 1961, died in Berlin) and Johannes, called Wolfgang (1928 to 1989, died in Koblenz).",
+      "headline_de": "Brigitte hatte zwei Schwestern und einen Bruder: Susanne (geboren 1917), Ruth (1921 bis 1961, gestorben in Berlin) und Johannes, genannt Wolfgang (1928 bis 1989, gestorben in Koblenz).",
+      "source": {
+        "text": "\"Daten von Brigitte\", Brigitte's handwritten notes (family papers)",
+        "url": "images/records/family/brigitte-notes-siblings.jpg",
+        "text_de": "\"Daten von Brigitte\", Brigittes handschriftliche Notizen (Familienpapiere)"
+      },
+      "image": "images/records/family/brigitte-notes-siblings.jpg",
+      "imageAlt": "Brigitte's brother and sisters in her notes, highlighted."
+    },
+    {
+      "id": "salzmann-karig",
+      "found": "2026-12-01",
+      "findType": "person",
+      "foundBy": "Stuart",
+      "personIds": [
+        "paul-salzmann",
+        "auguste-karig"
+      ],
+      "covers": [],
+      "confidence": "family tradition",
+      "headline": "Brigitte's mother's parents were Friedrich Paul Salzmann, a building labourer (1867 to 1933), and Auguste Pauline Karig (1866 to 1936).",
+      "headline_de": "Die Eltern von Brigittes Mutter waren Friedrich Paul Salzmann, Bauarbeiter (1867 bis 1933), und Auguste Pauline Karig (1866 bis 1936).",
+      "source": {
+        "text": "\"Daten von Brigitte\", Brigitte's handwritten notes (family papers)",
+        "url": "images/records/family/brigitte-notes-salzmann-parents.jpg",
+        "text_de": "\"Daten von Brigitte\", Brigittes handschriftliche Notizen (Familienpapiere)"
+      },
+      "image": "images/records/family/brigitte-notes-salzmann-parents.jpg",
+      "imageAlt": "Brigitte's mother's parents in her notes, highlighted."
+    },
+    {
+      "id": "woltmann-remmler",
+      "found": "2026-12-01",
+      "findType": "person",
+      "foundBy": "Stuart",
+      "personIds": [
+        "august-woltmann",
+        "friederike-remmler"
+      ],
+      "covers": [],
+      "confidence": "family tradition",
+      "headline": "Brigitte's father's parents were August Ernst Woltmann, a brewery agent in Dresden, and Friederike Remmler, a factory worker from Eisenach.",
+      "headline_de": "Die Eltern von Brigittes Vater waren August Ernst Woltmann, Brauereivertreter in Dresden, und Friederike Remmler, Fabrikarbeiterin aus Eisenach.",
+      "source": {
+        "text": "\"Daten von Brigitte\", Brigitte's handwritten notes (family papers)",
+        "url": "images/records/family/brigitte-notes-woltmann-parents.jpg",
+        "text_de": "\"Daten von Brigitte\", Brigittes handschriftliche Notizen (Familienpapiere)"
+      },
+      "image": "images/records/family/brigitte-notes-woltmann-parents.jpg",
+      "imageAlt": "Brigitte's father's parents in her notes, highlighted."
+    },
+    {
+      "id": "doebeln-house-family",
+      "found": "2026-12-01",
+      "findType": "place",
+      "foundBy": "Stuart",
+      "personIds": [
+        "max-woltmann"
+      ],
+      "covers": [
+        "place:doebeln-grimmaische-20"
+      ],
+      "confidence": "probable",
+      "headline": "The Döbeln house at Grimmaische Straße 20, once a lead, is now on the map as the home of Brigitte's father, Max Woltmann.",
+      "headline_de": "Das Döbelner Haus Grimmaische Straße 20, bisher nur ein Anhaltspunkt, steht jetzt als Wohnung von Brigittes Vater Max Woltmann auf der Karte.",
+      "source": {
+        "text": "\"Daten von Brigitte\", Brigitte's handwritten notes (family papers)",
+        "url": "images/records/family/brigitte-notes-parents.jpg",
+        "text_de": "\"Daten von Brigitte\", Brigittes handschriftliche Notizen (Familienpapiere)"
+      },
+      "image": "images/records/1939-doebeln-grimmaische-20-woltmann-max.jpg",
+      "imageAlt": "Döbeln address book 1939, house list, Max Woltmann highlighted."
+    },
+    {
+      "id": "mittweida-map",
+      "found": "2026-12-01",
+      "findType": "place",
+      "foundBy": "Stuart",
+      "personIds": [
+        "max-woltmann"
+      ],
+      "covers": [
+        "place:mittweida"
+      ],
+      "confidence": "family tradition",
+      "headline": "Mittweida in Saxony, where Max Woltmann was born in 1888, is now on the family map.",
+      "headline_de": "Mittweida in Sachsen, wo Max Woltmann 1888 geboren wurde, ist jetzt auf der Familienkarte.",
+      "source": {
+        "text": "\"Daten von Brigitte\", Brigitte's handwritten notes (family papers)",
+        "url": "images/records/family/brigitte-notes-parents.jpg",
+        "text_de": "\"Daten von Brigitte\", Brigittes handschriftliche Notizen (Familienpapiere)"
+      },
+      "image": "images/records/family/brigitte-notes-parents.jpg",
+      "imageAlt": "Brigitte's parents in her notes, highlighted."
     }
   ]
 }

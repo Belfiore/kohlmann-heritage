@@ -10,27 +10,27 @@ const personData = {
         name: "Herbert Kohlmann",
         subtitle: "Thomas's father, Generation 1",
         tags: ["Direct Line", "Generation 1", "Deceased"],
-        description: "Herbert Kohlmann, known in the family in English as Herbert Coleman, was Thomas Kohlmann's father, and so Valeria Kohlmann's paternal grandfather. He married <strong>Elise Christa Eifler</strong> on <strong>24 July 1952 in Bautzen</strong>; the date is on the 2007 family chart. Christa was the daughter of Alwin and Gertrud Eifler of the mattress firm Weickert &amp; Eifler. Earlier versions of this site gave his first name wrongly, a mix-up with Christa's father Alwin Eifler that the family corrected on 26 November 2026. [PLACEHOLDER: where and when Herbert was born, his parents, where he lived, what he did for a living, when and where he died.]",
+        description: "Herbert Kohlmann, known in the family in English as Herbert Coleman, was Thomas Kohlmann's father, and so Valeria Kohlmann's paternal grandfather. He married <strong>Elise Christa Eifler</strong> on <strong>24 July 1952 in Bautzen</strong>; the date is on the 2007 family chart. Christa was the daughter of Alwin and Gertrud Eifler of the mattress firm Weickert &amp; Eifler. Earlier versions of this site gave his first name wrongly, a mix-up with Christa's father Alwin Eifler that the family corrected on 26 November 2026. He was born Herbert Walter Kohlmann in Taubenheim on the Spree on 25 October 1924, the son of the weaver Karl Paul Kohlmann and Emma Martha née Adler, and became a master locksmith (Schlossermeister). [PLACEHOLDER: when and where he died.]",
         details: {
-            Born: "[PLACEHOLDER: birth date and place]",
+            Born: "25 October 1924, Taubenheim (Spree)",
             Died: "[PLACEHOLDER: date and place]",
             Wife: "Elise Christa Kohlmann, née Eifler (b. 25 Nov 1928, Bautzen; d. 21 May 2006, Starnberg)",
             "Father-in-law": "Alwin Eifler (1892 to 1968), proprietor, Weickert &amp; Eifler",
             Married: "24 July 1952, Bautzen",
             Children: "Thomas Kohlmann (b. 1956, Radebeul), Matthias Kohlmann, Sabine Kohlmann",
-            Occupation: "[PLACEHOLDER]"
+            Occupation: "Schlossermeister (master locksmith)"
         },
         subtitle_de: "Thomas' Vater, Generation 1",
         tags_de: ["Direkte Linie", "Generation 1", "Verstorben"],
-        description_de: "Herbert Kohlmann, in der Familie auf Englisch als Herbert Coleman bekannt, war der Vater von Thomas Kohlmann und damit der Großvater väterlicherseits von Valeria Kohlmann. Er heiratete <strong>Elise Christa Eifler</strong> am <strong>24. Juli 1952 in Bautzen</strong>; das Datum steht auf der Familientafel von 2007. Christa war die Tochter von Alwin und Gertrud Eifler von der Matratzenfirma Weickert &amp; Eifler. Frühere Versionen dieser Website gaben seinen Vornamen falsch an, eine Verwechslung mit Christas Vater Alwin Eifler, die die Familie am 26. November 2026 korrigierte. [PLACEHOLDER: wo und wann Herbert geboren wurde, seine Eltern, wo er lebte, womit er seinen Lebensunterhalt verdiente, wann und wo er starb.]",
+        description_de: "Herbert Kohlmann, in der Familie auf Englisch als Herbert Coleman bekannt, war der Vater von Thomas Kohlmann und damit der Großvater väterlicherseits von Valeria Kohlmann. Er heiratete <strong>Elise Christa Eifler</strong> am <strong>24. Juli 1952 in Bautzen</strong>; das Datum steht auf der Familientafel von 2007. Christa war die Tochter von Alwin und Gertrud Eifler von der Matratzenfirma Weickert &amp; Eifler. Frühere Versionen dieser Website gaben seinen Vornamen falsch an, eine Verwechslung mit Christas Vater Alwin Eifler, die die Familie am 26. November 2026 korrigierte. Er wurde als Herbert Walter Kohlmann am 25. Oktober 1924 in Taubenheim an der Spree geboren, Sohn des Webers Karl Paul Kohlmann und der Emma Martha geb. Adler, und wurde Schlossermeister. [PLACEHOLDER: wann und wo er starb.]",
         details_de: {
-            Geboren: "[PLACEHOLDER: Geburtsdatum und Geburtsort]",
+            Geboren: "25. Oktober 1924, Taubenheim (Spree)",
             Gestorben: "[PLACEHOLDER: Datum und Ort]",
             Ehefrau: "Elise Christa Kohlmann, geb. Eifler (geb. 25. Nov. 1928, Bautzen; gest. 21. Mai 2006, Starnberg)",
             Schwiegervater: "Alwin Eifler (1892 bis 1968), Inhaber, Weickert &amp; Eifler",
             Geheiratet: "24. Juli 1952, Bautzen",
             Kinder: "Thomas Kohlmann (geb. 1956, Radebeul), Matthias Kohlmann, Sabine Kohlmann",
-            Beruf: "[PLACEHOLDER]"
+            Beruf: "Schlossermeister"
         }
     },
     christa: {
@@ -225,55 +225,56 @@ const personData = {
         }
     },
     rita_father: {
-        name: "[PLACEHOLDER: first name] Werner",
+        name: "Klaus Werner",
         subtitle: "Father of Rita; Generation 1",
         tags: ["Direct Line", "Generation 1", "Werner"],
-        description: "Rita Kohlmann's father. His surname Werner is the surname Rita's was changed to from her birth surname Woltmann (her mother Brigitte's surname; Brigitte and Rita's father were not married at the time of Rita's birth). Father of Rita, and; depending on the timing of his relationship with Brigitte; likely also of Heide and Annette. [PLACEHOLDER: first name, birth and death dates and places, occupation, where the family lived in East Germany, whether he and Brigitte ever married.]",
+        description: "Rita Kohlmann's father, Klaus Werner. Rita was born in 1956 with her mother Brigitte's surname, Woltmann; Brigitte's own notes say she married Klaus Werner on 2 March 1957, and Rita took his surname. Father of Rita, Heide and Annette. [PLACEHOLDER: birth and death dates and places, occupation.]",
         details: {
-            "First Name": "[PLACEHOLDER]",
+            "First Name": "Klaus",
             Surname: "Werner",
             Born: "[PLACEHOLDER]",
             Died: "[PLACEHOLDER]",
-            Partner: "Brigitte Woltmann (mother of Rita; marital status TBC)",
-            Children: "Rita Werner (b. 1956, Döbeln), and likely Heide and Annette"
+            Wife: "Brigitte Werner, née Woltmann (married 2 March 1957)",
+            Children: "Rita (b. 1956, Döbeln), Heide, Annette"
         },
         subtitle_de: "Vater von Rita; Generation 1",
         tags_de: ["Direkte Linie", "Generation 1", "Werner"],
-        description_de: "Vater von Rita Kohlmann. Sein Nachname Werner ist der Nachname, auf den Ritas Geburtsnachname Woltmann geändert wurde (der Nachname ihrer Mutter Brigitte; Brigitte und Ritas Vater waren zum Zeitpunkt von Ritas Geburt nicht verheiratet). Vater von Rita und, je nach dem Zeitpunkt seiner Beziehung zu Brigitte, wahrscheinlich auch von Heide und Annette. [PLACEHOLDER: Vorname, Geburts- und Sterbedaten und -orte, Beruf, wo die Familie in Ostdeutschland lebte, ob er und Brigitte jemals geheiratet haben.]",
+        description_de: "Ritas Vater, Klaus Werner. Rita wurde 1956 mit dem Familiennamen ihrer Mutter Brigitte geboren, Woltmann; Brigittes eigene Notizen sagen, sie habe am 2. März 1957 Klaus Werner geheiratet, und Rita erhielt seinen Familiennamen. Vater von Rita, Heide und Annette. [PLACEHOLDER: Geburts- und Sterbedaten und -orte, Beruf.]",
         details_de: {
-            Vorname: "[PLACEHOLDER]",
+            Vorname: "Klaus",
             Nachname: "Werner",
             Geboren: "[PLACEHOLDER]",
             Gestorben: "[PLACEHOLDER]",
-            Partnerin: "Brigitte Woltmann (Mutter von Rita; Familienstand unbestätigt)",
-            Kinder: "Rita Werner (geb. 1956, Döbeln) und wahrscheinlich Heide und Annette"
+            Ehefrau: "Brigitte Werner, geb. Woltmann (verheiratet am 2. März 1957)",
+            Kinder: "Rita (geb. 1956, Döbeln), Heide, Annette"
         }
     },
     rita_mother: {
-        name: "Brigitte Woltmann",
+        name: "Brigitte Werner",
         subtitle: "Mother of Rita, Heide, and Annette; Generation 1",
         tags: ["Spouse", "Generation 1", "Woltmann"],
-        description: "Rita Kohlmann's mother. Her surname Woltmann is the name she carried at the time of Rita's birth; she and Rita's father were not married then, and Rita took her mother's surname at birth before it was later changed to Werner. Whether Brigitte's surname changed later (to Werner if she ever married Rita's father, or otherwise) is not yet known. Mother of Rita, Heide, and Annette. [PLACEHOLDER: maiden surname if Woltmann was already a married name, dates, location, anything known about her life.]",
+        description: "Rita Kohlmann's mother, born Renate Brigitte Woltmann in Döbeln on 5 March 1933, the youngest child of the tax official Max Woltmann and Lina née Salzmann. Rita was born in 1956 with her surname; Brigitte married Klaus Werner on 2 March 1957. Mother of Rita, Heide, and Annette.",
         details: {
-            "First Name": "Brigitte",
-            "Surname at Rita's birth": "Woltmann",
-            "Maiden Name": "[PLACEHOLDER; possibly Woltmann itself]",
-            Born: "[PLACEHOLDER]",
-            Died: "[PLACEHOLDER]",
+            "First Name": "Renate Brigitte",
+            "Maiden Name": "Woltmann",
+            Born: "5 March 1933, Döbeln",
+            Parents: "Ernst Max Woltmann (1888 to 1960) and Lina Liddy née Salzmann (1896 to 1983)",
+            Married: "Klaus Werner, 2 March 1957",
             Children: "Rita (b. 1956, Döbeln), Heide, Annette"
         },
         subtitle_de: "Mutter von Rita, Heide und Annette; Generation 1",
         tags_de: ["Ehepartner", "Generation 1", "Woltmann"],
-        description_de: "Mutter von Rita Kohlmann. Ihr Nachname Woltmann ist der Name, den sie zum Zeitpunkt von Ritas Geburt trug; sie und Ritas Vater waren damals nicht verheiratet, und Rita erhielt bei der Geburt den Nachnamen ihrer Mutter, bevor er später in Werner geändert wurde. Ob sich Brigittes Nachname später änderte (in Werner, falls sie jemals Ritas Vater heiratete, oder anders), ist noch nicht bekannt. Mutter von Rita, Heide und Annette. [PLACEHOLDER: Geburtsname, falls Woltmann bereits ein Ehename war, Daten, Ort, alles Bekannte über ihr Leben.]",
+        description_de: "Ritas Mutter, geboren als Renate Brigitte Woltmann am 5. März 1933 in Döbeln, das jüngste Kind des Steuerbeamten Max Woltmann und der Lina geb. Salzmann. Rita wurde 1956 mit ihrem Familiennamen geboren; Brigitte heiratete am 2. März 1957 Klaus Werner. Mutter von Rita, Heide und Annette.",
         details_de: {
-            Vorname: "Brigitte",
-            "Nachname bei Ritas Geburt": "Woltmann",
-            Geburtsname: "[PLACEHOLDER; möglicherweise Woltmann selbst]",
-            Geboren: "[PLACEHOLDER]",
-            Gestorben: "[PLACEHOLDER]",
+            Vorname: "Renate Brigitte",
+            Geburtsname: "Woltmann",
+            Geboren: "5. März 1933, Döbeln",
+            Eltern: "Ernst Max Woltmann (1888 bis 1960) und Lina Liddy geb. Salzmann (1896 bis 1983)",
+            Geheiratet: "Klaus Werner, 2. März 1957",
             Kinder: "Rita (geb. 1956, Döbeln), Heide, Annette"
         }
     },
+
     thomas: {
         name: "Thomas Kohlmann",
         subtitle: "Valeria's father, Generation 2",
@@ -362,7 +363,7 @@ const personData = {
             Born: "1956, Döbeln, Saxony, East Germany",
             "Birth Surname": "Woltmann (mother's surname; parents not married at her birth)",
             "Maiden Name": "Werner (her father's surname; carried into marriage)",
-            Parents: "[PLACEHOLDER: father's first name] Werner &amp; Brigitte Woltmann",
+            Parents: "Klaus Werner &amp; Brigitte Werner, née Woltmann",
             Sisters: "Heide, Annette",
             Escape: "[PLACEHOLDER: date and route; Thomas helped get her out, after his own escape, before 1980]",
             Married: "Thomas Kohlmann; 1980, Munich",
@@ -393,7 +394,7 @@ const personData = {
             Born: "[PLACEHOLDER]",
             "Maiden Name": "[PLACEHOLDER; Woltmann or Werner, TBC]",
             "Married Name": "[PLACEHOLDER, if any]",
-            Parents: "[PLACEHOLDER: father's first name] Werner &amp; Brigitte Woltmann",
+            Parents: "Klaus Werner &amp; Brigitte Werner, née Woltmann",
             Sisters: "Rita Kohlmann (b. 1956, Döbeln), Annette",
             Lives: "[PLACEHOLDER]"
         },
@@ -418,7 +419,7 @@ const personData = {
             Born: "[PLACEHOLDER]",
             "Maiden Name": "[PLACEHOLDER; Woltmann or Werner, TBC]",
             "Married Name": "[PLACEHOLDER, if any]",
-            Parents: "[PLACEHOLDER: father's first name] Werner &amp; Brigitte Woltmann",
+            Parents: "Klaus Werner &amp; Brigitte Werner, née Woltmann",
             Sisters: "Rita Kohlmann (b. 1956, Döbeln), Heide",
             Lives: "[PLACEHOLDER]"
         },
