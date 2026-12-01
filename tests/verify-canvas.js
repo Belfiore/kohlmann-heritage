@@ -6,8 +6,8 @@
  *   SHOTS=1 node tests/verify-canvas.js    writes screenshots under tests/screenshots/
  *
  * Every person in data/people.json must be a card. Parent, child and spouse links
- * must match the list below (the family-data.js relationships, with Rita's parents
- * kept as partners because the site does not record a marriage). A child sits
+ * must match the list below (the recorded relationships; Rita's parents married in
+ * 1957, after her birth). A child sits
  * below their parents. The two families sit on the sides named in site.config.json.
  */
 const http = require('http');
@@ -25,20 +25,23 @@ const SHOTS = process.env.SHOTS ? path.join(__dirname, 'screenshots') : null;
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.svg': 'image/svg+xml', '.woff': 'font/woff', '.woff2': 'font/woff2' };
 
 // Ids are the converted family-data.js ids. Links are the ones that file records.
+// Patch 0022: regenerated after the family documents (patch 0021) added Herbert's and Elise's forebears,
+// the Eifler and Lehmann relatives and Brigitte's family. Rita's parents married on 2 March 1957 (Brigitte's
+// own notes), so they are no longer a partner link, and Max Woltmann is Brigitte's father, not a lead.
 const EXPECTED = {
     'richard-becker': { parents: [], spouses: ['elise-just'], children: ['gertrud-becker'], side: 'left' },
-    'elise-just': { parents: [], spouses: ['richard-becker'], children: ['gertrud-becker'], side: 'left' },
+    'elise-just': { parents: ['heinrich-just', 'minna-tschuschke'], spouses: ['richard-becker'], children: ['gertrud-becker'], side: 'left' },
     'ernst-alwin': { parents: ['ernst-eifler-sr', 'johanna-kahden'], spouses: ['gertrud-becker'], children: ['sigrid', 'christa'], side: 'left' },
     'gertrud-becker': { parents: ['richard-becker', 'elise-just'], spouses: ['ernst-alwin'], children: ['sigrid', 'christa'], side: 'left' },
-    'alvin': { parents: [], spouses: ['christa'], children: ['thomas', 'matthias', 'sabine'], side: 'left' },
+    'alvin': { parents: ['karl-paul-kohlmann', 'emma-adler'], spouses: ['christa'], children: ['thomas', 'matthias', 'sabine'], side: 'left' },
     'christa': { parents: ['ernst-alwin', 'gertrud-becker'], spouses: ['alvin'], children: ['thomas', 'matthias', 'sabine'], side: 'left' },
     'sigrid': { parents: ['ernst-alwin', 'gertrud-becker'], spouses: [], children: [], side: 'left' },
-    'rita-father': { parents: [], spouses: ['rita-mother'], partner: true, children: ['rita', 'heide', 'annette'], side: 'right' },
-    'rita-mother': { parents: [], spouses: ['rita-father'], partner: true, children: ['rita', 'heide', 'annette'], side: 'right' },
+    'rita-father': { parents: [], spouses: ['rita-mother'], children: ['rita', 'heide', 'annette'], side: 'right' },
+    'rita-mother': { parents: ['max-woltmann', 'lina-salzmann'], spouses: ['rita-father'], children: ['rita', 'heide', 'annette'], side: 'right' },
     'thomas': { parents: ['alvin', 'christa'], spouses: ['rita'], children: ['valeria', 'elisa'], side: 'left' },
-    'matthias': { parents: ['alvin', 'christa'], spouses: [], children: ['felix-kohlmann'], side: 'left' },
-    'felix-kohlmann': { parents: ['matthias'], spouses: [], children: [], side: 'left' },
-    'sabine': { parents: ['alvin', 'christa'], spouses: [], children: [], side: 'left' },
+    'matthias': { parents: ['alvin', 'christa'], spouses: ['andrea-kohlmann'], children: ['felix-kohlmann', 'valentin-kohlmann'], side: 'left' },
+    'felix-kohlmann': { parents: ['matthias', 'andrea-kohlmann'], spouses: [], children: [], side: 'left' },
+    'sabine': { parents: ['alvin', 'christa'], spouses: ['andreas-schwabe'], children: ['maximilian-schwabe', 'jonathan-schwabe'], side: 'left' },
     'rita': { parents: ['rita-father', 'rita-mother'], spouses: ['thomas'], children: ['valeria', 'elisa'], side: 'right' },
     'heide': { parents: ['rita-father', 'rita-mother'], spouses: [], children: [], side: 'right' },
     'annette': { parents: ['rita-father', 'rita-mother'], spouses: [], children: [], side: 'right' },
@@ -46,19 +49,72 @@ const EXPECTED = {
     'elisa': { parents: ['thomas', 'rita'], spouses: [], children: [], side: 'right' },
     'sebastian': { parents: [], spouses: ['valeria'], children: ['enzo'], side: 'right' },
     'enzo': { parents: ['valeria', 'sebastian'], spouses: [], children: [], side: 'right' },
-    // Patch 0014. Ernst Eifler, the Sohland farmer, probably Alwin's father (dashed lines), with the brothers
-    // and sister the 2007 family chart names for Alwin.
     'ernst-eifler-sr': { parents: [], spouses: ['johanna-kahden'], children: ['ernst-alwin', 'max-eifler', 'alfred-eifler', 'martha-eifler'], side: 'left' },
-    'max-eifler': { parents: ['ernst-eifler-sr'], spouses: [], children: [], side: 'left' },
-    'alfred-eifler': { parents: ['ernst-eifler-sr'], spouses: [], children: [], side: 'left' },
-    'martha-eifler': { parents: ['ernst-eifler-sr', 'johanna-kahden'], spouses: [], children: [], side: 'left' },
-    // Patch 0019. The Sohland church book (1890, 1892) names Alwin's parents: Ernst Gustav Eifler and Johanna Christiane Kahden.
     'johanna-kahden': { parents: [], spouses: ['ernst-eifler-sr'], children: ['martha-eifler', 'ernst-alwin'], side: 'left' },
-    // Richard Becker's two sisters from the chart, drawn beside him (uncertainBeside).
+    'max-woltmann': { parents: ['august-woltmann', 'friederike-remmler'], spouses: ['lina-salzmann'], children: ['rita-mother', 'susanne-woltmann', 'ruth-woltmann', 'johannes-woltmann'], side: 'right' },
+    'max-eifler': { parents: ['ernst-eifler-sr'], spouses: ['martha-koenig'], children: ['manfred-eifler', 'ruth-eifler', 'siegfried-eifler', 'erika-eifler'], side: 'left' },
+    'alfred-eifler': { parents: ['ernst-eifler-sr'], spouses: [], children: [], side: 'left' },
+    'martha-eifler': { parents: ['ernst-eifler-sr', 'johanna-kahden'], spouses: ['paul-lehmann'], children: ['fritz-lehmann', 'gretel-lehmann', 'hans-lehmann'], side: 'left' },
     'marie-becker': { parents: [], spouses: [], children: [], side: 'left', lead: 'richard-becker' },
     'becker-sister-2': { parents: [], spouses: [], children: [], side: 'left', lead: 'richard-becker' },
-    // Leads kept beside the person they may belong to (tree.suspectedRelatives), no proven link.
-    'max-woltmann': { parents: [], spouses: [], children: [], side: 'right', lead: 'rita-mother' },
+    'karl-paul-kohlmann': { parents: ['ernst-hermann-kohlmann', 'auguste-paul'], spouses: ['emma-adler'], children: ['alvin', 'erich-kohlmann'], side: 'left' },
+    'emma-adler': { parents: ['hermann-emil-adler', 'pauline-lebelt'], spouses: ['karl-paul-kohlmann'], children: ['alvin', 'erich-kohlmann'], side: 'left' },
+    'ernst-hermann-kohlmann': { parents: ['friedrich-august-kohlmann', 'amalie-paul'], spouses: ['auguste-paul'], children: ['karl-paul-kohlmann', 'richard-kohlmann', 'emil-kohlmann', 'hermann-kohlmann', 'ernst-kohlmann-jr', 'anna-wagner'], side: 'left' },
+    'auguste-paul': { parents: ['wilhelm-paul', 'friederike-paul'], spouses: ['ernst-hermann-kohlmann'], children: ['karl-paul-kohlmann', 'richard-kohlmann', 'emil-kohlmann', 'hermann-kohlmann', 'ernst-kohlmann-jr', 'anna-wagner'], side: 'left' },
+    'hermann-emil-adler': { parents: ['friedrich-wilhelm-adler', 'christiane-eisold'], spouses: ['pauline-lebelt'], children: ['emma-adler'], side: 'left' },
+    'pauline-lebelt': { parents: ['johann-gottlieb-lebelt', 'wilhelmine-hermann'], spouses: ['hermann-emil-adler'], children: ['emma-adler'], side: 'left' },
+    'friedrich-august-kohlmann': { parents: [], spouses: ['amalie-paul'], children: ['ernst-hermann-kohlmann'], side: 'left' },
+    'amalie-paul': { parents: [], spouses: ['friedrich-august-kohlmann'], children: ['ernst-hermann-kohlmann'], side: 'left' },
+    'wilhelm-paul': { parents: [], spouses: ['friederike-paul'], children: ['auguste-paul', 'pauline-forster'], side: 'left' },
+    'friederike-paul': { parents: [], spouses: ['wilhelm-paul'], children: ['auguste-paul', 'pauline-forster'], side: 'left' },
+    'friedrich-wilhelm-adler': { parents: [], spouses: ['christiane-eisold'], children: ['hermann-emil-adler'], side: 'left' },
+    'christiane-eisold': { parents: [], spouses: ['friedrich-wilhelm-adler'], children: ['hermann-emil-adler'], side: 'left' },
+    'johann-gottlieb-lebelt': { parents: [], spouses: ['wilhelmine-hermann'], children: ['pauline-lebelt'], side: 'left' },
+    'wilhelmine-hermann': { parents: [], spouses: ['johann-gottlieb-lebelt'], children: ['pauline-lebelt'], side: 'left' },
+    'richard-kohlmann': { parents: ['ernst-hermann-kohlmann', 'auguste-paul'], spouses: [], children: [], side: 'left' },
+    'emil-kohlmann': { parents: ['ernst-hermann-kohlmann', 'auguste-paul'], spouses: [], children: [], side: 'left' },
+    'hermann-kohlmann': { parents: ['ernst-hermann-kohlmann', 'auguste-paul'], spouses: [], children: [], side: 'left' },
+    'ernst-kohlmann-jr': { parents: ['ernst-hermann-kohlmann', 'auguste-paul'], spouses: [], children: [], side: 'left' },
+    'anna-wagner': { parents: ['ernst-hermann-kohlmann', 'auguste-paul'], spouses: [], children: [], side: 'left' },
+    'pauline-forster': { parents: ['wilhelm-paul', 'friederike-paul'], spouses: [], children: [], side: 'left' },
+    'erich-kohlmann': { parents: ['karl-paul-kohlmann', 'emma-adler'], spouses: ['kaethe-kohlmann'], children: ['konrad-kohlmann'], side: 'left' },
+    'kaethe-kohlmann': { parents: [], spouses: ['erich-kohlmann'], children: ['konrad-kohlmann'], side: 'left' },
+    'konrad-kohlmann': { parents: ['erich-kohlmann', 'kaethe-kohlmann'], spouses: ['gutrun-kohlmann'], children: ['thomas-kohlmann-1973', 'jens-kohlmann'], side: 'left' },
+    'gutrun-kohlmann': { parents: [], spouses: ['konrad-kohlmann'], children: ['thomas-kohlmann-1973', 'jens-kohlmann'], side: 'left' },
+    'thomas-kohlmann-1973': { parents: ['konrad-kohlmann', 'gutrun-kohlmann'], spouses: [], children: [], side: 'left' },
+    'jens-kohlmann': { parents: ['konrad-kohlmann', 'gutrun-kohlmann'], spouses: [], children: [], side: 'left' },
+    'andrea-kohlmann': { parents: [], spouses: ['matthias'], children: ['valentin-kohlmann', 'felix-kohlmann'], side: 'left' },
+    'valentin-kohlmann': { parents: ['matthias', 'andrea-kohlmann'], spouses: [], children: [], side: 'left' },
+    'andreas-schwabe': { parents: [], spouses: ['sabine'], children: ['maximilian-schwabe', 'jonathan-schwabe'], side: 'left' },
+    'maximilian-schwabe': { parents: ['sabine', 'andreas-schwabe'], spouses: [], children: [], side: 'left' },
+    'jonathan-schwabe': { parents: ['sabine', 'andreas-schwabe'], spouses: [], children: [], side: 'left' },
+    'martha-koenig': { parents: [], spouses: ['max-eifler'], children: ['manfred-eifler', 'ruth-eifler', 'siegfried-eifler', 'erika-eifler'], side: 'left' },
+    'manfred-eifler': { parents: ['max-eifler', 'martha-koenig'], spouses: [], children: [], side: 'left' },
+    'ruth-eifler': { parents: ['max-eifler', 'martha-koenig'], spouses: ['fritz-schulze'], children: [], side: 'left' },
+    'siegfried-eifler': { parents: ['max-eifler', 'martha-koenig'], spouses: [], children: [], side: 'left' },
+    'erika-eifler': { parents: ['max-eifler', 'martha-koenig'], spouses: ['gottfried-herrmann'], children: [], side: 'left' },
+    'fritz-schulze': { parents: [], spouses: ['ruth-eifler'], children: [], side: 'left' },
+    'gottfried-herrmann': { parents: [], spouses: ['erika-eifler'], children: [], side: 'left' },
+    'paul-lehmann': { parents: [], spouses: ['martha-eifler'], children: ['fritz-lehmann', 'gretel-lehmann', 'hans-lehmann'], side: 'left' },
+    'fritz-lehmann': { parents: ['martha-eifler', 'paul-lehmann'], spouses: ['ilse-keller'], children: [], side: 'left' },
+    'gretel-lehmann': { parents: ['martha-eifler', 'paul-lehmann'], spouses: [], children: [], side: 'left' },
+    'hans-lehmann': { parents: ['martha-eifler', 'paul-lehmann'], spouses: ['martha-lehmann-1920'], children: [], side: 'left' },
+    'ilse-keller': { parents: [], spouses: ['fritz-lehmann'], children: [], side: 'left' },
+    'martha-lehmann-1920': { parents: [], spouses: ['hans-lehmann'], children: [], side: 'left' },
+    'heinrich-just': { parents: ['gottlieb-just', 'rosina-kemnitz'], spouses: ['minna-tschuschke'], children: ['elise-just'], side: 'left' },
+    'minna-tschuschke': { parents: ['moritz-tschuschke', 'ottilie-maschke'], spouses: ['heinrich-just'], children: ['elise-just'], side: 'left' },
+    'gottlieb-just': { parents: [], spouses: ['rosina-kemnitz'], children: ['heinrich-just'], side: 'left' },
+    'rosina-kemnitz': { parents: [], spouses: ['gottlieb-just'], children: ['heinrich-just'], side: 'left' },
+    'moritz-tschuschke': { parents: [], spouses: ['ottilie-maschke'], children: ['minna-tschuschke'], side: 'left' },
+    'ottilie-maschke': { parents: [], spouses: ['moritz-tschuschke'], children: ['minna-tschuschke'], side: 'left' },
+    'lina-salzmann': { parents: ['paul-salzmann', 'auguste-karig'], spouses: ['max-woltmann'], children: ['rita-mother', 'susanne-woltmann', 'ruth-woltmann', 'johannes-woltmann'], side: 'right' },
+    'susanne-woltmann': { parents: ['max-woltmann', 'lina-salzmann'], spouses: [], children: [], side: 'right' },
+    'ruth-woltmann': { parents: ['max-woltmann', 'lina-salzmann'], spouses: [], children: [], side: 'right' },
+    'johannes-woltmann': { parents: ['max-woltmann', 'lina-salzmann'], spouses: [], children: [], side: 'right' },
+    'paul-salzmann': { parents: [], spouses: ['auguste-karig'], children: ['lina-salzmann'], side: 'right' },
+    'auguste-karig': { parents: [], spouses: ['paul-salzmann'], children: ['lina-salzmann'], side: 'right' },
+    'august-woltmann': { parents: [], spouses: ['friederike-remmler'], children: ['max-woltmann'], side: 'right' },
+    'friederike-remmler': { parents: [], spouses: ['august-woltmann'], children: ['max-woltmann'], side: 'right' },
 };
 
 function serve() {

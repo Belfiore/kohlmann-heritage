@@ -117,7 +117,8 @@ function serve() {
     check(['born', 'married', 'lived', 'worked', 'died', 'buried'].every(g => st.groups.includes(g)), 'event-type filters are there', st.groups.join(','));
     check(['thomas', 'rita', 'both'].every(f => st.fam.includes(f)), 'family filter offers Thomas\'s, Rita\'s and both families', st.fam.join(','));
     check(st.timeline, 'the timeline and its Play button are there');
-    check(st.noLink.includes('doebeln-grimmaische-20'), 'the Döbeln Woltmann lead is drawn as no proven link');
+    // Patch 0022: Brigitte's notes (patch 0021) prove Max Woltmann is her father, so his Döbeln house is family now.
+    check(!st.noLink.includes('doebeln-grimmaische-20'), 'the Döbeln Woltmann house is drawn as family, not as a lead (Max Woltmann is Brigitte\'s father)');
     const names = await page.evaluate(() => { const U = FM.data, P = FM.DATA.people; return { bruno: U.whoOf(['bruno-weickert'], P), alwin: U.whoOf(['ernst-alwin'], P), father: U.whoOf(['ernst-eifler-sr'], P), labels: [].map.call(document.querySelectorAll('.mk-wrap'), w => w.getAttribute('aria-label') || w.textContent || '').join(' | ') }; });
     check(names.bruno === 'Bruno Weickert' && names.alwin === 'Alwin Eifler' && names.father === 'Ernst Eifler', 'pins use the names people went by (knownAs): Bruno Weickert, Alwin Eifler; Ernst Eifler is only the father', JSON.stringify(names).slice(0, 300));
     check(!/Max Weickert/.test(names.labels), 'no pin calls Bruno "Max Weickert"', names.labels.slice(0, 300));
