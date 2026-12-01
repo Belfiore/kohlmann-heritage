@@ -123,6 +123,7 @@
         {
           "type": "document",
           "file": "images/records/1903-dresden-adressbuch-becker-richard-hermann-ziegelstr2.jpg",
+          "thumb": "images/records/1903-dresden-adressbuch-becker-richard-hermann-ziegelstr2.jpg",
           "caption": "Dresden address book 1903: Becker, Richard Herm., Kfm., owner of a grocery and drugstore, Ziegelstraße 2, ground floor. The 1905 book has the same entry. SLUB Dresden, public domain.",
           "alt": "One printed entry from the 1903 Dresden address book in Gothic type.",
           "sourceId": "slub-dresden-1903"
@@ -244,6 +245,7 @@
         {
           "type": "document",
           "file": "images/records/1954-bautzen-death-881-clara-elise-becker.jpg",
+          "thumb": "images/records/1954-bautzen-death-881-clara-elise-becker.jpg",
           "caption": "Bautzen death register 1954, Nr. 881: Clara Elise Becker née Just. Archivverbund Bautzen via Findbuch.net, CC BY 4.0.",
           "alt": "Typed civil death entry number 881 of 1954 from Bautzen, highlighted.",
           "sourceId": "findbuch-death-1954",
@@ -253,6 +255,7 @@
         {
           "type": "document",
           "file": "images/records/family/ahnentafel-2007-p2-just-tschuschke.jpg",
+          "thumb": "images/records/family/ahnentafel-2007-p2-just-tschuschke.jpg",
           "caption": "Ahnentafel of Elise Becker née Just, 18 January 2007, page 2: her parents, Gottlieb Heinrich Just, born 1 July 1850 in Thierbach, Vogtland, teacher and cantor, died 18 November 1902, and Amalie Emilie Minna née Tschuschke, born 8 January 1852 in Tschernitz, Oberlausitz, died 8 March 1932; married 29 April 1876 in Auerbach.",
           "caption_de": "Ahnentafel von Elise Becker geb. Just, 18. Januar 2007, Seite 2: ihre Eltern, Gottlieb Heinrich Just, geb. 1. Juli 1850 in Thierbach/Vogtland, Lehrer und Kantor, gest. 18. November 1902, und Amalie Emilie Minna geb. Tschuschke, geb. 8. Januar 1852 in Tschernitz/Oberlausitz, gest. 8. März 1932; verh. 29. April 1876 in Auerbach.",
           "alt": "Typed family chart page with the boxes of Elise's parents highlighted.",
@@ -500,6 +503,7 @@
         {
           "type": "photo",
           "file": "images/photos/alwin-eifler-photo-1944.jpg",
+          "thumb": "images/photos/alwin-eifler-photo-1944.jpg",
           "caption": "Alwin Eifler: the photograph pasted on his signed Lebenslauf of 2 September 1947, on a card stamped Bautzen, 31.5.44.",
           "caption_de": "Alwin Eifler: das Foto auf seinem unterschriebenen Lebenslauf vom 2. September 1947, auf einer Karte mit dem Stempel Bautzen, 31.5.44.",
           "alt": "Black and white portrait of a man in a suit and patterned tie, on a pink card with a round Bautzen postmark.",
@@ -509,6 +513,7 @@
         {
           "type": "document",
           "file": "images/records/family/lebenslauf-alwin-eifler-1947.jpg",
+          "thumb": "images/records/family/lebenslauf-alwin-eifler-1947.jpg",
           "caption": "\"Mein Lebenslauf\", typed and signed by Alwin Eifler, Bautzen, 2 September 1947 (the whole text is highlighted).",
           "caption_de": "\"Mein Lebenslauf\", maschinengeschrieben und unterschrieben von Alwin Eifler, Bautzen, 2. September 1947 (der ganze Text ist hervorgehoben).",
           "alt": "Typed curriculum vitae with Alwin Eifler's signature.",
@@ -518,6 +523,7 @@
         {
           "type": "document",
           "file": "images/records/family/stammbuch-eifler-heiratsschein-1926.jpg",
+          "thumb": "images/records/family/stammbuch-eifler-heiratsschein-1926.jpg",
           "caption": "Familienstammbuch, pages 4 and 5: marriage certificate, Standesamt Dresden V, 1926 Nr. 352, Ernst Alwin Eifler, Fabrikant, and Gertrud Elise Becker; church wedding on 2 October 1926 at the Christuskirche, Dresden.",
           "caption_de": "Familienstammbuch, Seiten 4 und 5: Heiratsschein, Standesamt Dresden V, 1926 Nr. 352, Ernst Alwin Eifler, Fabrikant, und Gertrud Elise Becker; kirchliche Trauung am 2. Oktober 1926 in der Christuskirche, Dresden.",
           "alt": "Two pages of a family register book with the marriage certificate and the church wedding entry highlighted.",
@@ -527,6 +533,7 @@
         {
           "type": "document",
           "file": "images/records/family/fragebogen-eifler-alwin.jpg",
+          "thumb": "images/records/family/fragebogen-eifler-alwin.jpg",
           "caption": "\"Fragebogen 3. Eifler / Bautzen\": Ernst Alwin, born 7.10.1892 in Sohland, Kaufmann, trained at Hantusch, Fabrikant; married 2.10.1926 in Dresden; died 18.12.1968 in Bautzen, buried in Bautzen; car accident, basal skull fracture; Lutheran.",
           "caption_de": "\"Fragebogen 3. Eifler / Bautzen\": Ernst Alwin, geb. 7.10.1892 in Sohland, Kaufmann, gelernt bei Hantusch, Fabrikant; verh. 2.10.1926 in Dresden; gest. 18.12.1968 in Bautzen, bestattet in Bautzen; Autounfall, Schädelbasisbruch; ev.-luth.",
           "alt": "Family questionnaire with Alwin's section highlighted.",
@@ -536,6 +543,7 @@
         {
           "type": "document",
           "file": "images/records/family/vorfahren-thomas-eifler.jpg",
+          "thumb": "images/records/family/vorfahren-thomas-eifler.jpg",
           "caption": "\"Vorfahren von Thomas Kohlmann\": Alwin Eifler, died about 1968, Polstermöbelfabrikant (upholstered furniture manufacturer); Christa Elise Eifler, Polsterin.",
           "caption_de": "\"Vorfahren von Thomas Kohlmann\": Alwin Eifler, gest. ca. 1968, Polstermöbelfabrikant; Christa Elise Eifler, Polsterin.",
           "alt": "Typed chart with the Eifler boxes highlighted.",
@@ -545,6 +553,7 @@
         {
           "type": "document",
           "file": "images/weickert-eifler-letterhead.jpg",
+          "thumb": "images/weickert-eifler-letterhead.jpg",
           "caption": "Advertising letterhead, Weickert & Eifler, Bautzen. Undated; the street name dates it to 1933-1945.",
           "alt": "Pre-printed advertising letterhead, Weickert and Eifler, Bautzen, from the Nazi period (1933-1945).",
           "sourceId": "weickert-letterhead",
@@ -554,6 +563,7 @@
         {
           "type": "document",
           "file": "images/weickert-eifler-rechnung-1943.jpg",
+          "thumb": "images/weickert-eifler-rechnung-1943.jpg",
           "caption": "Business invoice, 9 April 1943, with Gertrud Eifler's signed receipt of 28 April 1943.",
           "alt": "Weickert and Eifler business invoice, 9 April 1943, with payment receipt signed by Gertrud Eifler.",
           "sourceId": "weickert-invoice-1943",
@@ -563,6 +573,7 @@
         {
           "type": "document",
           "file": "images/alvin-yellow-pages.png",
+          "thumb": "images/alvin-yellow-pages.png",
           "caption": "Bautzen Adressbuch 1938, page 14 (family copy). The highlighted line is \"Eifler, Alwin, Kaufmann, Martin-Mutschmann-Str. 19\".",
           "alt": "Page 14 of the 1938 Bautzen address book with the Alwin Eifler entry highlighted.",
           "sourceId": "adressbuch-eifler",
@@ -572,6 +583,7 @@
         {
           "type": "document",
           "file": "images/records/1928-bautzen-handelsregister-885-weickert-eifler.jpg",
+          "thumb": "images/records/1928-bautzen-handelsregister-885-weickert-eifler.jpg",
           "caption": "Bautzen Adressbuch 1928, commercial register: Nr. 885 Stahldrahtmatratzenfabrik Weickert & Eifler, Inhaber Alwin Eifler. SLUB Dresden, public domain.",
           "alt": "Highlighted commercial register line from the 1928 Bautzen address book.",
           "sourceId": "slub-bautzen-1928",
@@ -581,6 +593,7 @@
         {
           "type": "document",
           "file": "images/records/1938-bautzen-house-owner-mms19-eifler.jpg",
+          "thumb": "images/records/1938-bautzen-house-owner-mms19-eifler.jpg",
           "caption": "Bautzen Adressbuch 1938, house owners: Martin-Mutschmann-Straße 19, owner Eifler, Alwin, Fabrikant. SLUB Dresden, public domain.",
           "alt": "Highlighted house register line from the 1938 Bautzen address book.",
           "sourceId": "slub-bautzen-1938",
@@ -590,6 +603,7 @@
         {
           "type": "document",
           "file": "images/records/1926-dresden-marriage-352-eifler-becker.jpg",
+          "thumb": "images/records/1926-dresden-marriage-352-eifler-becker.jpg",
           "caption": "Dresden V marriage register 1926, Nr. 352: Ernst Alwin Eifler and Gertrud Elise Becker, 2 October 1926. Stadtarchiv der Landeshauptstadt Dresden, image via Ancestry.",
           "alt": "Printed and typed German civil marriage entry number 352 of 1926 from Dresden, with a blue stamped note in the margin.",
           "sourceId": "anc-marriage-1926",
@@ -599,6 +613,7 @@
         {
           "type": "document",
           "file": "images/records/1926-dresden-marriage-352-margin-death-1968.jpg",
+          "thumb": "images/records/1926-dresden-marriage-352-margin-death-1968.jpg",
           "caption": "Margin note on the same entry, Dresden, 6 November 1969: the husband died on 18 December 1968, Standesamt Zittau Nr. 1169/1968. Stadtarchiv der Landeshauptstadt Dresden, image via Ancestry.",
           "alt": "Blue rubber-stamped and handwritten margin note dated 6 November 1969.",
           "sourceId": "anc-marriage-1926",
@@ -608,6 +623,7 @@
         {
           "type": "document",
           "file": "images/records/1922-12-15-bautzener-nachrichten-hr885-weickert-eifler.jpg",
+          "thumb": "images/records/1922-12-15-bautzener-nachrichten-hr885-weickert-eifler.jpg",
           "caption": "Bautzener Nachrichten, 15 December 1922: Weickert & Eifler entered in the commercial register, founded 11 October 1922, partners Bruno Weickert and Alwin Eifler. SLUB Dresden.",
           "alt": "Highlighted notice in Gothic type from the commercial register column.",
           "sourceId": "bn-1922-12-15-hr885"
@@ -615,6 +631,7 @@
         {
           "type": "document",
           "file": "images/records/1923-01-26-bautzener-nachrichten-hr885-weickert-ausgeschieden.jpg",
+          "thumb": "images/records/1923-01-26-bautzener-nachrichten-hr885-weickert-ausgeschieden.jpg",
           "caption": "Bautzener Nachrichten, 26 January 1923: the partnership is dissolved, Bruno Weickert leaves, Alwin Eifler carries on alone. SLUB Dresden.",
           "alt": "Highlighted register notice of January 1923.",
           "sourceId": "bn-1923-01-26-hr885"
@@ -817,6 +834,7 @@
         {
           "type": "document",
           "file": "images/weickert-eifler-rechnung-1943.jpg",
+          "thumb": "images/weickert-eifler-rechnung-1943.jpg",
           "caption": "Business invoice, 9 April 1943. Gertrud Eifler signed the receipt on 28 April 1943.",
           "alt": "Weickert and Eifler business invoice, 9 April 1943, with payment receipt signed by Gertrud Eifler.",
           "sourceId": "weickert-invoice-1943",
@@ -826,6 +844,7 @@
         {
           "type": "document",
           "file": "images/records/1973-bautzen-death-1052-gertrud-elise-eifler.jpg",
+          "thumb": "images/records/1973-bautzen-death-1052-gertrud-elise-eifler.jpg",
           "caption": "Bautzen death register 1973, Nr. 1052: Gertrud Elise Eifler née Becker. Archivverbund Bautzen via Findbuch.net, CC BY 4.0.",
           "alt": "Typed civil death entry number 1052 of 1973 from Bautzen, highlighted.",
           "sourceId": "findbuch-death-1973",
@@ -835,6 +854,7 @@
         {
           "type": "document",
           "file": "images/records/1926-dresden-marriage-352-eifler-becker.jpg",
+          "thumb": "images/records/1926-dresden-marriage-352-eifler-becker.jpg",
           "caption": "Dresden V marriage register 1926, Nr. 352: Ernst Alwin Eifler and Gertrud Elise Becker, 2 October 1926. Stadtarchiv der Landeshauptstadt Dresden, image via Ancestry.",
           "alt": "Printed and typed German civil marriage entry number 352 of 1926 from Dresden, with a blue stamped note in the margin.",
           "sourceId": "anc-marriage-1926",
@@ -844,6 +864,7 @@
         {
           "type": "document",
           "file": "images/records/1905-dresden-birth-165-gertrud-elise-becker.jpg",
+          "thumb": "images/records/1905-dresden-birth-165-gertrud-elise-becker.jpg",
           "caption": "Dresden I birth register 1905, Nr. 165: Gertrud Elise Becker, born 22 January 1905, reported by her father Richard Hermann Becker. Stadtarchiv der Landeshauptstadt Dresden, image via Ancestry.",
           "alt": "Handwritten German civil birth entry of 27 January 1905 from Dresden, with a margin note of her death in 1973.",
           "sourceId": "anc-birth-1905",
@@ -853,6 +874,7 @@
         {
           "type": "document",
           "file": "images/records/family/fragebogen-eifler-gertrud.jpg",
+          "thumb": "images/records/family/fragebogen-eifler-gertrud.jpg",
           "caption": "\"Fragebogen 3. Eifler / Bautzen\": Gertrud Elise née Becker, born 22.1.1905 in Dresden, died 11.12.1973 in Bautzen, buried in Bautzen; cancer; Lutheran.",
           "caption_de": "\"Fragebogen 3. Eifler / Bautzen\": Gertrud Elise geb. Becker, geb. 22.1.1905 in Dresden, gest. 11.12.1973 in Bautzen, bestattet in Bautzen; Krebs; ev.-luth.",
           "alt": "Family questionnaire with Gertrud's section highlighted.",
@@ -975,6 +997,7 @@
         {
           "type": "document",
           "file": "images/records/family/ahnentafel-kohlmann-herbert.jpg",
+          "thumb": "images/records/family/ahnentafel-kohlmann-herbert.jpg",
           "caption": "Herbert Kohlmann's Ahnentafel, box 1: Kohlmann, Herbert Walter, born 25.10.1924 in Taubenheim, no church (konfessionslos).",
           "caption_de": "Ahnentafel von Herbert Kohlmann, Feld 1: Kohlmann, Herbert Walter, geb. 25.10.1924 in Taubenheim, konfessionslos.",
           "alt": "Printed Ahnentafel form filled in by hand, with Herbert's own box highlighted at the top.",
@@ -984,6 +1007,7 @@
         {
           "type": "document",
           "file": "images/records/family/vorfahren-thomas-herbert.jpg",
+          "thumb": "images/records/family/vorfahren-thomas-herbert.jpg",
           "caption": "\"Vorfahren von Thomas Kohlmann\": Herbert Walter Kohlmann, born 25 October 1924 in Taubenheim, married 24 July 1952 in Oybin, Schlossermeister.",
           "caption_de": "\"Vorfahren von Thomas Kohlmann\": Herbert Walter Kohlmann, geb. 25. Oktober 1924 in Taubenheim, verh. 24. Juli 1952 in Oybin, Schlossermeister.",
           "alt": "Typed chart of Thomas's forebears with Herbert's box highlighted.",
@@ -993,6 +1017,7 @@
         {
           "type": "document",
           "file": "images/records/family/descendants-kohlmann-herbert-children.jpg",
+          "thumb": "images/records/family/descendants-kohlmann-herbert-children.jpg",
           "caption": "Kohlmann descendant chart: Herbert Kohlmann, born 25.10.1924, married Christa Eifler, with their children Matthias, Sabine and Thomas and their grandchildren.",
           "caption_de": "Nachfahrentafel Kohlmann: Herbert Kohlmann, geb. 25.10.1924, verh. mit Christa Eifler, mit den Kindern Matthias, Sabine und Thomas und den Enkeln.",
           "alt": "Descendant chart with Herbert's branch highlighted.",
@@ -1153,6 +1178,7 @@
         {
           "type": "document",
           "file": "images/records/family/stammbuch-eifler-christa-1928.jpg",
+          "thumb": "images/records/family/stammbuch-eifler-christa-1928.jpg",
           "caption": "Familienstammbuch, page 7, second child: birth certificate, Standesamt Bautzen 1928 Nr. 534, Elise Christa Eifler, born 25 November 1928 in Bautzen; baptised 10 February 1929 at St. Petri, Bautzen.",
           "caption_de": "Familienstammbuch, Seite 7, zweites Kind: Geburtsschein, Standesamt Bautzen 1928 Nr. 534, Elise Christa Eifler, geb. 25. November 1928 in Bautzen; getauft am 10. Februar 1929 in St. Petri, Bautzen.",
           "alt": "Family register page with Christa's birth certificate highlighted.",
@@ -1259,6 +1285,7 @@
         {
           "type": "document",
           "file": "images/records/family/stammbuch-eifler-sigrid-1927.jpg",
+          "thumb": "images/records/family/stammbuch-eifler-sigrid-1927.jpg",
           "caption": "Familienstammbuch, page 6, first child: birth certificate, Standesamt Bautzen 1927 Nr. 344, Gertrud Sigrid Eifler, born 20 July 1927 in Bautzen; baptised 9 October 1927 at St. Petri, Bautzen.",
           "caption_de": "Familienstammbuch, Seite 6, erstes Kind: Geburtsschein, Standesamt Bautzen 1927 Nr. 344, Gertrud Sigrid Eifler, geb. 20. Juli 1927 in Bautzen; getauft am 9. Oktober 1927 in St. Petri, Bautzen.",
           "alt": "Family register page with Sigrid's birth certificate highlighted.",
@@ -1321,6 +1348,7 @@
         {
           "type": "document",
           "file": "images/records/family/brigitte-notes-brigitte.jpg",
+          "thumb": "images/records/family/brigitte-notes-brigitte.jpg",
           "caption": "Brigitte's notes, \"Meine Daten\": Renate Brigitte Woltmann, born 05.03.33 in Döbeln, married to Klaus Werner since 02.03.57.",
           "caption_de": "Brigittes Notizen, \"Meine Daten\": Renate Brigitte Woltmann, geb. 05.03.33 in Döbeln, verh. mit Klaus Werner seit 02.03.57.",
           "alt": "Handwritten lines about Brigitte herself, highlighted.",
@@ -1403,6 +1431,7 @@
         {
           "type": "document",
           "file": "images/records/family/brigitte-notes-brigitte.jpg",
+          "thumb": "images/records/family/brigitte-notes-brigitte.jpg",
           "caption": "Brigitte's notes, \"Meine Daten\": Renate Brigitte Woltmann, born 05.03.33 in Döbeln, married to Klaus Werner since 02.03.57.",
           "caption_de": "Brigittes Notizen, \"Meine Daten\": Renate Brigitte Woltmann, geb. 05.03.33 in Döbeln, verh. mit Klaus Werner seit 02.03.57.",
           "alt": "Handwritten lines about Brigitte herself, highlighted.",
@@ -1412,6 +1441,7 @@
         {
           "type": "document",
           "file": "images/records/family/brigitte-notes-parents.jpg",
+          "thumb": "images/records/family/brigitte-notes-parents.jpg",
           "caption": "\"Daten von Brigitte\", Brigitte's handwritten notes, page 1: her father Ernst Max Woltmann, born 28.09.1888 in Mittweida, Saxony, died 03.12.60 in Döbeln; her mother Lina Liddy Woltmann née Salzmann, born 06.06.1896 in Kleinbauchlitz, Döbeln, died 28.09.1983 in Döbeln; married 9.08.1919 in the Nikolaikirche, Döbeln.",
           "caption_de": "\"Daten von Brigitte\", Brigittes handschriftliche Notizen, Seite 1: ihr Vater Ernst Max Woltmann, geb. 28.09.1888 in Mittweida/Sachsen, gest. 03.12.60 in Döbeln; ihre Mutter Lina Liddy Woltmann geb. Salzmann, geb. 06.06.1896 in Kleinbauchlitz/Döbeln, gest. 28.09.1983 in Döbeln; getraut am 9.08.1919 in der Nikolaikirche zu Döbeln.",
           "alt": "Handwritten page with the parents' entries highlighted.",
@@ -1421,6 +1451,7 @@
         {
           "type": "document",
           "file": "images/records/family/brigitte-notes-siblings.jpg",
+          "thumb": "images/records/family/brigitte-notes-siblings.jpg",
           "caption": "Brigitte's notes, page 1: her brother and sisters, Susanne Charlotte (born 13.12.1917 in Kleinbauchlitz), Liddi Johanna Ruth, married Weber (born 21.01.21 in Döbeln, died 1961 in Berlin, after the Wall was built), and Johannes Max, called Wolfgang (born 14.02.28 in Döbeln, died May 1989 in Koblenz).",
           "caption_de": "Brigittes Notizen, Seite 1: ihre Geschwister Susanne Charlotte (geb. 13.12.1917 in Kleinbauchlitz), Liddi Johanna Ruth verh. Weber (geb. 21.01.21 in Döbeln, gest. 1961 in Berlin, nach Bau der Mauer) und Johannes Max, genannt Wolfgang (geb. 14.02.28 in Döbeln, gest. Mai 1989 in Koblenz).",
           "alt": "Handwritten page with the siblings highlighted.",
@@ -2450,6 +2481,7 @@
         {
           "type": "document",
           "file": "images/records/family/brigitte-notes-parents.jpg",
+          "thumb": "images/records/family/brigitte-notes-parents.jpg",
           "caption": "\"Daten von Brigitte\", Brigitte's handwritten notes, page 1: her father Ernst Max Woltmann, born 28.09.1888 in Mittweida, Saxony, died 03.12.60 in Döbeln; her mother Lina Liddy Woltmann née Salzmann, born 06.06.1896 in Kleinbauchlitz, Döbeln, died 28.09.1983 in Döbeln; married 9.08.1919 in the Nikolaikirche, Döbeln.",
           "caption_de": "\"Daten von Brigitte\", Brigittes handschriftliche Notizen, Seite 1: ihr Vater Ernst Max Woltmann, geb. 28.09.1888 in Mittweida/Sachsen, gest. 03.12.60 in Döbeln; ihre Mutter Lina Liddy Woltmann geb. Salzmann, geb. 06.06.1896 in Kleinbauchlitz/Döbeln, gest. 28.09.1983 in Döbeln; getraut am 9.08.1919 in der Nikolaikirche zu Döbeln.",
           "alt": "Handwritten page with the parents' entries highlighted.",
@@ -2459,6 +2491,7 @@
         {
           "type": "document",
           "file": "images/records/1925-doebeln-woltmann-max-kleinbauchlitzer-20.jpg",
+          "thumb": "images/records/1925-doebeln-woltmann-max-kleinbauchlitzer-20.jpg",
           "caption": "Adressbuch Döbeln 1925, page 187: Woltmann Max, Steuerassistent, Kleinbauchlitzer Straße 20. SLUB Dresden, public domain.",
           "alt": "Döbeln address book 1925 with the Max Woltmann entry highlighted.",
           "sourceId": "slub-doebeln-1925",
@@ -2468,6 +2501,7 @@
         {
           "type": "document",
           "file": "images/records/1939-doebeln-grimmaische-20-woltmann-max.jpg",
+          "thumb": "images/records/1939-doebeln-grimmaische-20-woltmann-max.jpg",
           "caption": "Adressbuch Döbeln 1939, house list for Grimmaische Straße 20: Woltmann Max, Steuersekretär. SLUB Dresden, public domain.",
           "alt": "Döbeln address book 1939, house list, Max Woltmann highlighted.",
           "sourceId": "slub-doebeln-1939",
@@ -2477,6 +2511,7 @@
         {
           "type": "document",
           "file": "images/records/1939-doebeln-grimmaische-formerly-kleinbauchlitzer.jpg",
+          "thumb": "images/records/1939-doebeln-grimmaische-formerly-kleinbauchlitzer.jpg",
           "caption": "Adressbuch Döbeln 1939: \"Grimmaische Straße, vorher Kleinbauchlitzer Straße\". SLUB Dresden, public domain.",
           "alt": "Street heading in the Döbeln address book of 1939.",
           "sourceId": "slub-doebeln-1939",
@@ -2650,6 +2685,7 @@
         {
           "type": "document",
           "file": "images/records/1956-bautzen-death-register-225-max-bruno-weickert.jpg",
+          "thumb": "images/records/1956-bautzen-death-register-225-max-bruno-weickert.jpg",
           "caption": "Bautzen death register 1956, Nr. 225: Max Bruno Weickert, master saddler, Fischergasse 31, born 2 December 1892 in Großschönau, died 26 March 1956; married Marie Martha née Kuschel, Bautzen 7 Sept 1918 Nr. 135. Archivverbund Bautzen 61003 vol 86 p226, CC BY 4.0.",
           "sourceId": "findbuch-death-register-1956-225",
           "alt": "Typed civil death entry number 225 of 1956 from Bautzen, highlighted: Max Bruno Weickert, master saddler, Fischergasse 31.",
@@ -2659,6 +2695,7 @@
         {
           "type": "document",
           "file": "images/records/1920-04-23-bautzener-nachrichten-meisterpruefung-bruno-weickert.jpg",
+          "thumb": "images/records/1920-04-23-bautzener-nachrichten-meisterpruefung-bruno-weickert.jpg",
           "caption": "Bautzener Nachrichten, 23 April 1920: Bruno Weickert among the five saddlers who passed the master's examination on 21 April. SLUB Dresden.",
           "alt": "Highlighted news item about the saddlers' master examination.",
           "sourceId": "bn-1920-04-23-saddlers"
@@ -2729,6 +2766,7 @@
         {
           "type": "document",
           "file": "images/records/family/stammbaum-max-martha-eifler.jpg",
+          "thumb": "images/records/family/stammbaum-max-martha-eifler.jpg",
           "caption": "\"Stammbaum von Max u Martha Eifler\" (Sohland, 2017), first block: Max, born 30 April 1896, died 24 June 1979; Martha née König, born 5 May 1900, died 7 November 1974; married 6 November 1927 in Steinigtwolmsdorf; their four children. The rest of the list, about living relatives, is not shown.",
           "caption_de": "\"Stammbaum von Max u Martha Eifler\" (Sohland, 2017), erster Block: Max, geb. 30. April 1896, gest. 24. Juni 1979; Martha geb. König, geb. 5. Mai 1900, gest. 7. November 1974; verh. 6. November 1927 in Steinigtwolmsdorf; ihre vier Kinder. Der Rest der Liste über lebende Verwandte ist nicht gezeigt.",
           "alt": "Top of a typed family list with Max and Martha Eifler and their children highlighted.",
@@ -2869,6 +2907,7 @@
         {
           "type": "document",
           "file": "images/records/family/lehmann-letter-2019-martha.jpg",
+          "thumb": "images/records/family/lehmann-letter-2019-martha.jpg",
           "caption": "E-mail from Gert and Karin Lehmann to Thomas Kohlmann, 3 March 2019 (part): \"Martha (Alwins Schwester) hatte drei Kinder mit meinem Großvater Paul Lehmann: Fritz (mein Vater), Gretel (Wien) und Hans (Binnewitz)\", with the dates of Fritz and Hans. The e-mail addresses are not shown.",
           "caption_de": "E-Mail von Gert und Karin Lehmann an Thomas Kohlmann, 3. März 2019 (Auszug): \"Martha (Alwins Schwester) hatte drei Kinder mit meinem Großvater Paul Lehmann: Fritz (mein Vater), Gretel (Wien) und Hans (Binnewitz)\", mit den Daten von Fritz und Hans. Die E-Mail-Adressen sind nicht gezeigt.",
           "alt": "Part of a printed e-mail with the lines about Martha and her sons highlighted.",
@@ -3116,6 +3155,7 @@
         {
           "type": "document",
           "file": "images/records/family/ahnentafel-kohlmann-karl-paul.jpg",
+          "thumb": "images/records/family/ahnentafel-kohlmann-karl-paul.jpg",
           "caption": "Herbert Kohlmann's Ahnentafel, box 2 (father): Karl Paul Kohlmann, born 11.12.1893 in Taubenheim, weaver, no church; married 10.6.1917.",
           "caption_de": "Ahnentafel von Herbert Kohlmann, Feld 2 (Vater): Karl Paul Kohlmann, geb. 11.12.1893 in Taubenheim, Weber, konfessionslos; verh. 10.6.1917.",
           "alt": "Ahnentafel form with the father's box highlighted.",
@@ -3125,6 +3165,7 @@
         {
           "type": "document",
           "file": "images/records/family/vorfahren-thomas-karl-emma.jpg",
+          "thumb": "images/records/family/vorfahren-thomas-karl-emma.jpg",
           "caption": "\"Vorfahren von Thomas Kohlmann\": Karl Paul Kohlmann, died 5 April 1969 in Bautzen, weaver; and Emma Marta Adler, died 1974 in Bautzen (both boxes highlighted).",
           "caption_de": "\"Vorfahren von Thomas Kohlmann\": Karl Paul Kohlmann, gest. 5. April 1969 in Bautzen, Weber; und Emma Marta Adler, gest. 1974 in Bautzen (beide Felder hervorgehoben).",
           "alt": "Typed family chart with two boxes highlighted.",
@@ -3225,6 +3266,7 @@
         {
           "type": "document",
           "file": "images/records/family/ahnentafel-kohlmann-emma-adler.jpg",
+          "thumb": "images/records/family/ahnentafel-kohlmann-emma-adler.jpg",
           "caption": "Herbert Kohlmann's Ahnentafel, box 3 (mother): Emma Martha Adler, born 31.10.1896 in Taubenheim, no church.",
           "caption_de": "Ahnentafel von Herbert Kohlmann, Feld 3 (Mutter): Emma Martha Adler, geb. 31.10.1896 in Taubenheim, konfessionslos.",
           "alt": "Ahnentafel form with the mother's box highlighted.",
@@ -3314,6 +3356,7 @@
         {
           "type": "document",
           "file": "images/records/family/ahnentafel-kohlmann-ernst-hermann-auguste.jpg",
+          "thumb": "images/records/family/ahnentafel-kohlmann-ernst-hermann-auguste.jpg",
           "caption": "Herbert Kohlmann's Ahnentafel, boxes 4 and 5: Ernst Hermann Kohlmann, born 6.8.1857 in Kirschau, Lutheran, and Auguste Paul, born 6.3.1857 in Taubenheim, Lutheran; married 8.11.1880 in Taubenheim.",
           "caption_de": "Ahnentafel von Herbert Kohlmann, Felder 4 und 5: Ernst Hermann Kohlmann, geb. 6.8.1857 in Kirschau, ev.-luth., und Auguste Paul, geb. 6.3.1857 in Taubenheim, ev.-luth.; verh. 8.11.1880 in Taubenheim.",
           "alt": "Ahnentafel form with the paternal grandparents highlighted.",
@@ -3479,6 +3522,7 @@
         {
           "type": "document",
           "file": "images/records/family/ahnentafel-kohlmann-hermann-emil-pauline.jpg",
+          "thumb": "images/records/family/ahnentafel-kohlmann-hermann-emil-pauline.jpg",
           "caption": "Herbert Kohlmann's Ahnentafel, boxes 6 and 7: Hermann Emil Adler, born 21.1.1873 in Taubenheim, stone polisher, died 27.3.1931 in Taubenheim, and Pauline Auguste Lebelt, born 21.8.1872 in Taubenheim; married 13.4.1896 in Taubenheim.",
           "caption_de": "Ahnentafel von Herbert Kohlmann, Felder 6 und 7: Hermann Emil Adler, geb. 21.1.1873 in Taubenheim, Steinschleifer, gest. 27.3.1931 in Taubenheim, und Pauline Auguste Lebelt, geb. 21.8.1872 in Taubenheim; verh. 13.4.1896 in Taubenheim.",
           "alt": "Ahnentafel form with the maternal grandparents highlighted.",
@@ -3647,6 +3691,7 @@
         {
           "type": "document",
           "file": "images/records/family/ahnentafel-kohlmann-friedrich-august-amalie.jpg",
+          "thumb": "images/records/family/ahnentafel-kohlmann-friedrich-august-amalie.jpg",
           "caption": "Herbert Kohlmann's Ahnentafel, boxes 8 and 9: Friedrich August Kohlmann, born 18.2.1832, cloth worker, died 17.6.1892; Luise Amalie Paul, born 17.7.1834. The places were corrected on the form.",
           "caption_de": "Ahnentafel von Herbert Kohlmann, Felder 8 und 9: Friedrich August Kohlmann, geb. 18.2.1832, Zeugarbeiter, gest. 17.6.1892; Luise Amalie Paul, geb. 17.7.1834. Die Orte wurden auf dem Vordruck verbessert.",
           "alt": "Ahnentafel form with boxes 8 and 9 highlighted.",
@@ -3817,6 +3862,7 @@
         {
           "type": "document",
           "file": "images/records/family/ahnentafel-kohlmann-wilhelm-friederike-paul.jpg",
+          "thumb": "images/records/family/ahnentafel-kohlmann-wilhelm-friederike-paul.jpg",
           "caption": "Herbert Kohlmann's Ahnentafel, boxes 10 and 11: Johann Wilhelm Paul, born 13.10.1831 in Taubenheim, carpenter, died 20.1.1896 in Taubenheim; Friederike, born 13.8.1828 in Taubenheim, died 6.11.1906 in Taubenheim.",
           "caption_de": "Ahnentafel von Herbert Kohlmann, Felder 10 und 11: Johann Wilhelm Paul, geb. 13.10.1831 in Taubenheim, Zimmermann, gest. 20.1.1896 in Taubenheim; Friederike, geb. 13.8.1828 in Taubenheim, gest. 6.11.1906 in Taubenheim.",
           "alt": "Ahnentafel form with boxes 10 and 11 highlighted.",
@@ -3826,6 +3872,7 @@
         {
           "type": "document",
           "file": "images/records/family/descendants-kohlmann-wilhelm-paul-notes.jpg",
+          "thumb": "images/records/family/descendants-kohlmann-wilhelm-paul-notes.jpg",
           "caption": "Kohlmann descendant chart, top: Wilhelm Paul and Friderike Paul, with the handwritten notes on the roofing felt business in Taubenheim and on Pauline Paul, married Forster, Milwaukee, USA.",
           "caption_de": "Nachfahrentafel Kohlmann, oben: Wilhelm Paul und Friderike Paul, mit den handschriftlichen Notizen zum Dachpappengeschäft in Taubenheim und zu Pauline Paul, verh. Forster, Milwaukee, USA.",
           "alt": "Top of the typed descendant chart with handwritten notes highlighted.",
@@ -3983,6 +4030,7 @@
         {
           "type": "document",
           "file": "images/records/family/ahnentafel-kohlmann-friedrich-wilhelm-adler-eisold.jpg",
+          "thumb": "images/records/family/ahnentafel-kohlmann-friedrich-wilhelm-adler-eisold.jpg",
           "caption": "Herbert Kohlmann's Ahnentafel, boxes 12 and 13: Friedrich Wilhelm Adler, born 21.5.1848 in Taubenheim, stone polisher; Christiane Wilhelmine Eisold, dates not known.",
           "caption_de": "Ahnentafel von Herbert Kohlmann, Felder 12 und 13: Friedrich Wilhelm Adler, geb. 21.5.1848 in Taubenheim, Steinschleifer; Christiane Wilhelmine Eisold, Daten unbekannt.",
           "alt": "Ahnentafel form with boxes 12 and 13 highlighted.",
@@ -4132,6 +4180,7 @@
         {
           "type": "document",
           "file": "images/records/family/ahnentafel-kohlmann-lebelt-hermann.jpg",
+          "thumb": "images/records/family/ahnentafel-kohlmann-lebelt-hermann.jpg",
           "caption": "Herbert Kohlmann's Ahnentafel, boxes 14 and 15: Johann Gottlieb Lebelt, born 11.7.1838, stone polisher, died 1.11.1913 in Taubenheim; Wilhelmine Hermann, born 2.1.1846 in Taubenheim, died 1913 in Taubenheim.",
           "caption_de": "Ahnentafel von Herbert Kohlmann, Felder 14 und 15: Johann Gottlieb Lebelt, geb. 11.7.1838, Steinschleifer, gest. 1.11.1913 in Taubenheim; Wilhelmine Hermann, geb. 2.1.1846 in Taubenheim, gest. 1913 in Taubenheim.",
           "alt": "Ahnentafel form with boxes 14 and 15 highlighted.",
@@ -4534,6 +4583,7 @@
         {
           "type": "document",
           "file": "images/records/family/descendants-kohlmann-erich.jpg",
+          "thumb": "images/records/family/descendants-kohlmann-erich.jpg",
           "caption": "Kohlmann descendant chart: Erich Kohlmann, born 02.04.1920 in Taubenheim, died 14.02.1992, married Käthe; their son Konrad and his sons.",
           "caption_de": "Nachfahrentafel Kohlmann: Erich Kohlmann, geb. 02.04.1920 in Taubenheim, gest. 14.02.1992, verh. mit Käthe; ihr Sohn Konrad und seine Söhne.",
           "alt": "Descendant chart with Erich's branch highlighted.",
@@ -5930,6 +5980,7 @@
         {
           "type": "document",
           "file": "images/records/family/ahnentafel-2007-p2-just-tschuschke.jpg",
+          "thumb": "images/records/family/ahnentafel-2007-p2-just-tschuschke.jpg",
           "caption": "Ahnentafel of Elise Becker née Just, 18 January 2007, page 2: her parents, Gottlieb Heinrich Just, born 1 July 1850 in Thierbach, Vogtland, teacher and cantor, died 18 November 1902, and Amalie Emilie Minna née Tschuschke, born 8 January 1852 in Tschernitz, Oberlausitz, died 8 March 1932; married 29 April 1876 in Auerbach.",
           "caption_de": "Ahnentafel von Elise Becker geb. Just, 18. Januar 2007, Seite 2: ihre Eltern, Gottlieb Heinrich Just, geb. 1. Juli 1850 in Thierbach/Vogtland, Lehrer und Kantor, gest. 18. November 1902, und Amalie Emilie Minna geb. Tschuschke, geb. 8. Januar 1852 in Tschernitz/Oberlausitz, gest. 8. März 1932; verh. 29. April 1876 in Auerbach.",
           "alt": "Typed family chart page with the boxes of Elise's parents highlighted.",
@@ -6040,6 +6091,7 @@
         {
           "type": "document",
           "file": "images/records/family/ahnentafel-2007-p2-just-tschuschke.jpg",
+          "thumb": "images/records/family/ahnentafel-2007-p2-just-tschuschke.jpg",
           "caption": "Ahnentafel of Elise Becker née Just, 18 January 2007, page 2: her parents, Gottlieb Heinrich Just, born 1 July 1850 in Thierbach, Vogtland, teacher and cantor, died 18 November 1902, and Amalie Emilie Minna née Tschuschke, born 8 January 1852 in Tschernitz, Oberlausitz, died 8 March 1932; married 29 April 1876 in Auerbach.",
           "caption_de": "Ahnentafel von Elise Becker geb. Just, 18. Januar 2007, Seite 2: ihre Eltern, Gottlieb Heinrich Just, geb. 1. Juli 1850 in Thierbach/Vogtland, Lehrer und Kantor, gest. 18. November 1902, und Amalie Emilie Minna geb. Tschuschke, geb. 8. Januar 1852 in Tschernitz/Oberlausitz, gest. 8. März 1932; verh. 29. April 1876 in Auerbach.",
           "alt": "Typed family chart page with the boxes of Elise's parents highlighted.",
@@ -6128,6 +6180,7 @@
         {
           "type": "document",
           "file": "images/records/family/ahnentafel-2007-p2-just-kemnitz.jpg",
+          "thumb": "images/records/family/ahnentafel-2007-p2-just-kemnitz.jpg",
           "caption": "Ahnentafel of Elise Becker née Just, 2007, page 2: her Just grandparents, Gottlieb Heinrich Just, born 2 November 1814 in Thierbach, cottager and mason, died 16 September 1874 in Thierbach, and Eva Rosina née Kemnitz, born 21 January 1819 in Ranspach near Pausa, died 2 January 1888 in Thierbach; married in Wiesau near Thierbach.",
           "caption_de": "Ahnentafel von Elise Becker geb. Just, 2007, Seite 2: ihre Großeltern Just, Gottlieb Heinrich Just, geb. 2. November 1814 in Thierbach, Häusler und Maurer, gest. 16. September 1874 in Thierbach, und Eva Rosina geb. Kemnitz, geb. 21. Januar 1819 in Ranspach bei Pausa, gest. 2. Januar 1888 in Thierbach; verh. in Wiesau bei Thierbach.",
           "alt": "Typed family chart page with the Just grandparents highlighted.",
@@ -6213,6 +6266,7 @@
         {
           "type": "document",
           "file": "images/records/family/ahnentafel-2007-p2-just-kemnitz.jpg",
+          "thumb": "images/records/family/ahnentafel-2007-p2-just-kemnitz.jpg",
           "caption": "Ahnentafel of Elise Becker née Just, 2007, page 2: her Just grandparents, Gottlieb Heinrich Just, born 2 November 1814 in Thierbach, cottager and mason, died 16 September 1874 in Thierbach, and Eva Rosina née Kemnitz, born 21 January 1819 in Ranspach near Pausa, died 2 January 1888 in Thierbach; married in Wiesau near Thierbach.",
           "caption_de": "Ahnentafel von Elise Becker geb. Just, 2007, Seite 2: ihre Großeltern Just, Gottlieb Heinrich Just, geb. 2. November 1814 in Thierbach, Häusler und Maurer, gest. 16. September 1874 in Thierbach, und Eva Rosina geb. Kemnitz, geb. 21. Januar 1819 in Ranspach bei Pausa, gest. 2. Januar 1888 in Thierbach; verh. in Wiesau bei Thierbach.",
           "alt": "Typed family chart page with the Just grandparents highlighted.",
@@ -6298,6 +6352,7 @@
         {
           "type": "document",
           "file": "images/records/family/ahnentafel-2007-p2-tschuschke-maschke.jpg",
+          "thumb": "images/records/family/ahnentafel-2007-p2-tschuschke-maschke.jpg",
           "caption": "Ahnentafel of Elise Becker née Just, 2007, page 2: her Tschuschke grandparents, Adolf Huldreich Moritz Tschuschke, born 15 May 1813 in Herrnlausitz, brewery owner, died 23 July 1880 in Auerbach, and Amalie Ottilie née Maschke, born 6 June 1819 in Wiesau near Ranspach, died 23 December 1871 in Tschernitz; married in Wiesau.",
           "caption_de": "Ahnentafel von Elise Becker geb. Just, 2007, Seite 2: ihre Großeltern Tschuschke, Adolf Huldreich Moritz Tschuschke, geb. 15. Mai 1813 in Herrnlausitz, Brauereibesitzer, gest. 23. Juli 1880 in Auerbach, und Amalie Ottilie geb. Maschke, geb. 6. Juni 1819 in Wiesau bei Ranspach, gest. 23. Dezember 1871 in Tschernitz; verh. in Wiesau.",
           "alt": "Typed family chart page with the Tschuschke grandparents highlighted.",
@@ -6383,6 +6438,7 @@
         {
           "type": "document",
           "file": "images/records/family/ahnentafel-2007-p2-tschuschke-maschke.jpg",
+          "thumb": "images/records/family/ahnentafel-2007-p2-tschuschke-maschke.jpg",
           "caption": "Ahnentafel of Elise Becker née Just, 2007, page 2: her Tschuschke grandparents, Adolf Huldreich Moritz Tschuschke, born 15 May 1813 in Herrnlausitz, brewery owner, died 23 July 1880 in Auerbach, and Amalie Ottilie née Maschke, born 6 June 1819 in Wiesau near Ranspach, died 23 December 1871 in Tschernitz; married in Wiesau.",
           "caption_de": "Ahnentafel von Elise Becker geb. Just, 2007, Seite 2: ihre Großeltern Tschuschke, Adolf Huldreich Moritz Tschuschke, geb. 15. Mai 1813 in Herrnlausitz, Brauereibesitzer, gest. 23. Juli 1880 in Auerbach, und Amalie Ottilie geb. Maschke, geb. 6. Juni 1819 in Wiesau bei Ranspach, gest. 23. Dezember 1871 in Tschernitz; verh. in Wiesau.",
           "alt": "Typed family chart page with the Tschuschke grandparents highlighted.",
@@ -6475,6 +6531,7 @@
         {
           "type": "document",
           "file": "images/records/family/brigitte-notes-parents.jpg",
+          "thumb": "images/records/family/brigitte-notes-parents.jpg",
           "caption": "\"Daten von Brigitte\", Brigitte's handwritten notes, page 1: her father Ernst Max Woltmann, born 28.09.1888 in Mittweida, Saxony, died 03.12.60 in Döbeln; her mother Lina Liddy Woltmann née Salzmann, born 06.06.1896 in Kleinbauchlitz, Döbeln, died 28.09.1983 in Döbeln; married 9.08.1919 in the Nikolaikirche, Döbeln.",
           "caption_de": "\"Daten von Brigitte\", Brigittes handschriftliche Notizen, Seite 1: ihr Vater Ernst Max Woltmann, geb. 28.09.1888 in Mittweida/Sachsen, gest. 03.12.60 in Döbeln; ihre Mutter Lina Liddy Woltmann geb. Salzmann, geb. 06.06.1896 in Kleinbauchlitz/Döbeln, gest. 28.09.1983 in Döbeln; getraut am 9.08.1919 in der Nikolaikirche zu Döbeln.",
           "alt": "Handwritten page with the parents' entries highlighted.",
@@ -6550,6 +6607,7 @@
         {
           "type": "document",
           "file": "images/records/family/brigitte-notes-siblings.jpg",
+          "thumb": "images/records/family/brigitte-notes-siblings.jpg",
           "caption": "Brigitte's notes, page 1: her brother and sisters, Susanne Charlotte (born 13.12.1917 in Kleinbauchlitz), Liddi Johanna Ruth, married Weber (born 21.01.21 in Döbeln, died 1961 in Berlin, after the Wall was built), and Johannes Max, called Wolfgang (born 14.02.28 in Döbeln, died May 1989 in Koblenz).",
           "caption_de": "Brigittes Notizen, Seite 1: ihre Geschwister Susanne Charlotte (geb. 13.12.1917 in Kleinbauchlitz), Liddi Johanna Ruth verh. Weber (geb. 21.01.21 in Döbeln, gest. 1961 in Berlin, nach Bau der Mauer) und Johannes Max, genannt Wolfgang (geb. 14.02.28 in Döbeln, gest. Mai 1989 in Koblenz).",
           "alt": "Handwritten page with the siblings highlighted.",
@@ -6624,6 +6682,7 @@
         {
           "type": "document",
           "file": "images/records/family/brigitte-notes-siblings.jpg",
+          "thumb": "images/records/family/brigitte-notes-siblings.jpg",
           "caption": "Brigitte's notes, page 1: her brother and sisters, Susanne Charlotte (born 13.12.1917 in Kleinbauchlitz), Liddi Johanna Ruth, married Weber (born 21.01.21 in Döbeln, died 1961 in Berlin, after the Wall was built), and Johannes Max, called Wolfgang (born 14.02.28 in Döbeln, died May 1989 in Koblenz).",
           "caption_de": "Brigittes Notizen, Seite 1: ihre Geschwister Susanne Charlotte (geb. 13.12.1917 in Kleinbauchlitz), Liddi Johanna Ruth verh. Weber (geb. 21.01.21 in Döbeln, gest. 1961 in Berlin, nach Bau der Mauer) und Johannes Max, genannt Wolfgang (geb. 14.02.28 in Döbeln, gest. Mai 1989 in Koblenz).",
           "alt": "Handwritten page with the siblings highlighted.",
@@ -6690,6 +6749,7 @@
         {
           "type": "document",
           "file": "images/records/family/brigitte-notes-siblings.jpg",
+          "thumb": "images/records/family/brigitte-notes-siblings.jpg",
           "caption": "Brigitte's notes, page 1: her brother and sisters, Susanne Charlotte (born 13.12.1917 in Kleinbauchlitz), Liddi Johanna Ruth, married Weber (born 21.01.21 in Döbeln, died 1961 in Berlin, after the Wall was built), and Johannes Max, called Wolfgang (born 14.02.28 in Döbeln, died May 1989 in Koblenz).",
           "caption_de": "Brigittes Notizen, Seite 1: ihre Geschwister Susanne Charlotte (geb. 13.12.1917 in Kleinbauchlitz), Liddi Johanna Ruth verh. Weber (geb. 21.01.21 in Döbeln, gest. 1961 in Berlin, nach Bau der Mauer) und Johannes Max, genannt Wolfgang (geb. 14.02.28 in Döbeln, gest. Mai 1989 in Koblenz).",
           "alt": "Handwritten page with the siblings highlighted.",
@@ -6776,6 +6836,7 @@
         {
           "type": "document",
           "file": "images/records/family/brigitte-notes-salzmann-parents.jpg",
+          "thumb": "images/records/family/brigitte-notes-salzmann-parents.jpg",
           "caption": "Brigitte's notes, page 2, \"Eltern meiner Mutter\": Friedrich Paul Salzmann, born 11.10.1867, died 23.04.1933, Bauarbeiter (building labourer); Auguste Pauline Salzmann née Karig, born 26.09.1866, died 17.07.1936.",
           "caption_de": "Brigittes Notizen, Seite 2, \"Eltern meiner Mutter\": Friedrich Paul Salzmann, geb. 11.10.1867, gest. 23.04.1933, Bauarbeiter; Auguste Pauline Salzmann geb. Karig, geb. 26.09.1866, gest. 17.07.1936.",
           "alt": "Handwritten page with the Salzmann grandparents highlighted.",
@@ -6861,6 +6922,7 @@
         {
           "type": "document",
           "file": "images/records/family/brigitte-notes-salzmann-parents.jpg",
+          "thumb": "images/records/family/brigitte-notes-salzmann-parents.jpg",
           "caption": "Brigitte's notes, page 2, \"Eltern meiner Mutter\": Friedrich Paul Salzmann, born 11.10.1867, died 23.04.1933, Bauarbeiter (building labourer); Auguste Pauline Salzmann née Karig, born 26.09.1866, died 17.07.1936.",
           "caption_de": "Brigittes Notizen, Seite 2, \"Eltern meiner Mutter\": Friedrich Paul Salzmann, geb. 11.10.1867, gest. 23.04.1933, Bauarbeiter; Auguste Pauline Salzmann geb. Karig, geb. 26.09.1866, gest. 17.07.1936.",
           "alt": "Handwritten page with the Salzmann grandparents highlighted.",
@@ -6947,6 +7009,7 @@
         {
           "type": "document",
           "file": "images/records/family/brigitte-notes-woltmann-parents.jpg",
+          "thumb": "images/records/family/brigitte-notes-woltmann-parents.jpg",
           "caption": "Brigitte's notes, page 2, \"Eltern meines Vaters\": August Ernst Woltmann, Brauereivertreter (brewery agent) in Dresden, born 13.10.1863; Friederike Remmler, factory worker from Eisenach, born 8.01.1863.",
           "caption_de": "Brigittes Notizen, Seite 2, \"Eltern meines Vaters\": August Ernst Woltmann, Brauereivertreter in Dresden, geb. 13.10.1863; Friederike Remmler, Fabrikarbeiterin aus Eisenach, geb. 8.01.1863.",
           "alt": "Handwritten page with the Woltmann grandparents highlighted.",
@@ -7030,6 +7093,7 @@
         {
           "type": "document",
           "file": "images/records/family/brigitte-notes-woltmann-parents.jpg",
+          "thumb": "images/records/family/brigitte-notes-woltmann-parents.jpg",
           "caption": "Brigitte's notes, page 2, \"Eltern meines Vaters\": August Ernst Woltmann, Brauereivertreter (brewery agent) in Dresden, born 13.10.1863; Friederike Remmler, factory worker from Eisenach, born 8.01.1863.",
           "caption_de": "Brigittes Notizen, Seite 2, \"Eltern meines Vaters\": August Ernst Woltmann, Brauereivertreter in Dresden, geb. 13.10.1863; Friederike Remmler, Fabrikarbeiterin aus Eisenach, geb. 8.01.1863.",
           "alt": "Handwritten page with the Woltmann grandparents highlighted.",
