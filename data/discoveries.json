@@ -135,7 +135,11 @@
         "text": "Family testimony, 27 November 2026, given by the family",
         "text_de": "Familienaussage, 27. November 2026, von der Familie mitgeteilt"
       },
-      "headline_de": "Die Familie nannte ein weiteres Enkelkind von Herbert und Christa Kohlmann, einen Sohn eines ihrer beiden Söhne. Er steht im Stammbaum."
+      "headline_de": "Die Familie nannte ein weiteres Enkelkind von Herbert und Christa Kohlmann, einen Sohn eines ihrer beiden Söhne. Er steht im Stammbaum.",
+      "personIds": [
+        "alvin",
+        "christa"
+      ]
     },
     {
       "id": "alwin-death-zittau",
@@ -365,16 +369,16 @@
       "personIds": [
         "max-woltmann"
       ],
-      "confidence": "unverified",
+      "confidence": "probable",
       "image": "images/records/vl-01063-woltmann-max-mittweida-verwundet.jpg",
       "imageAlt": "Casualty list line for Sergeant Max Woltmann of Mittweida.",
-      "headline": "A Sergeant Max Woltmann of Mittweida, near Döbeln, was wounded in 1914. He may be the Döbeln tax official, but that is not proven.",
+      "headline": "A Sergeant Max Woltmann of Mittweida, near Döbeln, was wounded in 1914. Brigitte's father Max Woltmann was born in Mittweida in 1888, so this is probably him.",
       "source": {
         "text": "Verlustliste Sachsen Nr. 25, 9 October 1914 (des.genealogy.net)",
         "url": "https://des.genealogy.net/search/show/173237",
         "text_de": "Verlustliste Sachsen Nr. 25, 9 October 1914 (des.genealogy.net)"
       },
-      "headline_de": "Ein Max Woltmann aus Mittweida wird 1914 als verwundet gemeldet; ein möglicher Anhaltspunkt für Brigittes Familie."
+      "headline_de": "Ein Unteroffizier Max Woltmann aus Mittweida wird 1914 als verwundet gemeldet; Brigittes Vater Max Woltmann wurde 1888 in Mittweida geboren, also ist das wohl er."
     },
     {
       "id": "herbert-ahnentafel",
@@ -1314,6 +1318,97 @@
       },
       "image": "images/records/family/brigitte-notes-parents.jpg",
       "imageAlt": "Brigitte's parents in her notes, highlighted."
+    },
+    {
+      "id": "hist-d-545c187c58",
+      "found": "2026-11-28",
+      "findType": "connection",
+      "foundBy": "Stuart",
+      "personIds": [
+        "ernst-alwin",
+        "ernst-eifler-sr"
+      ],
+      "confidence": "confirmed",
+      "headline": "New evidence confirms Ernst Alwin Eifler as the son of Ernst Gustav Eifler.",
+      "headline_de": "Neue Belege bestätigen Ernst Alwin Eifler als Sohn von Ernst Gustav Eifler.",
+      "source": {
+        "text": "Sohland an der Spree, church book 1892, p. 426, Nr. 154 (baptism of Ernst Alwin Eifler)",
+        "text_de": "Kirchenbuch Sohland an der Spree 1892, S. 426, Nr. 154 (Taufe Ernst Alwin Eifler)"
+      }
+    },
+    {
+      "id": "hist-d-5cc012eef7",
+      "found": "2026-11-28",
+      "findType": "connection",
+      "foundBy": "Stuart",
+      "personIds": [
+        "ernst-eifler-sr",
+        "martha-eifler"
+      ],
+      "confidence": "confirmed",
+      "headline": "New evidence confirms Martha Maria Eifler as the daughter of Ernst Gustav Eifler.",
+      "headline_de": "Neue Belege bestätigen Martha Maria Eifler als Tochter von Ernst Gustav Eifler.",
+      "source": {
+        "text": "Sohland an der Spree, church book 1890, p. 383, Nr. 18 (baptism of Martha Maria Eifler)",
+        "text_de": "Kirchenbuch Sohland an der Spree 1890, S. 383, Nr. 18 (Taufe Martha Maria Eifler)"
+      }
+    },
+    {
+      "id": "hist-d-f7dbe82015",
+      "found": "2026-11-28",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "personIds": [
+        "ernst-alwin"
+      ],
+      "headline": "Added \"Ost und Süd\" (weekly of the Münchner Neueste Nachrichten), advertisements, September to December 1923 to the sources.",
+      "headline_de": "\"Ost und Süd\" (Wochenblatt der Münchner Neuesten Nachrichten), Anzeigen, September bis Dezember 1923, zu den Quellen hinzugefügt.",
+      "source": {
+        "text": "\"Ost und Süd\" (weekly of the Münchner Neueste Nachrichten), advertisements, September to December 1923",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper",
+        "text_de": "\"Ost und Süd\" (Wochenblatt der Münchner Neuesten Nachrichten), Anzeigen, September bis Dezember 1923"
+      }
+    },
+    {
+      "id": "hist-d-6f3d848dbb",
+      "found": "2026-11-28",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "personIds": [
+        "ernst-alwin"
+      ],
+      "placeIds": [
+        "sohland"
+      ],
+      "confidence": "confirmed",
+      "headline": "Found a church record for Ernst Alwin Eifler: Sohland an der Spree, church book 1892, p. 426, Nr. 154 (baptism of Ernst Alwin Eifler), which adds birth in Sohland an der Spree (7 October 1892).",
+      "headline_de": "Ein Kirchenbucheintrag für Ernst Alwin Eifler: Sohland an der Spree, Kirchenbuch 1892, S. 426, Nr. 154 (Taufe), mit seiner Geburt in Sohland an der Spree am 7. Oktober 1892.",
+      "source": {
+        "text": "Sohland an der Spree, church book 1892, p. 426, Nr. 154 (baptism of Ernst Alwin Eifler)",
+        "text_de": "Kirchenbuch Sohland an der Spree 1892, S. 426, Nr. 154 (Taufe Ernst Alwin Eifler)"
+      }
+    },
+    {
+      "id": "hist-d-08ff122994",
+      "found": "2026-11-28",
+      "findType": "correction",
+      "foundBy": "Stuart",
+      "personIds": [
+        "ernst-eifler-sr"
+      ],
+      "placeIds": [
+        "sohland"
+      ],
+      "confidence": "confirmed",
+      "headline": "Corrected Ernst Eifler (senior)'s dates as a landwirt (farmer) from unrecorded to unrecorded.",
+      "headline_de": "Die Daten von Ernst Eifler (senior) als Landwirt korrigiert.",
+      "source": {
+        "text": "Marriage register, Standesamt Dresden V, 1926 Nr. 352: Ernst Alwin Eifler and Gertrud Elise Becker",
+        "url": "https://www.ancestry.com/imageviewer/collections/9152/images/9152_6425_0532030-00708?pId=1523350944",
+        "text_de": "Heiratsregister, Standesamt Dresden V, 1926 Nr. 352: Ernst Alwin Eifler und Gertrud Elise Becker"
+      },
+      "image": "images/records/1926-dresden-marriage-352-eifler-becker.jpg",
+      "imageAlt": "The 1926 Dresden marriage entry of Alwin Eifler and Gertrud Becker, with the witness Ernst Eifler, Landwirt of Sohland."
     }
   ]
 }
