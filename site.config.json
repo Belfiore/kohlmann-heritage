@@ -33,15 +33,15 @@
     "home": "index.html",
     "tree": {
       "file": "tree-canvas.html",
-      "title": "Interactive Tree | Kohlmann",
+      "title": "Family Tree Canvas | Kohlmann",
       "description": "An interactive tree of the Kohlmann family. Thomas's family is on the left and Rita's family is on the right.",
-      "heading": "The Interactive Tree",
+      "heading": "Family Tree Canvas",
       "stylesheets": [
         "styles.css"
       ],
-      "title_de": "Interaktiver Stammbaum | Kohlmann",
+      "title_de": "Stammbaum-Leinwand | Kohlmann",
       "description_de": "Ein interaktiver Stammbaum der Familie Kohlmann. Thomas' Familie steht links und Ritas Familie rechts.",
-      "heading_de": "Der interaktive Stammbaum"
+      "heading_de": "Stammbaum-Leinwand"
     },
     "map": {
       "file": "map.html",
@@ -73,14 +73,12 @@
       "label_de": "Startseite"
     },
     {
-      "href": "family-tree.html",
-      "label": "Family Tree",
-      "label_de": "Stammbaum"
+      "comment": "Family Tree (family-tree.html) is hidden for now. The file stays in the repository; the engine does not publish it. Set tree.showClassic to true and restore this link to bring it back: <a href=\"family-tree.html\">Family Tree</a>"
     },
     {
       "href": "tree-canvas.html",
-      "label": "Interactive Tree",
-      "label_de": "Interaktiver Stammbaum"
+      "label": "Family Tree Canvas",
+      "label_de": "Stammbaum-Leinwand"
     },
     {
       "href": "map.html",
@@ -276,7 +274,7 @@
     "cardPhotos": "set",
     "coupleBlocks": "auto",
     "legendNote": "Rita was born in 1956, before her parents married. Brigitte's own notes say she married Klaus Werner on 2 March 1957.",
-    "noscript": "The <a href=\"family-tree.html\">list view of the family tree</a> works without it.",
+    "noscript": "The <a href=\"research.html\">research page</a> works without it.",
     "hiddenRegions": [
       "leads",
       "associates"
@@ -286,7 +284,7 @@
     "familyLabel_de": "Familie Kohlmann",
     "directLineLabel_de": "Valerias direkte Linie",
     "legendNote_de": "Rita wurde 1956 geboren, bevor ihre Eltern heirateten. Brigittes eigene Notizen sagen, sie habe Klaus Werner am 2. März 1957 geheiratet.",
-    "noscript_de": "Die <a href=\"family-tree.html\">Listenansicht des Stammbaums</a> funktioniert auch ohne JavaScript."
+    "noscript_de": "Die <a href=\"research.html\">Forschungsseite</a> funktioniert auch ohne JavaScript."
   },
   "stuart": {
     "pages": [
