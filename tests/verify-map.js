@@ -164,11 +164,12 @@ function serve() {
     check(!vp.nosv && !vp.nosvEl, 'a place with no Street View says nothing about it');
     check(vp.tn === 2, 'Then and Today stay on the place panel', String(vp.tn));
     check(vp.langs.length === 0, 'the navigation bar has no language switcher (engine 2.0: it is in Settings)', vp.langs.join(','));
-    await page.goto(base + 'settings.html', { waitUntil: 'load' });
-    await page.waitForSelector('#language');
-    const stg = await page.evaluate(() => [...document.querySelectorAll('#language .stg-opt')].map(e => e.textContent.trim()).join('|'));
+    const sp = await page.context().newPage();
+    await sp.goto(base + 'settings.html', { waitUntil: 'load' });
+    await sp.waitForSelector('#language');
+    const stg = await sp.evaluate(() => [...document.querySelectorAll('#language .stg-opt')].map(e => e.textContent.trim()).join('|'));
+    await sp.close();
     check(stg === 'English|Deutsch', 'Settings offers English and Deutsch', stg);
-    await page.goBack({ waitUntil: 'domcontentloaded' }).catch(() => {});
     const letter = page.locator('#panelBody .pn-src a.sp-link', { hasText: 'advertising letterhead' });
     check(await letter.count() === 1, 'a source with a picture is a title link');
     await letter.hover();
