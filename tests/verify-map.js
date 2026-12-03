@@ -158,12 +158,12 @@ function serve() {
         nosv: /No Street View/i.test(document.body.innerText),
         nosvEl: !!document.querySelector('.pn-nosv, .ec-nosv'),
         tn: document.querySelectorAll('#panel .pn-tn button').length,
-        langs: [...document.querySelectorAll('.lang-switch button')].map(b => b.textContent.trim())
+        gear: (document.querySelector('.main-nav a.nav-settings') || { getAttribute: () => '' }).getAttribute('href')
     }));
     check(vp.inKey && vp.label === 'Relationships to' && vp.first === 'No one' && vp.n > 10, 'the map key offers Relationships to, starting at No one', JSON.stringify(vp));
     check(!vp.nosv && !vp.nosvEl, 'a place with no Street View says nothing about it');
     check(vp.tn === 2, 'Then and Today stay on the place panel', String(vp.tn));
-    check(vp.langs.join(',') === 'EN,DE', 'the navigation bar offers English and German', vp.langs.join(','));
+    check(vp.gear === 'settings.html', 'the navigation bar has the Settings gear (English and German are chosen there)', vp.gear);
     const letter = page.locator('#panelBody .pn-src a.sp-link', { hasText: 'advertising letterhead' });
     check(await letter.count() === 1, 'a source with a picture is a title link');
     await letter.hover();
@@ -214,9 +214,13 @@ function serve() {
         cards: document.querySelectorAll('.tl-card').length,
         conf: document.querySelectorAll('.tl-conf').length,
         herbert: /Herbert Kohlmann/.test(document.body.innerText),
-        langs: [...document.querySelectorAll('.lang-switch button')].map(b => b.textContent.trim()).join(',')
+        gear: !!document.querySelector('.main-nav a.nav-settings[href="settings.html"]')
     }));
-    check(disc.cards > 0 && disc.conf === 0 && disc.herbert && disc.langs === 'EN,DE', 'Discoveries lists the finds, hides confidence labels, and offers English and German', JSON.stringify(disc));
+    check(disc.cards > 0 && disc.conf === 0 && disc.herbert && disc.gear, 'Discoveries lists the finds, hides confidence labels, and has the Settings gear', JSON.stringify(disc));
+    await page.goto(base + 'settings.html', { waitUntil: 'domcontentloaded' });
+    await page.waitForTimeout(300);
+    const langs = await page.evaluate(() => [...document.querySelectorAll('input[name="lang"]')].map(i => i.value).join(','));
+    check(langs === 'en,de', 'Settings offers English and German', langs);
     if (SHOTS) { await page.goto(base + 'map.html'); await page.waitForFunction(() => window.FM && FM.ready); await page.waitForTimeout(1500); await page.screenshot({ path: path.join(SHOTS, 'map-1440.png') }); }
     check(!errors.length, 'no page errors', errors.slice(0, 3).join(' | '));
     await browser.close(); srv.close();
