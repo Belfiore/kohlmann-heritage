@@ -163,7 +163,12 @@ function serve() {
     check(vp.inKey && vp.label === 'Relationships to' && vp.first === 'No one' && vp.n > 10, 'the map key offers Relationships to, starting at No one', JSON.stringify(vp));
     check(!vp.nosv && !vp.nosvEl, 'a place with no Street View says nothing about it');
     check(vp.tn === 2, 'Then and Today stay on the place panel', String(vp.tn));
-    check(vp.langs.join(',') === 'EN,DE', 'the navigation bar offers English and German', vp.langs.join(','));
+    check(vp.langs.length === 0, 'the navigation bar has no language switcher (engine 2.0: it is in Settings)', vp.langs.join(','));
+    await page.goto(base + 'settings.html', { waitUntil: 'load' });
+    await page.waitForSelector('#language');
+    const stg = await page.evaluate(() => [...document.querySelectorAll('#language .stg-opt')].map(e => e.textContent.trim()).join('|'));
+    check(stg === 'English|Deutsch', 'Settings offers English and Deutsch', stg);
+    await page.goBack({ waitUntil: 'domcontentloaded' }).catch(() => {});
     const letter = page.locator('#panelBody .pn-src a.sp-link', { hasText: 'advertising letterhead' });
     check(await letter.count() === 1, 'a source with a picture is a title link');
     await letter.hover();
@@ -216,7 +221,7 @@ function serve() {
         herbert: /Herbert Kohlmann/.test(document.body.innerText),
         langs: [...document.querySelectorAll('.lang-switch button')].map(b => b.textContent.trim()).join(',')
     }));
-    check(disc.cards > 0 && disc.conf === 0 && disc.herbert && disc.langs === 'EN,DE', 'Discoveries lists the finds, hides confidence labels, and offers English and German', JSON.stringify(disc));
+    check(disc.cards > 0 && disc.conf === 0 && disc.herbert && disc.langs === '', 'Discoveries lists the finds and hides confidence labels, with no switcher in the bar', JSON.stringify(disc));
     if (SHOTS) { await page.goto(base + 'map.html'); await page.waitForFunction(() => window.FM && FM.ready); await page.waitForTimeout(1500); await page.screenshot({ path: path.join(SHOTS, 'map-1440.png') }); }
     check(!errors.length, 'no page errors', errors.slice(0, 3).join(' | '));
     await browser.close(); srv.close();
