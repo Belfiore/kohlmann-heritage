@@ -88,12 +88,14 @@
     {
       "href": "escape-from-east-germany.html",
       "label": "The Escape",
-      "label_de": "Die Flucht"
+      "label_de": "Die Flucht",
+      "section": "stories"
     },
     {
       "href": "weickert-eifler.html",
       "label": "Weickert & Eifler",
-      "label_de": "Weickert & Eifler"
+      "label_de": "Weickert & Eifler",
+      "section": "stories"
     },
     {
       "href": "research.html",
@@ -501,5 +503,8 @@
       "note_de": "Nicht zur Familie"
     },
     "noscript_de": "Die Orte sind auch auf der Seite <a href=\"weickert-eifler.html\">Weickert &amp; Eifler</a> und auf der <a href=\"research.html\">Forschungsseite</a> beschrieben."
+  },
+  "media": {
+    "viewer": true
   }
 }
