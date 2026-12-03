@@ -87,11 +87,13 @@
     },
     {
       "href": "escape-from-east-germany.html",
+      "section": "stories",
       "label": "The Escape",
       "label_de": "Die Flucht"
     },
     {
       "href": "weickert-eifler.html",
+      "section": "stories",
       "label": "Weickert & Eifler",
       "label_de": "Weickert & Eifler"
     },
