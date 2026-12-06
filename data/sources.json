@@ -652,6 +652,15 @@
       "note": "Village and town centres for the places in the family documents. No API key. A town is drawn as a circle.",
       "title_de": "OpenStreetMap, über Nominatim, 1. Dezember 2026",
       "note_de": "Dorf- und Stadtmitten für die Orte in den Familienunterlagen. Kein API-Schlüssel. Eine Stadt wird als Kreis gezeichnet."
+    },
+    {
+      "id": "family-testimony-2026-12-05",
+      "title": "Family report from Sebastian Belfiore, 5 December 2026",
+      "type": "family testimony",
+      "date": "2026-12-05",
+      "note": "Brigitte Werner, Rita's mother, died in 2024. The year only was given. No death record has been seen.",
+      "title_de": "Familienaussage von Sebastian Belfiore, 5. Dezember 2026",
+      "note_de": "Brigitte Werner, Ritas Mutter, starb 2024. Es wurde nur das Jahr genannt. Ein Sterbeeintrag ist noch nicht gesehen worden."
     }
   ]
 }
