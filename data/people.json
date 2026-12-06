@@ -1419,10 +1419,20 @@
           "family-brigitte-notes"
         ]
       },
-      "death": null,
+      "death": {
+        "date": "2024",
+        "display": "2024",
+        "dateQualifier": "year",
+        "place": null,
+        "placeId": null,
+        "confidence": "family tradition",
+        "sourceIds": [
+          "family-testimony-2026-12-05"
+        ]
+      },
       "cardPlace": "Döbeln",
-      "summary": "Rita's mother, born Renate Brigitte Woltmann in Döbeln on 5 March 1933, the youngest child of Max and Lina Woltmann. She married Klaus Werner on 2 March 1957.",
-      "story": "Brigitte wrote down her family's dates herself, on two handwritten pages headed \"Daten von Brigitte\". Under \"Meine Daten\" she gives her full name as Renate Brigitte Woltmann, born on 5 March 1933 in Döbeln, and \"verh. mit Klaus Werner seit 02.03.57\": married to Klaus Werner since 2 March 1957.[^family-brigitte-notes] Rita was born in Döbeln in 1956 with her mother's surname, Woltmann, and took the name Werner after her parents married the next spring.[^family-testimony] Brigitte was the youngest of four children of the tax official Max Woltmann and Lina née Salzmann. Her sister Susanne was born in 1917, Ruth in 1921 and her brother Johannes, called Wolfgang, in 1928. Her notes also name all four of her grandparents.[^family-brigitte-notes] Mother of Rita, Heide and Annette.",
+      "summary": "Rita's mother, born Renate Brigitte Woltmann in Döbeln on 5 March 1933, the youngest child of Max and Lina Woltmann. She married Klaus Werner on 2 March 1957. She died in 2024.",
+      "story": "Brigitte wrote down her family's dates herself, on two handwritten pages headed \"Daten von Brigitte\". Under \"Meine Daten\" she gives her full name as Renate Brigitte Woltmann, born on 5 March 1933 in Döbeln, and \"verh. mit Klaus Werner seit 02.03.57\": married to Klaus Werner since 2 March 1957.[^family-brigitte-notes] Rita was born in Döbeln in 1956 with her mother's surname, Woltmann, and took the name Werner after her parents married the next spring.[^family-testimony] Brigitte was the youngest of four children of the tax official Max Woltmann and Lina née Salzmann. Her sister Susanne was born in 1917, Ruth in 1921 and her brother Johannes, called Wolfgang, in 1928. Her notes also name all four of her grandparents.[^family-brigitte-notes] She died in 2024.[^family-testimony-2026-12-05] Mother of Rita, Heide and Annette.",
       "residences": [],
       "occupations": [],
       "timeline": [],
@@ -1463,8 +1473,8 @@
       "relatedPages": [],
       "photo": null,
       "disambiguator_de": "geb. Woltmann, Mutter von Rita",
-      "summary_de": "Ritas Mutter, geboren als Renate Brigitte Woltmann am 5. März 1933 in Döbeln, das jüngste Kind von Max und Lina Woltmann. Am 2. März 1957 heiratete sie Klaus Werner.",
-      "story_de": "Brigitte hat die Daten ihrer Familie selbst aufgeschrieben, auf zwei handschriftlichen Seiten mit der Überschrift \"Daten von Brigitte\". Unter \"Meine Daten\" nennt sie ihren vollen Namen, Renate Brigitte Woltmann, geboren am 5. März 1933 in Döbeln, und \"verh. mit Klaus Werner seit 02.03.57\".[^family-brigitte-notes] Rita wurde 1956 in Döbeln mit dem Familiennamen ihrer Mutter, Woltmann, geboren und erhielt den Namen Werner, nachdem ihre Eltern im folgenden Frühjahr geheiratet hatten.[^family-testimony] Brigitte war das jüngste von vier Kindern des Steuerbeamten Max Woltmann und der Lina geb. Salzmann. Ihre Schwester Susanne wurde 1917 geboren, Ruth 1921 und ihr Bruder Johannes, genannt Wolfgang, 1928. Ihre Notizen nennen auch alle vier Großeltern.[^family-brigitte-notes] Mutter von Rita, Heide und Annette.",
+      "summary_de": "Ritas Mutter, geboren als Renate Brigitte Woltmann am 5. März 1933 in Döbeln, das jüngste Kind von Max und Lina Woltmann. Am 2. März 1957 heiratete sie Klaus Werner. Sie starb 2024.",
+      "story_de": "Brigitte hat die Daten ihrer Familie selbst aufgeschrieben, auf zwei handschriftlichen Seiten mit der Überschrift \"Daten von Brigitte\". Unter \"Meine Daten\" nennt sie ihren vollen Namen, Renate Brigitte Woltmann, geboren am 5. März 1933 in Döbeln, und \"verh. mit Klaus Werner seit 02.03.57\".[^family-brigitte-notes] Rita wurde 1956 in Döbeln mit dem Familiennamen ihrer Mutter, Woltmann, geboren und erhielt den Namen Werner, nachdem ihre Eltern im folgenden Frühjahr geheiratet hatten.[^family-testimony] Brigitte war das jüngste von vier Kindern des Steuerbeamten Max Woltmann und der Lina geb. Salzmann. Ihre Schwester Susanne wurde 1917 geboren, Ruth 1921 und ihr Bruder Johannes, genannt Wolfgang, 1928. Ihre Notizen nennen auch alle vier Großeltern.[^family-brigitte-notes] Sie starb 2024.[^family-testimony-2026-12-05] Mutter von Rita, Heide und Annette.",
       "knownAs": "Brigitte",
       "parentLinkConfidence": "family tradition"
     },

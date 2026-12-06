@@ -609,7 +609,28 @@
   {
    "id": "images-records-family-brigitte-notes-brigitte",
    "file": "images/records/family/brigitte-notes-brigitte.jpg",
-   "bakedHighlight": true
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Meine Daten: Renate Brigitte Woltmann, born 5 March 1933 in Döbeln, married to Klaus Werner since 2 March 1957",
+     "region": {
+      "type": "rect",
+      "x": 0.105,
+      "y": 0.848,
+      "w": 0.525,
+      "h": 0.134
+     },
+     "supports": {
+      "personId": "rita-mother",
+      "field": "birth"
+     },
+     "transcription": "Meine Daten: Renate, Brigitte Woltmann geb. 05.03.33 in Döbeln verh. mit Klaus Werner seit 02.03.57",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
   },
   {
    "id": "images-records-family-brigitte-notes-parents",

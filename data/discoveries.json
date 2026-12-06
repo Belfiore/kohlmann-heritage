@@ -1409,6 +1409,25 @@
       },
       "image": "images/records/1926-dresden-marriage-352-eifler-becker.jpg",
       "imageAlt": "The 1926 Dresden marriage entry of Alwin Eifler and Gertrud Becker, with the witness Ernst Eifler, Landwirt of Sohland."
+    },
+    {
+      "id": "brigitte-death-2024",
+      "covers": [
+        "source:family-testimony-2026-12-05"
+      ],
+      "found": "2026-12-05",
+      "findType": "person",
+      "foundBy": "Sebastian",
+      "confidence": "family tradition",
+      "headline": "The family said that Brigitte Werner, Rita's mother, died in 2024.",
+      "source": {
+        "text": "Family report from Sebastian Belfiore, 5 December 2026. The year only was given. No death record has been seen.",
+        "text_de": "Familienaussage von Sebastian Belfiore, 5. Dezember 2026. Es wurde nur das Jahr genannt. Ein Sterbeeintrag ist noch nicht gesehen worden."
+      },
+      "headline_de": "Die Familie sagte, dass Brigitte Werner, Ritas Mutter, 2024 gestorben ist.",
+      "personIds": [
+        "rita-mother"
+      ]
     }
   ]
 }
