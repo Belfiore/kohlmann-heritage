@@ -1,0 +1,1259 @@
+{
+ "assets": [
+  {
+   "id": "images-records-1903-dresden-adressbuch-becker-richard-hermann-ziegelstr2",
+   "file": "images/records/1903-dresden-adressbuch-becker-richard-hermann-ziegelstr2.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "The picture is already cropped to the one directory entry, so the whole picture is the evidence."
+  },
+  {
+   "id": "images-records-1954-bautzen-death-881-clara-elise-becker",
+   "file": "images/records/1954-bautzen-death-881-clara-elise-becker.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "Single-entry death register page: the whole form is the one entry the site cites."
+  },
+  {
+   "id": "images-records-family-ahnentafel-2007-p2-just-tschuschke",
+   "file": "images/records/family/ahnentafel-2007-p2-just-tschuschke.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Gottlieb Heinrich Just and Amalie Emilie Minna Tschuschke, the parents",
+     "region": {
+      "type": "rect",
+      "x": 0.1367,
+      "y": 0.2452,
+      "w": 0.6669,
+      "h": 0.2396
+     },
+     "supports": {
+      "personId": "heinrich-just",
+      "field": "birth"
+     },
+     "transcription": "Gottlieb Heinrich Just * 01. Juli 1850; Amalie Emilie Minna Just, geb. Tschuschke * 08. Januar 1852",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-photos-alwin-eifler-photo-1944",
+   "file": "images/photos/alwin-eifler-photo-1944.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "Portrait photograph, nothing to box."
+  },
+  {
+   "id": "images-records-family-lebenslauf-alwin-eifler-1947",
+   "file": "images/records/family/lebenslauf-alwin-eifler-1947.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "Signed typed life story: the whole text is the source, so no single passage is boxed."
+  },
+  {
+   "id": "images-records-family-stammbuch-eifler-heiratsschein-1926",
+   "file": "images/records/family/stammbuch-eifler-heiratsschein-1926.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Marriage register Nr. 352 of 1926",
+     "region": {
+      "type": "rect",
+      "x": 0.07,
+      "y": 0.075,
+      "w": 0.34,
+      "h": 0.055
+     },
+     "supports": {
+      "personId": "ernst-alwin",
+      "field": "marriage"
+     },
+     "transcription": "Heiratsregister Nr. 352 des Jahres 1926",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    },
+    {
+     "id": "h2",
+     "label": "The groom: Ernst Alwin Eifler, Fabrikant, born 7 October 1892 in Sohland",
+     "region": {
+      "type": "rect",
+      "x": 0.075,
+      "y": 0.185,
+      "w": 0.39,
+      "h": 0.19
+     },
+     "supports": {
+      "personId": "ernst-alwin",
+      "field": "birth"
+     },
+     "transcription": "Ernst Alwin Eifler Stand: Fabrikant geboren am 7ten Oktober 1892 in Sohland an der Spree",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    },
+    {
+     "id": "h3",
+     "label": "The bride: Gertrud Elise Becker, born 22 January 1905 in Dresden",
+     "region": {
+      "type": "rect",
+      "x": 0.075,
+      "y": 0.38,
+      "w": 0.39,
+      "h": 0.195
+     },
+     "supports": {
+      "personId": "gertrud-becker",
+      "field": "birth"
+     },
+     "transcription": "Gertrud Elise geborene Becker geboren am 22ten Januar 1905 in Dresden",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    },
+    {
+     "id": "h4",
+     "label": "The marriage, Dresden, 2 October 1926",
+     "region": {
+      "type": "rect",
+      "x": 0.075,
+      "y": 0.575,
+      "w": 0.39,
+      "h": 0.065
+     },
+     "supports": {
+      "personId": "ernst-alwin",
+      "field": "marriage"
+     },
+     "transcription": "Eheschließung am 2ten Oktober 1926 Dresden",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    },
+    {
+     "id": "h5",
+     "label": "The church wedding, 2 October 1926, Christuskirche, Dresden",
+     "region": {
+      "type": "rect",
+      "x": 0.545,
+      "y": 0.665,
+      "w": 0.41,
+      "h": 0.235
+     },
+     "supports": {
+      "personId": "ernst-alwin",
+      "field": "marriage"
+     },
+     "transcription": "Die Trauung fand statt am 2. Oktober 1926 in der Christuskirche zu Dresden",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-fragebogen-eifler-alwin",
+   "file": "images/records/family/fragebogen-eifler-alwin.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Ernst Alwin Eifler, his entry on the Fragebogen",
+     "region": {
+      "type": "rect",
+      "x": 0.0868,
+      "y": 0.1478,
+      "w": 0.8662,
+      "h": 0.3747
+     },
+     "supports": {
+      "personId": "ernst-alwin",
+      "field": "birth"
+     },
+     "transcription": "Ernst Alwin, 7.10.1892 in Sohland, Kaufmann, 2.10.1926 Dresden, 18.12.1968 Bautzen",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-vorfahren-thomas-eifler",
+   "file": "images/records/family/vorfahren-thomas-eifler.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Alwin Eifler, died about 1968, Polstermöbelfabrikant",
+     "region": {
+      "type": "rect",
+      "x": 0.455,
+      "y": 0.715,
+      "w": 0.2,
+      "h": 0.055
+     },
+     "supports": {
+      "personId": "ernst-alwin",
+      "field": "occupation"
+     },
+     "transcription": "Alwin Eifler gest.: ca. 1968 Polstermöbelfabrikant",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    },
+    {
+     "id": "h2",
+     "label": "Christa Elise Eifler, Polsterin",
+     "region": {
+      "type": "rect",
+      "x": 0.33,
+      "y": 0.755,
+      "w": 0.235,
+      "h": 0.065
+     },
+     "supports": {
+      "personId": "christa",
+      "field": "birth"
+     },
+     "transcription": "Christa Elise Eifler geb.: 25 November 1928 in Bautzen gest.: 21 Mai 2006 in Starnberg Polsterin",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-weickert-eifler-letterhead",
+   "file": "images/weickert-eifler-letterhead.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Firm name with Inh. Alwin Eifler (proprietor)",
+     "region": {
+      "type": "rect",
+      "x": 0.085,
+      "y": 0.065,
+      "w": 0.89,
+      "h": 0.13
+     },
+     "supports": {
+      "personId": "ernst-alwin",
+      "field": "occupation"
+     },
+     "transcription": "Stahldrahtmatratzen-Fabrik Weickert & Eifler Inh. Alwin Eifler",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    },
+    {
+     "id": "h2",
+     "label": "Address: Bautzen, Martin-Mutschmann-Straße 19",
+     "region": {
+      "type": "rect",
+      "x": 0.47,
+      "y": 0.215,
+      "w": 0.395,
+      "h": 0.065
+     },
+     "supports": {
+      "personId": "ernst-alwin",
+      "field": "residence"
+     },
+     "transcription": "Bautzen Martin-Mutschmann-Straße 19",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-weickert-eifler-rechnung-1943",
+   "file": "images/weickert-eifler-rechnung-1943.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Firm banner: Weickert & Eifler, Bautzen, Inhaber Alwin Eifler",
+     "region": {
+      "type": "rect",
+      "x": 0.222,
+      "y": 0.07,
+      "w": 0.487,
+      "h": 0.115
+     },
+     "supports": {
+      "personId": "ernst-alwin",
+      "field": "occupation"
+     },
+     "transcription": "Stahldrahtmatratzen-Fabrik WEICKERT & EIFLER, BAUTZEN Inhaber Alwin Eifler",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    },
+    {
+     "id": "h2",
+     "label": "The elephant logo of the firm",
+     "region": {
+      "type": "rect",
+      "x": 0.722,
+      "y": 0.205,
+      "w": 0.105,
+      "h": 0.125
+     },
+     "supports": {
+      "personId": "ernst-alwin",
+      "claim": "firm logo"
+     },
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    },
+    {
+     "id": "h3",
+     "label": "Reichs-Betriebs-Nr. stamp",
+     "region": {
+      "type": "rect",
+      "x": 0.722,
+      "y": 0.345,
+      "w": 0.13,
+      "h": 0.045
+     },
+     "supports": {
+      "personId": "ernst-alwin"
+     },
+     "transcription": "Reichs-Betriebs-Nr.",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    },
+    {
+     "id": "h4",
+     "label": "Gertrud Eifler's signed receipt, 28 April 1943",
+     "region": {
+      "type": "rect",
+      "x": 0.505,
+      "y": 0.705,
+      "w": 0.265,
+      "h": 0.14
+     },
+     "supports": {
+      "personId": "gertrud-becker"
+     },
+     "transcription": "Betrag dankend erhalten. Gertrud Eifler. d. 28.4.1943",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-alvin-yellow-pages",
+   "file": "images/alvin-yellow-pages.png",
+   "bakedHighlight": true
+  },
+  {
+   "id": "images-records-1928-bautzen-handelsregister-885-weickert-eifler",
+   "file": "images/records/1928-bautzen-handelsregister-885-weickert-eifler.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Nr. 885, Stahldrahtmatratzenfabrik Weickert & Eifler, Inhaber Alwin Eifler",
+     "region": {
+      "type": "rect",
+      "x": 0.1299,
+      "y": 0.5,
+      "w": 0.7411,
+      "h": 0.2048
+     },
+     "supports": {
+      "personId": "ernst-alwin",
+      "field": "occupation"
+     },
+     "transcription": "885 Stahldrahtmatratzenfabrik Weickert & Eifler. Inhaber: Alwin Eifler.",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-1938-bautzen-house-owner-mms19-eifler",
+   "file": "images/records/1938-bautzen-house-owner-mms19-eifler.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Martin-Mutschmann-Straße 19, owner Eifler, Alwin, Fabrikant",
+     "region": {
+      "type": "rect",
+      "x": 0.1344,
+      "y": 0.5413,
+      "w": 0.7322,
+      "h": 0.1391
+     },
+     "supports": {
+      "personId": "ernst-alwin",
+      "field": "residence"
+     },
+     "transcription": "19 Eifler, Alwin, Fabrikant",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-1926-dresden-marriage-352-eifler-becker",
+   "file": "images/records/1926-dresden-marriage-352-eifler-becker.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "Single-entry marriage register page (Nr. 352): the whole page is the one entry the site cites."
+  },
+  {
+   "id": "images-records-1926-dresden-marriage-352-margin-death-1968",
+   "file": "images/records/1926-dresden-marriage-352-margin-death-1968.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "The picture is already cropped to the margin note the site cites, so the whole picture is the evidence."
+  },
+  {
+   "id": "images-records-1922-12-15-bautzener-nachrichten-hr885-weickert-eifler",
+   "file": "images/records/1922-12-15-bautzener-nachrichten-hr885-weickert-eifler.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Commercial register entry, Blatt 885: the firm Weickert & Eifler, partners Bruno Weickert and Alwin Eifler, founded 11 October 1922",
+     "region": {
+      "type": "rect",
+      "x": 0.03,
+      "y": 0.2,
+      "w": 0.94,
+      "h": 0.585
+     },
+     "supports": {
+      "personId": "ernst-alwin",
+      "field": "occupation"
+     },
+     "transcription": "Auf Blatt 885 die Firma Stahldrahtmatratzenfabrik Weickert & Eifler in Bautzen ... Gesellschafter sind der Sattlermeister Bruno Weickert und der Kaufmann Alwin Eifler ... errichtet worden 11. Oktbr. 1922",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-1923-01-26-bautzener-nachrichten-hr885-weickert-ausgeschieden",
+   "file": "images/records/1923-01-26-bautzener-nachrichten-hr885-weickert-ausgeschieden.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Commercial register entry, Blatt 885: Bruno Weickert has left, Alwin Eifler carries on alone",
+     "region": {
+      "type": "rect",
+      "x": 0.03,
+      "y": 0.19,
+      "w": 0.94,
+      "h": 0.58
+     },
+     "supports": {
+      "personId": "ernst-alwin",
+      "field": "occupation"
+     },
+     "transcription": "Auf Blatt 885 ... Weickert & Eifler ... Der Sattlermeister Bruno Weickert ist ausgeschieden. Der Kaufmann Alwin Eifler in Bautzen führt das Handelsgeschäft unter der bisherigen Firma allein fort.",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-1973-bautzen-death-1052-gertrud-elise-eifler",
+   "file": "images/records/1973-bautzen-death-1052-gertrud-elise-eifler.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "Single-entry death register page: the whole form is the one entry the site cites."
+  },
+  {
+   "id": "images-records-1905-dresden-birth-165-gertrud-elise-becker",
+   "file": "images/records/1905-dresden-birth-165-gertrud-elise-becker.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "Single-entry birth register page (Nr. 165): the whole page is the one entry the site cites."
+  },
+  {
+   "id": "images-records-family-fragebogen-eifler-gertrud",
+   "file": "images/records/family/fragebogen-eifler-gertrud.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Gertrud Elise nee Becker, her entry on the Fragebogen",
+     "region": {
+      "type": "rect",
+      "x": 0.0868,
+      "y": 0.5278,
+      "w": 0.8163,
+      "h": 0.2944
+     },
+     "supports": {
+      "personId": "gertrud-becker",
+      "field": "birth"
+     },
+     "transcription": "Gertrud Elise geb. Becker, 22.1.1905 Dresden, 11.12.1973 Bautzen",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-ahnentafel-kohlmann-herbert",
+   "file": "images/records/family/ahnentafel-kohlmann-herbert.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Herbert Walter Kohlmann, box 1",
+     "region": {
+      "type": "rect",
+      "x": 0.2368,
+      "y": 0.0452,
+      "w": 0.5167,
+      "h": 0.1299
+     },
+     "supports": {
+      "personId": "alvin",
+      "field": "birth"
+     },
+     "transcription": "Kohlmann, Herbert Walter, * am 25.10.1924 in Taubenheim",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-vorfahren-thomas-herbert",
+   "file": "images/records/family/vorfahren-thomas-herbert.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Herbert Walter Kohlmann, born 25 October 1924 in Taubenheim, married 24 July 1952",
+     "region": {
+      "type": "rect",
+      "x": 0.3369,
+      "y": 0.4125,
+      "w": 0.2362,
+      "h": 0.0699
+     },
+     "supports": {
+      "personId": "alvin",
+      "field": "birth"
+     },
+     "transcription": "Herbert Walter Kohlmann geb.: 25 Oktober 1924 in Taubenheim verh.: 24 Juli 1952 in Oybin Schlossermeister",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-descendants-kohlmann-herbert-children",
+   "file": "images/records/family/descendants-kohlmann-herbert-children.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Herbert Kohlmann's line on the descendant chart",
+     "region": {
+      "type": "rect",
+      "x": 0.5465,
+      "y": 0.3553,
+      "w": 0.157,
+      "h": 0.0995
+     },
+     "supports": {
+      "personId": "alvin",
+      "field": "birth"
+     },
+     "transcription": "Herbert Kohlmann 25.10.1924",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-stammbuch-eifler-christa-1928",
+   "file": "images/records/family/stammbuch-eifler-christa-1928.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "Single birth certificate: the whole certificate is the record, so no part of the page is singled out."
+  },
+  {
+   "id": "images-records-family-stammbuch-eifler-sigrid-1927",
+   "file": "images/records/family/stammbuch-eifler-sigrid-1927.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "Single birth certificate: the whole certificate is the record, so no part of the page is singled out."
+  },
+  {
+   "id": "images-records-family-brigitte-notes-brigitte",
+   "file": "images/records/family/brigitte-notes-brigitte.jpg",
+   "bakedHighlight": true
+  },
+  {
+   "id": "images-records-family-brigitte-notes-parents",
+   "file": "images/records/family/brigitte-notes-parents.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Brigitte's parents, Ernst Max Woltmann and Lina Liddy nee Salzmann",
+     "region": {
+      "type": "rect",
+      "x": 0.097,
+      "y": 0.128,
+      "w": 0.903,
+      "h": 0.228
+     },
+     "supports": {
+      "personId": "max-woltmann",
+      "field": "birth"
+     },
+     "transcription": "Ernst Max Woltmann geb. 28.09.1888 in Mittweida; Lina Liddy Woltmann geb. Salzmann am 06.06.1896; getraut am 9.08.1919",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-brigitte-notes-siblings",
+   "file": "images/records/family/brigitte-notes-siblings.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Susanne Charlotte Woltmann, born 13.12.1917 in Kleinbauchlitz",
+     "region": {
+      "type": "rect",
+      "x": 0.0966,
+      "y": 0.3877,
+      "w": 0.6267,
+      "h": 0.1396
+     },
+     "supports": {
+      "personId": "susanne-woltmann",
+      "field": "birth"
+     },
+     "transcription": "Susanne Charlotte Woltmann geb. 13.12.1917",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    },
+    {
+     "id": "h2",
+     "label": "Liddi Johanna Ruth Woltmann, born 21.01.21 in Döbeln, died 1961 in Berlin",
+     "region": {
+      "type": "rect",
+      "x": 0.1,
+      "y": 0.595,
+      "w": 0.6,
+      "h": 0.115
+     },
+     "supports": {
+      "personId": "ruth-woltmann",
+      "field": "birth"
+     },
+     "transcription": "Liddi Johanna Ruth Woltmann geb. 21.01.21 gest. 1961 in Berlin",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    },
+    {
+     "id": "h3",
+     "label": "Johannes Max Woltmann, called Wolfgang, born 14.02.28 in Döbeln",
+     "region": {
+      "type": "rect",
+      "x": 0.06,
+      "y": 0.71,
+      "w": 0.5,
+      "h": 0.13
+     },
+     "supports": {
+      "personId": "johannes-woltmann",
+      "field": "birth"
+     },
+     "transcription": "Johannes Max Woltmann geb. 14.02.28 gest. Mai 1989 in Koblenz",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-1925-doebeln-woltmann-max-kleinbauchlitzer-20",
+   "file": "images/records/1925-doebeln-woltmann-max-kleinbauchlitzer-20.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Woltmann Max, Steuerassist., Kleinbauchlitzer Straße 20",
+     "region": {
+      "type": "rect",
+      "x": 0.058,
+      "y": 0.4266,
+      "w": 0.7509,
+      "h": 0.1508
+     },
+     "supports": {
+      "personId": "max-woltmann",
+      "field": "residence"
+     },
+     "transcription": "Woltmann Max, Steuerassist., Kleinbauchlitzer Straße 20",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-1939-doebeln-grimmaische-20-woltmann-max",
+   "file": "images/records/1939-doebeln-grimmaische-20-woltmann-max.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Woltmann Max, Steuersekretär, in the house list for Grimmaische Straße 20",
+     "region": {
+      "type": "rect",
+      "x": 0.2576,
+      "y": 0.4337,
+      "w": 0.4859,
+      "h": 0.1344
+     },
+     "supports": {
+      "personId": "max-woltmann",
+      "field": "residence"
+     },
+     "transcription": "Woltmann Max, Steuersekretär",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-1939-doebeln-grimmaische-formerly-kleinbauchlitzer",
+   "file": "images/records/1939-doebeln-grimmaische-formerly-kleinbauchlitzer.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Grimmaische Straße, formerly Kleinbauchlitzer Straße",
+     "region": {
+      "type": "rect",
+      "x": 0.1729,
+      "y": 0.3382,
+      "w": 0.6556,
+      "h": 0.3265
+     },
+     "supports": {
+      "personId": "max-woltmann",
+      "field": "residence"
+     },
+     "transcription": "Grimmaische Straße, vorher Kleinbauchlitzer Straße",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-1956-bautzen-death-register-225-max-bruno-weickert",
+   "file": "images/records/1956-bautzen-death-register-225-max-bruno-weickert.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "Single-entry death register page: the whole form is the one entry the site cites."
+  },
+  {
+   "id": "images-records-1920-04-23-bautzener-nachrichten-meisterpruefung-bruno-weickert",
+   "file": "images/records/1920-04-23-bautzener-nachrichten-meisterpruefung-bruno-weickert.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Notice of the master saddler examination of 21 April 1920, with Bruno Weickert among the five who passed",
+     "region": {
+      "type": "rect",
+      "x": 0.0322,
+      "y": 0.0662,
+      "w": 0.9367,
+      "h": 0.6256
+     },
+     "supports": {
+      "personId": "bruno-weickert",
+      "field": "occupation"
+     },
+     "transcription": "Meisterprüfung im Sattlerhandwerk. Am 21. April legten ... Bruno Weickert ...",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-stammbaum-max-martha-eifler",
+   "file": "images/records/family/stammbaum-max-martha-eifler.jpg",
+   "highlightsNeeded": false,
+   "highlightNote": "The picture is already cropped to the one block the site cites, so the whole picture is the evidence."
+  },
+  {
+   "id": "images-records-family-lehmann-letter-2019-martha",
+   "file": "images/records/family/lehmann-letter-2019-martha.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Martha (Alwins Schwester) and her three children with Paul Lehmann",
+     "region": {
+      "type": "rect",
+      "x": 0.0272,
+      "y": 0.0387,
+      "w": 0.798,
+      "h": 0.3267
+     },
+     "supports": {
+      "personId": "martha-eifler",
+      "field": "children"
+     },
+     "transcription": "Martha (Alwins Schwester) hatte drei Kinder mit meinem Großvater Paul Lehmann: Fritz (mein Vater), Gretel (Wien) und Hans (Binnewitz)",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-ahnentafel-kohlmann-karl-paul",
+   "file": "images/records/family/ahnentafel-kohlmann-karl-paul.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Karl Paul Kohlmann, box 2 (father)",
+     "region": {
+      "type": "rect",
+      "x": 0.0916,
+      "y": 0.1801,
+      "w": 0.432,
+      "h": 0.1497
+     },
+     "supports": {
+      "personId": "karl-paul-kohlmann",
+      "field": "birth"
+     },
+     "transcription": "Karl Paul Kohlmann, * am 11.12.1893 in Taubenheim",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-vorfahren-thomas-karl-emma",
+   "file": "images/records/family/vorfahren-thomas-karl-emma.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Karl Paul Kohlmann, died 5 April 1969 in Bautzen",
+     "region": {
+      "type": "rect",
+      "x": 0.4667,
+      "y": 0.3278,
+      "w": 0.2468,
+      "h": 0.0847
+     },
+     "supports": {
+      "personId": "karl-paul-kohlmann",
+      "field": "death"
+     },
+     "transcription": "Karl Paul Kohlmann geb.: 11 Dezember 1893 in Taubenheim gest.: 5 April 1969 in Bautzen Weber",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    },
+    {
+     "id": "h2",
+     "label": "Emma Marta Adler, died 1974 in Bautzen",
+     "region": {
+      "type": "rect",
+      "x": 0.457,
+      "y": 0.5375,
+      "w": 0.2565,
+      "h": 0.0648
+     },
+     "supports": {
+      "personId": "emma-adler",
+      "field": "death"
+     },
+     "transcription": "Emma Marta Adler geb.: 31 Oktober 1896 in Taubenheim gest.: 1974 in Bautzen",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-ahnentafel-kohlmann-emma-adler",
+   "file": "images/records/family/ahnentafel-kohlmann-emma-adler.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Emma Martha Adler, box 3 (mother)",
+     "region": {
+      "type": "rect",
+      "x": 0.5167,
+      "y": 0.1801,
+      "w": 0.4666,
+      "h": 0.1497
+     },
+     "supports": {
+      "personId": "emma-adler",
+      "field": "birth"
+     },
+     "transcription": "Emma Martha Adler, * am 31.10.1896 in Taubenheim",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-ahnentafel-kohlmann-ernst-hermann-auguste",
+   "file": "images/records/family/ahnentafel-kohlmann-ernst-hermann-auguste.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Ernst Hermann Kohlmann and Auguste Paul, boxes 4 and 5",
+     "region": {
+      "type": "rect",
+      "x": 0.0916,
+      "y": 0.3199,
+      "w": 0.432,
+      "h": 0.2549
+     },
+     "supports": {
+      "personId": "ernst-hermann-kohlmann",
+      "field": "birth"
+     },
+     "transcription": "Ernst Hermann Kohlmann * 6.8.1857 in Kirschau; Auguste Paul * 6.3.1857 in Taubenheim",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-ahnentafel-kohlmann-hermann-emil-pauline",
+   "file": "images/records/family/ahnentafel-kohlmann-hermann-emil-pauline.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Hermann Emil Adler and Pauline Auguste Lebelt, boxes 6 and 7",
+     "region": {
+      "type": "rect",
+      "x": 0.5167,
+      "y": 0.3199,
+      "w": 0.4666,
+      "h": 0.2549
+     },
+     "supports": {
+      "personId": "hermann-emil-adler",
+      "field": "birth"
+     },
+     "transcription": "Hermann Emil Adler * 21.1.1873; Pauline Auguste Lebelt * 21.8.1872",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-ahnentafel-kohlmann-friedrich-august-amalie",
+   "file": "images/records/family/ahnentafel-kohlmann-friedrich-august-amalie.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Friedrich August Kohlmann and Luise Amalie Paul, boxes 8 and 9",
+     "region": {
+      "type": "rect",
+      "x": 0.1014,
+      "y": 0.565,
+      "w": 0.2224,
+      "h": 0.3602
+     },
+     "supports": {
+      "personId": "friedrich-august-kohlmann",
+      "field": "birth"
+     },
+     "transcription": "Friedrich August Kohlmann * 18.2.1832; Luise Amalie Paul * 17.7.1834",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-ahnentafel-kohlmann-wilhelm-friederike-paul",
+   "file": "images/records/family/ahnentafel-kohlmann-wilhelm-friederike-paul.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Johann Wilhelm Paul and Friederike, boxes 10 and 11",
+     "region": {
+      "type": "rect",
+      "x": 0.3168,
+      "y": 0.565,
+      "w": 0.2264,
+      "h": 0.3602
+     },
+     "supports": {
+      "personId": "wilhelm-paul",
+      "field": "birth"
+     },
+     "transcription": "Johann Wilhelm Paul * 13.10.1831; Friederike * 13.8.1828",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-descendants-kohlmann-wilhelm-paul-notes",
+   "file": "images/records/family/descendants-kohlmann-wilhelm-paul-notes.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Handwritten note: Pauline Paul, married Forster, Milwaukee, USA",
+     "region": {
+      "type": "rect",
+      "x": 0.4663,
+      "y": 0.1447,
+      "w": 0.4174,
+      "h": 0.0654
+     },
+     "supports": {
+      "personId": "pauline-forster",
+      "field": "marriage"
+     },
+     "transcription": "Pauline geb. Paul verh. Forster USA Milwaukee",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-ahnentafel-kohlmann-friedrich-wilhelm-adler-eisold",
+   "file": "images/records/family/ahnentafel-kohlmann-friedrich-wilhelm-adler-eisold.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Friedrich Wilhelm Adler and Christiane Wilhelmine Eisold, boxes 12 and 13",
+     "region": {
+      "type": "rect",
+      "x": 0.5363,
+      "y": 0.565,
+      "w": 0.2172,
+      "h": 0.3602
+     },
+     "supports": {
+      "personId": "friedrich-wilhelm-adler",
+      "field": "birth"
+     },
+     "transcription": "Friedrich Wilhelm Adler * 21.5.1848",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-ahnentafel-kohlmann-lebelt-hermann",
+   "file": "images/records/family/ahnentafel-kohlmann-lebelt-hermann.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Johann Gottlieb Lebelt and Wilhelmine Hermann, boxes 14 and 15",
+     "region": {
+      "type": "rect",
+      "x": 0.7465,
+      "y": 0.565,
+      "w": 0.2368,
+      "h": 0.3602
+     },
+     "supports": {
+      "personId": "johann-gottlieb-lebelt",
+      "field": "birth"
+     },
+     "transcription": "Johann Gottlieb Lebelt * 11.7.1838; Wilhelmine Hermann * 2.1.1846",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-descendants-kohlmann-erich",
+   "file": "images/records/family/descendants-kohlmann-erich.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Erich Kohlmann's line on the descendant chart",
+     "region": {
+      "type": "rect",
+      "x": 0.0366,
+      "y": 0.3553,
+      "w": 0.2169,
+      "h": 0.0995
+     },
+     "supports": {
+      "personId": "erich-kohlmann",
+      "field": "birth"
+     },
+     "transcription": "Erich Kohlmann 02.04.1920 in Taubenheim, 14.02.1992",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-ahnentafel-2007-p2-just-kemnitz",
+   "file": "images/records/family/ahnentafel-2007-p2-just-kemnitz.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Gottlieb Heinrich Just and Eva Rosina Kemnitz, the Just grandparents",
+     "region": {
+      "type": "rect",
+      "x": 0.0569,
+      "y": 0.5255,
+      "w": 0.4062,
+      "h": 0.2094
+     },
+     "supports": {
+      "personId": "gottlieb-just",
+      "field": "birth"
+     },
+     "transcription": "Gottlieb Heinrich Just * 02. November 1814; Eva Rosina Just, geb. Kemnitz * 21. Januar 1819",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-ahnentafel-2007-p2-tschuschke-maschke",
+   "file": "images/records/family/ahnentafel-2007-p2-tschuschke-maschke.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Adolf Huldreich Moritz Tschuschke and Amalie Ottilie Maschke, the Tschuschke grandparents",
+     "region": {
+      "type": "rect",
+      "x": 0.4766,
+      "y": 0.5255,
+      "w": 0.4665,
+      "h": 0.2795
+     },
+     "supports": {
+      "personId": "moritz-tschuschke",
+      "field": "birth"
+     },
+     "transcription": "Adolf Huldreich Moritz Tschuschke * 15. Mai 1813; Amalie Ottilie Tschuschke, geb. Maschke * 06. Juni 1819",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-brigitte-notes-salzmann-parents",
+   "file": "images/records/family/brigitte-notes-salzmann-parents.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Friedrich Paul Salzmann and Auguste Pauline nee Karig, the parents of her mother",
+     "region": {
+      "type": "rect",
+      "x": 0.1364,
+      "y": 0.1279,
+      "w": 0.6871,
+      "h": 0.2647
+     },
+     "supports": {
+      "personId": "paul-salzmann",
+      "field": "birth"
+     },
+     "transcription": "Friedrich Paul Salzmann geb. 11.10.1867; Auguste Pauline Salzmann geb. Karig 26.09.1866",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  },
+  {
+   "id": "images-records-family-brigitte-notes-woltmann-parents",
+   "file": "images/records/family/brigitte-notes-woltmann-parents.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "August Ernst Woltmann and Friederike Remmler, the parents of her father",
+     "region": {
+      "type": "rect",
+      "x": 0.1364,
+      "y": 0.4078,
+      "w": 0.6672,
+      "h": 0.2546
+     },
+     "supports": {
+      "personId": "august-woltmann",
+      "field": "birth"
+     },
+     "transcription": "August Ernst Woltmann geb. 13.10.1863; Friederike Remmler geb. 8.01.1863",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart, checked by eye against the scan",
+     "method": "box placed on the scan and read against the page; owner reviews in the pull request"
+    }
+   ]
+  }
+ ]
+}
