@@ -312,6 +312,7 @@
     ]
   },
   "map": {
+    "followBar": true,
     "home": {
       "name": "Saxony",
       "bounds": [
