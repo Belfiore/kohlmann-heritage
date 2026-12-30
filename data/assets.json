@@ -1276,5 +1276,21 @@
     }
    ]
   }
- ]
+ ],
+ "thumbs": {
+  "images/alvin-yellow-pages.png": "images/thumbs/alvin-yellow-pages.jpg",
+  "images/records/1938-bautzen-p14-eifler-alwin.jpg": "images/records/thumbs/1938-bautzen-p14-eifler-alwin.jpg",
+  "images/records/family/ahnentafel-2007-p2-just-tschuschke.jpg": "images/records/family/thumbs/ahnentafel-2007-p2-just-tschuschke.jpg",
+  "images/records/family/ahnentafel-kohlmann-herbert.jpg": "images/records/family/thumbs/ahnentafel-kohlmann-herbert.jpg",
+  "images/records/family/brigitte-notes-parents.jpg": "images/records/family/thumbs/brigitte-notes-parents.jpg",
+  "images/records/family/brigitte-notes-salzmann-parents.jpg": "images/records/family/thumbs/brigitte-notes-salzmann-parents.jpg",
+  "images/records/family/descendants-kohlmann-herbert-children.jpg": "images/records/family/thumbs/descendants-kohlmann-herbert-children.jpg",
+  "images/records/family/fragebogen-eifler-alwin.jpg": "images/records/family/thumbs/fragebogen-eifler-alwin.jpg",
+  "images/records/family/lebenslauf-alwin-eifler-1947.jpg": "images/records/family/thumbs/lebenslauf-alwin-eifler-1947.jpg",
+  "images/records/family/stammbuch-eifler-christa-1928.jpg": "images/records/family/thumbs/stammbuch-eifler-christa-1928.jpg",
+  "images/records/family/stammbuch-eifler-heiratsschein-1926.jpg": "images/records/family/thumbs/stammbuch-eifler-heiratsschein-1926.jpg",
+  "images/records/family/vorfahren-thomas-eifler.jpg": "images/records/family/thumbs/vorfahren-thomas-eifler.jpg",
+  "images/weickert-eifler-letterhead.jpg": "images/thumbs/weickert-eifler-letterhead.jpg",
+  "images/weickert-eifler-rechnung-1943.jpg": "images/thumbs/weickert-eifler-rechnung-1943.jpg"
+ }
 }

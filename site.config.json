@@ -55,6 +55,18 @@
       "description_de": "Eine interaktive Karte der Orte, an denen die Familien Kohlmann, Eifler, Becker und Werner geboren wurden, lebten, heirateten, arbeiteten, starben und begraben wurden, mit einer Zeitachse zum Abspielen.",
       "heading_de": "Die Familienkarte"
     },
+    "photos": {
+      "title": "Photos | Kohlmann",
+      "heading": "Photos",
+      "title_de": "Fotos | Kohlmann",
+      "heading_de": "Fotos",
+      "description": "Every photograph, document and newspaper cutting of the Kohlmann family on this site, by decade, with a search.",
+      "description_de": "Alle Fotos, Dokumente und Zeitungsausschnitte der Familie Kohlmann auf dieser Website, nach Jahrzehnten geordnet, mit Suche.",
+      "exclude": ["images/home/*"],
+      "same": [
+        ["images/records/family/brigitte-notes-parents.jpg", "images/records/family/brigitte-notes-brigitte.jpg"]
+      ]
+    },
     "ask": {
       "file": "ask.html",
       "title": "Ask Stuart | Kohlmann",
@@ -84,6 +96,11 @@
       "href": "map.html",
       "label": "Map",
       "label_de": "Karte"
+    },
+    {
+      "href": "photos.html",
+      "label": "Photos",
+      "label_de": "Fotos"
     },
     {
       "href": "escape-from-east-germany.html",
